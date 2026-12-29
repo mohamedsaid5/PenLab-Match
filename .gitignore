@@ -1,0 +1,10 @@
+app/assets/
+*.apk
+*.idsig
+*.p12
+*.jks
+*.keystore
+*.pass
+*.zip
+PenLab-Match-*.html
+__pycache__/
