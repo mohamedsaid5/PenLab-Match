@@ -9,6 +9,7 @@ def uri(path,mime):
     return 'data:'+mime+';base64,'+base64.b64encode(path.read_bytes()).decode('ascii')
 def compact(obj):
     return json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+guide=json.loads((web/'guide.json').read_text(encoding='utf-8'))
 pictures={}
 seen=set()
 devices=set()
@@ -42,7 +43,12 @@ if not embedded:
 css=(web/'style.css').read_text(encoding='utf-8')
 css=re.sub(r'url\(fonts/([\w.-]+)\.(otf|ttf)\)',lambda m:'url('+uri(web/m[0][4:-1],'font/'+m[2])+')',css)
 html=(web/'index.html').read_text(encoding='utf-8')
-html=html.replace('/*STYLES*/',css).replace('/*DATA*/','const LICENSES='+compact('\n'.join(p.read_text() for p in sorted((root/'notices').glob('*.txt'))))+', DB='+compact(catalog)+', IMAGES='+compact(pictures)+';').replace('/*APP*/',(web/'app.js').read_text(encoding='utf-8'))
+assert all((c['brand'],c['pen']) in pens and c['source'].startswith('https://') and c['ar'] and c['en'] for c in guide['cues'])
+assert all((brand,pen) in pens for brand,pairs in guide['pairs'].items() for pair in pairs for pen in pair)
+licenses='\n'.join(p.read_text() for p in sorted((root/'notices').glob('*.txt')))
+js='\n'.join((web/name).read_text(encoding='utf-8') for name in ('app.js','viewer.js','identify.js'))
+embedded_data='const LICENSES='+compact(licenses)+', GUIDE='+compact(guide)+', DB='+compact(catalog)+', IMAGES='+compact(pictures)+';'
+html=html.replace('/*STYLES*/',css).replace('/*DATA*/',embedded_data).replace('/*APP*/',js+'\nrender();')
 output.parent.mkdir(exist_ok=True,parents=True)
 output.write_text(html,encoding='utf-8')
 print(f'{len(devices)} devices, {len(pens)} pens, {len(seen)} pairs, {len(pictures)} pictures, {output.stat().st_size:,} bytes')

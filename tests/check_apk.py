@@ -40,7 +40,7 @@ with sync_playwright() as w:
     page.locator('img').first.evaluate('el=>el.decode()')
     assert page.locator('article').count()>=2
     page.locator('article .item').first.tap()
-    page.locator('.zoom').tap()
+    page.locator('.profile .zoom').tap()
     page.locator('#viewer img').evaluate('el=>el.decode()')
     for _ in range(3):
         assert page.evaluate('window.matchBack()')

@@ -122,4 +122,3 @@ with sync_playwright() as w:
     assert not errors,errors
     b.close()
     print('PASS. Offline images, search, bidirectionality, notes, links, bookmarks, history, persistence, themes and responsive UI.')
-

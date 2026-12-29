@@ -1,0 +1,460 @@
+{
+  "cues": [
+    {
+      "brand": "Huion",
+      "pen": "PW600",
+      "ar": "3 زراير على الجنب وأستيكة في آخر القلم. قطره 11.8 مم.",
+      "en": "Three side buttons and a tail eraser. The barrel is 11.8 mm wide.",
+      "source": "https://community.huion.com/blog/what-are-the-differences-between-pw600-pw600s-pw600l-and-pw600a",
+      "traits": [
+        "three",
+        "eraser"
+      ]
+    },
+    {
+      "brand": "Huion",
+      "pen": "PW600S",
+      "ar": "زرارين على الجنب وأستيكة في آخر القلم. القلم رفيع وقطره 9.5 مم.",
+      "en": "Two side buttons and a tail eraser. The slim barrel is 9.5 mm wide.",
+      "source": "https://community.huion.com/blog/what-are-the-differences-between-pw600-pw600s-pw600l-and-pw600a",
+      "traits": [
+        "two",
+        "eraser",
+        "thin"
+      ]
+    },
+    {
+      "brand": "Huion",
+      "pen": "PW600L",
+      "ar": "3 زراير على الجنب ومن غير أستيكة. قطره 11.8 مم، زي PW600A. راجع حرف L على العلبة أو الفاتورة. سنّه الأصلي عادي وممكن يتغيّر.",
+      "en": "Three side buttons, no tail eraser and an 11.8 mm barrel, just like PW600A. Check for L on the box or receipt. Ships with a replaceable standard nib.",
+      "source": "https://community.huion.com/blog/what-are-the-differences-between-pw600-pw600s-pw600l-and-pw600a",
+      "traits": [
+        "three",
+        "plain"
+      ],
+      "extra": "https://store.huion.com/au/products/kamvas-pro-16-v2"
+    },
+    {
+      "brand": "Huion",
+      "pen": "PW600A",
+      "ar": "3 زراير على الجنب ومن غير أستيكة. نفس مقاسات PW600L. اتأكد لو القلم جه مع Kamvas Pro 16 V2. سنّه الأصلي لباد وممكن يتغيّر.",
+      "en": "Three side buttons, no tail eraser and the same dimensions as PW600L. Check whether it came with Kamvas Pro 16 V2. Ships with a replaceable felt nib.",
+      "source": "https://community.huion.com/blog/what-are-the-differences-between-pw600-pw600s-pw600l-and-pw600a",
+      "traits": [
+        "three",
+        "plain"
+      ],
+      "extra": "https://store.huion.com/au/products/kamvas-pro-16-v2"
+    },
+    {
+      "brand": "Huion",
+      "pen": "PW550",
+      "ar": "طوله 157.5 مم وقطره 12 مم. لو قطره 9.5 مم، راجع موديل PW550S الرفيع.",
+      "en": "157.5 mm long and 12 mm wide. For a 9.5 mm barrel, check the slimmer PW550S.",
+      "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
+      "traits": []
+    },
+    {
+      "brand": "Huion",
+      "pen": "PW550S",
+      "ar": "رفيع زي القلم الرصاص، قطره 9.5 مم وطوله 157.5 مم. راجع حرف S في اسم الموديل.",
+      "en": "Pencil-thin at 9.5 mm wide and 157.5 mm long. Check for S in the model name.",
+      "source": "https://store.huion.com/eu/products/battery-free-slim-pen-pw550s?vid=1119",
+      "traits": [
+        "thin"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "PH2",
+      "ar": "في آخر القلم أستيكة بارزة. وزنه 14.6 جم وبييجي مع Star G960S Plus.",
+      "en": "Look for a protruding tail eraser. It weighs 14.6 g and comes with Star G960S Plus.",
+      "source": "https://www.xp-pen.com/product/ph2-battery-free-stylus.html",
+      "traits": [
+        "eraser"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "PH3",
+      "ar": "في آخر القلم فتحة بيضاوية صغيرة مكان الأستيكة. وزنه 8 جم وبييجي مع Star G960S.",
+      "en": "Look for a small oval opening at the end instead of an eraser. It weighs 8 g and comes with Star G960S.",
+      "source": "https://www.xp-pen.com/product/ph3-battery-free-stylus.html",
+      "traits": [
+        "plain",
+        "hole"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "X3 Pro",
+      "ar": "زرارين على الجنب وأستيكة في الآخر. المسكة السيليكون عريضة وبتضيق ناحية السن.",
+      "en": "Two side buttons and a tail eraser. The broad silicone grip tapers toward the nib.",
+      "source": "https://www.xp-pen.com/product/x3-pro-smart-chip-stylus.html",
+      "traits": [
+        "two",
+        "eraser"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "X3 Pro Roller",
+      "ar": "دوّر على بكرة صغيرة جنب السن مع زرارين على جسم القلم. طوله حوالي 147 مم.",
+      "en": "Look for a small scroll wheel near the nib and two buttons on the barrel. About 147 mm long.",
+      "source": "https://www.xp-pen.com/product/x3-pro-roller-stylus",
+      "traits": [
+        "two",
+        "wheel"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "X3 Pro Slim",
+      "ar": "قلم رفيع طوله 157 مم. الزرارين ممكن يتغطوا بغطاء سادة، وفي آخره مكان لسن احتياطي.",
+      "en": "A slim 157 mm pen. A plain cover can hide the two buttons. There’s a spare nib compartment in the tail.",
+      "source": "https://www.xp-pen.com/store/buy/x3-pro-slim-stylus.html",
+      "traits": [
+        "two",
+        "thin"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "X3 Elite",
+      "ar": "زرارين على الجنب وطوله 150 مم. لو في أستيكة في آخره راجع إصدار Plus.",
+      "en": "Two side buttons and a 150 mm barrel. If there’s a tail eraser, check the Plus version.",
+      "source": "https://www.xp-pen.com/product/x3-elite-x3-elite-plus-stylus.html",
+      "traits": [
+        "two",
+        "plain"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "X3 Elite Plus",
+      "ar": "زرارين على الجنب وأستيكة في آخر القلم. طوله حوالي 155 مم.",
+      "en": "Two side buttons and a tail eraser. About 155 mm long.",
+      "source": "https://www.xp-pen.com/product/x3-elite-x3-elite-plus-stylus.html",
+      "traits": [
+        "two",
+        "eraser"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "P01",
+      "ar": "جسمه أسطواني وآخره مدوّر. فيه زرارين جنب بعض ووزنه 10 جم.",
+      "en": "A cylindrical pen with a rounded end and two adjacent buttons. It weighs 10 g.",
+      "source": "https://www.xp-pen.com/store/buy/p01-battery-free-stylus.html",
+      "traits": [
+        "two"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "P05",
+      "ar": "مسكة مانعة للانزلاق وآخر القلم بيضيق عند الشعار. شكله قريب من P05D، راجع الاسم كامل على العلبة.",
+      "en": "A non-slip grip and a tapered end near the logo. It looks like P05D, so check the full model on the box.",
+      "source": "https://www.xp-pen.com/product/p05-battery-free-stylus.html",
+      "traits": []
+    },
+    {
+      "brand": "XPPen",
+      "pen": "P05D",
+      "ar": "آخر القلم بيضيق عند الشعار وشكله قريب جدًا من P05. اتأكد من حرف D في اسم الموديل.",
+      "en": "The end narrows near the logo and looks much like P05. Check for the D suffix in the model name.",
+      "source": "https://www.xp-pen.com/Uploads/images/2020/11/16049093414926eaa94614cf1a.jpg",
+      "traits": []
+    },
+    {
+      "brand": "XPPen",
+      "pen": "P05R",
+      "ar": "حلقة حمرا رفيعة في نص القلم وشعار قريب من آخره. فيه حلقة حمرا كمان في PA2، فراجع اسم الموديل.",
+      "en": "A thin red ring around the middle and a logo near the tail. PA2 also has a red ring, so check the model name.",
+      "source": "https://www.xp-pen.com/Uploads/images/2019/04/15547168709e20f3bbe04a2863.jpg",
+      "traits": [
+        "red"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "PA2",
+      "ar": "حلقة حمرا في النص وإطار فاتح حوالين الزر الجانبي. راجع الاسم لأن P05R عليه حلقة حمرا برضه.",
+      "en": "A red middle ring and a light outline around the side switch. Check the name, as P05R also has a red ring.",
+      "source": "https://www.xp-pen.com/Uploads/images/2019/09/1567583072db0748a9c59ce4b1.jpg",
+      "traits": [
+        "red"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "PA1",
+      "ar": "النص اللي فوق فضي، والمسكة سودة وفيه جزء فضي عند السن.",
+      "en": "A silver upper barrel, black grip and silver nose around the nib.",
+      "source": "https://www.xp-pen.com/Uploads/images/2019/07/156300448403b3d09a9e562f9e.jpg",
+      "traits": [
+        "silver"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "PA5",
+      "ar": "جسم أسود بالكامل وآخره مدبب شوية. الشعار فوق المسكة.",
+      "en": "An all-black body with a tapered end and the logo above the grip.",
+      "source": "https://www.xp-pen.com/Uploads/images/2020/11/1604909436eec635ee76d797d6.jpg",
+      "traits": []
+    },
+    {
+      "brand": "XPPen",
+      "pen": "PA6",
+      "ar": "خط فضي رفيع في النص وزر طويل على جسم أسود. الشعار على جزء مسطّح قرب الآخر.",
+      "en": "A thin silver band in the middle and a long switch on a black body. The logo sits on a flat area near the tail.",
+      "source": "https://www.xp-pen.com/Uploads/images/2021/03/16165712803ee83667774f5c4a.jpg",
+      "traits": [
+        "silver"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "P08A",
+      "ar": "شبه القلم الجاف، بغطا ومشبك فضي وجزء معدني عند السن.",
+      "en": "Looks like a ballpoint pen with a cap, silver clip and metallic nose.",
+      "source": "https://www.xp-pen.com/Uploads/images/2020/11/16049089132b3f04b37bb7afec.jpg",
+      "traits": []
+    },
+    {
+      "brand": "XPPen",
+      "pen": "P06",
+      "ar": "جسمه فيه أوجه زي القلم الرصاص، وحوالين السن جزء غامق شبه شفاف.",
+      "en": "A faceted pencil-like body with a dark translucent nose around the nib.",
+      "source": "https://www.xp-pen.com/Uploads/images/2019/01/154864087428376bcb1c35eceb.jpg",
+      "traits": []
+    },
+    {
+      "brand": "XPPen",
+      "pen": "P02S",
+      "ar": "حلقة فضية رفيعة في النص وإطار فضي حوالين الزر الجانبي.",
+      "en": "A thin silver ring in the middle and a silver outline around the side switch.",
+      "source": "https://www.xp-pen.com/Uploads/images/2019/01/15486409207b506b697019e097.jpg",
+      "traits": [
+        "silver"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "P03S",
+      "ar": "حلقة في النص وحافة في آخر القلم بلون ذهبي وردي. قارن لون الحلقة مع P03.",
+      "en": "A rose-gold ring in the middle and matching trim at the tail. Compare the ring with P03.",
+      "source": "https://www.xp-pen.com/Uploads/images/2019/01/1548640950f12407b6937ca4c7.jpg",
+      "traits": []
+    },
+    {
+      "brand": "XPPen",
+      "pen": "P03",
+      "ar": "حلقة فضية حوالين نص القلم. لو الحلقة لونها ذهبي وردي راجع P03S.",
+      "en": "A silver band around the middle. For a rose-gold band, check P03S.",
+      "source": "https://www.xp-pen.com/Uploads/images/2019/01/154864088896b9708de7ab0f9c.jpg",
+      "traits": [
+        "silver"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "X4",
+      "ar": "الجزء اللي فوق رمادي معدني والمسكة سودة. فيه مسافة واضحة بين الزرارين.",
+      "en": "A metallic grey upper barrel and black grip. The two buttons sit apart.",
+      "source": "https://www.xp-pen.com/Uploads/images/2025/10/1760347770c14c05988b44e7c0.jpg",
+      "traits": [
+        "two"
+      ]
+    },
+    {
+      "brand": "BOSTO",
+      "pen": "W09",
+      "ar": "في صورة الشركة إطار الزر الجانبي فضّي. طوله 15.8 سم زي W10، فلا تعتمد على الطول.",
+      "en": "The manufacturer photo shows a silver side-switch surround. At 15.8 cm it is the same length as W10.",
+      "source": "https://bostotech.com/products/bosto-battery-free-stylus-pen",
+      "traits": [
+        "silver"
+      ]
+    },
+    {
+      "brand": "BOSTO",
+      "pen": "W10",
+      "ar": "في صورة الشركة إطار الزر الجانبي ذهبي. طوله 15.8 سم زي W09. راجع كود العلبة وإصدار الجهاز.",
+      "en": "The manufacturer photo shows a gold side-switch surround. Length is 15.8 cm, like W09. Verify the box and tablet revision.",
+      "source": "https://bostotech.com/products/bosto-w10-stylus-pen-for-computer",
+      "traits": [
+        "gold"
+      ]
+    },
+    {
+      "brand": "BOSTO",
+      "pen": "W11",
+      "ar": "صورة المتجر فيها زرين أسود منفصلين. المتجر بيستخدم الصورة نفسها لـ W10، فطابق الكود على العلبة والجهاز الأصلي.",
+      "en": "The shop photo shows two separate black buttons, but is reused for W10. Check the package code and original tablet.",
+      "source": "https://dgtizers.eg/bosto-battery-free-stylus-w11",
+      "traits": [
+        "two"
+      ],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Pro Pen 2",
+      "ar": "زرّين على الجنب وأستيكة خلفية. راجع كود KP504E.",
+      "en": "Two side buttons and a rear eraser. Look for KP504E.",
+      "source": "https://support.wacom.com/hc/en-us/articles/1500006334462-How-does-the-Wacom-Pro-Pen-3D-compare-to-the-Wacom-Pro-Pen-2",
+      "traits": [
+        "two",
+        "eraser"
+      ]
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Pro Pen 3D",
+      "ar": "3 أزرار جانبية، من غير أستيكة خلفية. راجع كود KP505.",
+      "en": "Three side buttons and no tail eraser. Look for KP505.",
+      "source": "https://support.wacom.com/hc/en-us/articles/1500006334462-How-does-the-Wacom-Pro-Pen-3D-compare-to-the-Wacom-Pro-Pen-2",
+      "traits": [
+        "three",
+        "plain"
+      ]
+    },
+    {
+      "brand": "Xencelabs",
+      "pen": "3-Button Pen",
+      "ar": "3 أزرار جانبية وشعار أسود تحت الأستيكة. راجع PH26.",
+      "en": "Three side buttons with a black logo below the eraser. Check PH26.",
+      "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000745464-lost-my-pen-what-pen-do-i-need-to-replace-it-with-",
+      "traits": [
+        "three"
+      ]
+    },
+    {
+      "brand": "Xencelabs",
+      "pen": "Thin Pen",
+      "ar": "جسم رفيع وشعار أسود تحت الأستيكة. راجع PH06.",
+      "en": "Slim body with a black logo below the eraser. Check PH06.",
+      "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000745464-lost-my-pen-what-pen-do-i-need-to-replace-it-with-",
+      "traits": [
+        "thin"
+      ]
+    },
+    {
+      "brand": "Xencelabs",
+      "pen": "3-Button Pen V2",
+      "ar": "3 أزرار جانبية وشعار أصفر تحت الأستيكة. راجع PH35.",
+      "en": "Three side buttons with a yellow logo below the eraser. Check PH35.",
+      "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000745464-lost-my-pen-what-pen-do-i-need-to-replace-it-with-",
+      "traits": [
+        "three",
+        "gold"
+      ]
+    },
+    {
+      "brand": "Xencelabs",
+      "pen": "Thin Pen V2",
+      "ar": "جسم رفيع وشعار أصفر تحت الأستيكة. راجع PH36.",
+      "en": "Slim body with a yellow logo below the eraser. Check PH36.",
+      "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000745464-lost-my-pen-what-pen-do-i-need-to-replace-it-with-",
+      "traits": [
+        "thin",
+        "gold"
+      ]
+    },
+    {
+      "brand": "GAOMON",
+      "pen": "PW102",
+      "ar": "قلم الرسم الرقمي للوحة M5. راجع الكود لتمييزه عن قلم الحبر.",
+      "en": "Digital drawing pen for the M5. Check the code to distinguish it from the ink pen.",
+      "source": "https://www.gaomon.cn/Pen_Tablet/M5.html",
+      "traits": []
+    },
+    {
+      "brand": "GAOMON",
+      "pen": "PEN42",
+      "ar": "قلم حبر للكتابة على الورق فوق الجهاز. راجع إصدار M5.",
+      "en": "Ink pen for paper over the tablet. Check your M5 revision.",
+      "source": "https://www.gaomon.cn/news/108.html",
+      "traits": []
+    },
+    {
+      "brand": "GAOMON",
+      "pen": "PW310",
+      "ar": "قلم حبر للكتابة على الورق فوق الجهاز. راجع إصدار M5.",
+      "en": "Ink pen for paper over the tablet. Check your M5 revision.",
+      "source": "https://www.gaomon.cn/Pen_Tablet/M5.html",
+      "traits": []
+    }
+  ],
+  "pairs": {
+    "BOSTO": [
+      [
+        "W09",
+        "W10"
+      ],
+      [
+        "W10",
+        "W11"
+      ]
+    ],
+    "XPPen": [
+      [
+        "PH2",
+        "PH3"
+      ],
+      [
+        "X3 Pro Slim",
+        "X3 Pro Roller"
+      ],
+      [
+        "P05",
+        "P05D"
+      ],
+      [
+        "P05R",
+        "PA2"
+      ],
+      [
+        "X3 Elite",
+        "X3 Elite Plus"
+      ],
+      [
+        "P03",
+        "P03S"
+      ]
+    ],
+    "Huion": [
+      [
+        "PW600",
+        "PW600S"
+      ],
+      [
+        "PW600L",
+        "PW600A"
+      ],
+      [
+        "PW550",
+        "PW550S"
+      ]
+    ],
+    "Wacom": [
+      [
+        "Pro Pen 2",
+        "Pro Pen 3D"
+      ]
+    ],
+    "Xencelabs": [
+      [
+        "3-Button Pen",
+        "3-Button Pen V2"
+      ],
+      [
+        "Thin Pen",
+        "Thin Pen V2"
+      ]
+    ]
+  }
+}

@@ -2,6 +2,7 @@
 const $ = sel => document.querySelector(sel);
 const esc = str => String(str).replace(/[&<>"']/g, x => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const glyphs = {
+  compare:'<path d="M12 3v18M8 6H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h4M16 6h4a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-4"/>',
   device:'<rect x="2" y="4" width="20" height="16" rx="3"/><path d="M6 5v14m4-4 7-7m-2 7 3-3"/>',
   pen:'<path d="m3 21 5-1L21 7q1-1 0-2l-2-2q-1-1-2 0L4 16l-1 5ZM14 6l4 4M4 16l4 4"/>',
   save:'<path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1Z"/>',
@@ -23,8 +24,9 @@ const glyphs = {
 const icon=(type,size=21)=>`<svg class="i i-${type}" aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" fill="none">${glyphs[type]}</svg>`;
 const logo=`<svg width="34" height="34" viewBox="0 0 66 66" aria-hidden="true"><rect width="66" height="66" rx="16" fill="#777cff"/><g transform="translate(-21 -21)"><path fill="white" d="M33 73 39 46 53 40 68 55 62 69 35 75 47 63A5.2 5.2 0 1 0 44 60Z"/><path fill="#acefe1" d="M56 37 62 31Q64 29 66 31L77 42Q79 44 77 46L71 52Z"/></g></svg>`;
 const art='<svg class="art" aria-hidden="true" viewBox="0 0 174 136"><use href="#art"/></svg>';
-const brandNames=['XPPen','Huion','DigiDraw','Wacom','VEIKK','UGEE','Xencelabs'];
+const brandNames=['BOSTO','XPPen','Huion','DigiDraw','Wacom','VEIKK','UGEE','Xencelabs','GAOMON','TCL'];
 const variants=[
+ [/بوستو|بوستوا|بوسطو|بستو/g,'bosto'],[/جاومون|جاومن|غاومون|جومون/g,'gaomon'],[/تي\s*سي\s*ال/g,'tcl'],[/دبليو/g,'w'],
  [/اكس\s*بي\s*بن|اكس\s*بي\s*بين|اكس\s*بن/g,'xppen'],[/هيون|هويون|هيويون|هويان|هايون/g,'huion'],
  [/ديجي\s*درو|ديجي\s*دراو/g,'digidraw'],[/واكوم|واكم|واكُم/g,'wacom'],[/فيك|فايك/g,'veikk'],[/يوجي/g,'ugee'],[/زينسيلابس|زينس\s*لابس/g,'xencelabs'],
  [/ارتست|ارتيست/g,'artist'],[/ديكو/g,'deco'],[/تورينج|تورنج/g,'turing'],[/كامفاس|كامفس|كامڤاس/g,'kamvas'],[/انسبيروي|انسبروي/g,'inspiroy'],
@@ -42,7 +44,7 @@ function indexItem(type,brand,name,code='',aliases=[],photo=null) {
   if (!byId.has(id)) {
     const keys=[name,code,...aliases].filter(Boolean).map(norm);
     if(type==='device'&&name.startsWith('Star '))keys.push(norm(name.slice(5)));
-    const item={id,type,brand,name,code,photo,keys,lookup:keys.concat(keys.map(k=>norm(brand)+k),norm(brand)),links:[]};
+    const item={id,type,brand,name,code,photo,altCode:type==='pen'?aliases.join(' / '):'',keys,lookup:keys.concat(keys.map(k=>norm(brand)+k),norm(brand)),links:[]};
     byId.set(id,item);
     directory[type].push(item);
   }
@@ -56,7 +58,7 @@ for (const r of DB) {
   d.links.push({item:p,ref:r});
   p.links.push({item:d,ref:r});
 }
-const first=['XPPen Artist Pro 19 (Gen 2)','Huion Kamvas 13 (Gen 3)','XPPen Star G960S Plus','DigiDraw Turing Smart M','Wacom Intuos Small','XPPen Deco Fun XS','Huion Inspiroy HS610','XPPen Magic Note Pad','VEIKK VK1060','UGEE M908','Xencelabs Pen Tablet Medium','XPPen X3 Pro Slim','Huion PW600','XPPen PH2','DigiDraw M3','Wacom Pro Pen 2','XPPen PH3','Huion PW517','VEIKK P05','UGEE PH23','Xencelabs Thin Pen'];
+const first=['XPPen Artist Pro 19 (Gen 2)','BOSTO T1060K','BOSTO W11','Huion Kamvas 13 (Gen 3)','XPPen Star G960S Plus','DigiDraw Turing Smart M','Wacom Intuos Small','XPPen Deco Fun XS','Huion Inspiroy HS610','XPPen Magic Note Pad','VEIKK VK1060','UGEE M908','Xencelabs Pen Tablet Medium','XPPen X3 Pro Slim','Huion PW600','XPPen PH2','DigiDraw M3','Wacom Pro Pen 2','XPPen PH3','Huion PW517','VEIKK P05','UGEE PH23','Xencelabs Thin Pen'];
 const priority=x=>{const n=first.indexOf(x.brand+' '+x.name);return n<0?1000:n};
 const compare=(a,b)=>a.brand.localeCompare(b.brand,'en')||a.name.localeCompare(b.name,'en',{numeric:true});
 for(const items of [directory.device,directory.pen]) items.sort((a,b)=>priority(a)-priority(b)||Number(b.photo!=null)-Number(a.photo!=null)||compare(a,b));
@@ -85,7 +87,7 @@ try {
   const v=JSON.parse(localStorage.getItem(storageKey));
   if(v) {
     prefs.ar=v.ar!==false; prefs.light=v.light===true;
-    for(const k of ['saved','recent']) if(Array.isArray(v[k]))prefs[k]=v[k].filter(id=>byId.has(id));
+    for(const k of ['saved','recent']) if(Array.isArray(v[k]))prefs[k]=v[k].map(id=>id==='p-UGEE-stylusfors640s1060'?'p-UGEE-p01d':id==='d-UGEE-m708'?'d-UGEE-m708v3':id).filter(id=>byId.has(id));
   }
 } catch (_) {}
 const t=(ar,en)=>prefs.ar?ar:en;
@@ -116,18 +118,23 @@ function saveBtn(item){
   return `<button class="round bookmark" data-act="save" data-id="${item.id}" aria-label="${title} ${esc(item.name)}" aria-pressed="${saved}">${icon('save',20)}</button>`;
 }
 function picture(x) {
-  if(x.photo!=null)return `<span class="tile photo ${x.type==='pen'?'pen-photo '+(x.photo>=416?'horizontal':x.photo>=400&&x.photo<=413?'upright':''):''}"><img loading="lazy" decoding="async" data-photo="${x.photo}" alt=""></span>`;
+  if(x.photo!=null)return `<span class="tile photo ${x.type==='pen'?'pen-photo '+(((x.photo>=416&&x.photo<=420)||x.photo===604||x.photo===605)?'horizontal':x.photo>=400&&x.photo<=413?'upright':''):''}"><img loading="lazy" decoding="async" data-photo="${x.photo}" alt=""></span>`;
   if(x.type==='device')return `<span class="tile generic">${icon('device',33)}</span>`;
   return `<span class="tile stylus"><svg viewBox="0 0 76 76" aria-hidden="true"><g transform="translate(10 66) rotate(-45)"><path d="M1 0 14 -5V5Z" fill="#7e87bc"/><path d="M0 0 6 -2V2Z" fill="#464972"/><path d="M13 -5H72A5 5 0 0 1 72 5H13Z" fill="url(#barrel)" stroke="#7579ad" stroke-width=".8"/><path d="M22 -2H35" stroke="#535280" stroke-width="3.4" stroke-linecap="round"/><path d="M56-5V5" stroke="#7064d8" stroke-width="2.6"/></g></svg></span>`;
 }
+function listCount(x){
+  if(!x.links.some(l=>l.ref.seller))return countLabel(opposite(x.type),x.links.length);
+  if(x.links.length===1)return t('راجع توثيق الموزّع','Check retailer listing');
+  return t(x.links.length+' نتائج · راجع الإصدار',x.links.length+' results · check revision');
+}
 function row(x,detail=false){
   return `<div class="row">
+    ${photoButton(x)}
     <button data-act="open" data-id="${x.id}" class="item">
-    ${picture(x)}
     <span class="identity">
-      <span class="brand" dir="ltr">${esc(x.brand)}${x.code&&x.code!==x.name?' <span>·</span> '+esc(x.code):''}</span>
+      <span class="brand" dir="ltr">${esc(x.brand)}${dim(x)!==x.name?' <span>·</span> '+esc(dim(x)):''}</span>
       <bdi class="name" dir="ltr">${esc(x.name)}</bdi>
-      ${detail?'':`<span class="meta">${icon(opposite(x.type),14)} ${countLabel(opposite(x.type),x.links.length)}</span>`}
+      ${detail?'':`<span class="meta">${icon(opposite(x.type),14)} ${listCount(x)}</span>`}
     </span></button>${saveBtn(x)}
     <button class="arrow" tabindex="-1" data-act="open" data-id="${x.id}" aria-label="${t('تفاصيل','Details')} ${esc(x.name)}">${icon('next',17)}</button>
   </div>`;
@@ -143,8 +150,8 @@ function home(){
  return topBar()+`<section class="hero"><div><h1>${t('اختار اللي معاك','Find your match')}</h1><p>${state.type==='device'?t('اعرف أنهي قلم يناسب جهازك','See which pens work with your tablet.'):t('شوف الأجهزة اللي بتشتغل مع قلمك','See which tablets work with your pen.')}</p></div>${art}</section>
   <div class="chooser">${['device','pen'].map(type=>`<button data-act="mode" data-id="${type}" aria-pressed="${state.type===type}">${icon(type,19)}${modeName(type)}</button>`).join('')}</div>
   <div class="tools">${searchBox(state.type==='device'?t('اسم الجهاز أو كود الموديل','Tablet name or model number'):t('اسم القلم أو الكود','Pen name or code'))}
-   <div class="brands">${['',...brandNames].map(b=>`<button data-act="brand" data-id="${b}" aria-pressed="${state.brand===b}">${b||t('الكل','All')}</button>`).join('')}</div>
-  </div><div id="results"></div>`;
+   <div class="brand-line">${brandSelect(state.brand,'allBrands',brandNames)}<div class="brands">${['',...brandNames].map(b=>`<button data-act="brand" data-id="${b}" aria-pressed="${state.brand===b}">${b||t('الكل','All')}</button>`).join('')}</div>
+  </div></div><div id="results"></div>`;
 }
 function empty(symbol,title,tip,action='reset',cta=t('عرض الكل','Show all')){
   return `<div class="empty"><span>${icon(symbol,29)}</span><h2>${title}</h2><p>${tip}</p>${action?`<button class="soft" data-act="${action}">${cta}</button>`:''}</div>`;
@@ -168,7 +175,8 @@ function homeResults(){
     ${items.length>1?`<button class="link" data-act="sort" aria-pressed="${alpha}">${icon('sort',18)}${alpha?t('أبجدي','A – Z'):t('الترتيب','Sort')}</button>`:''}</div>`;
   const none=elsewhere.length?empty('find',t('مفيش نتيجة في الشركة دي','No match for this brand'),t('الموديل موجود تحت شركة تانية في الدليل.','Other brands have matching models.'),'allBrands',t('البحث في كل الشركات','Search all brands')):
     empty('find',t('مفيش نتيجة مطابقة','No exact match'),t('جرّب كود الموديل أو جزء من الاسم. غياب الموديل من الدليل مش معناه إنه غير متوافق.','Try the model code or part of the name. Missing results do not imply incompatibility.'));
-  return alternate+heading+(items.length?`<div class="rows">${items.slice(0,limit).map(x=>row(x)).join('')}</div>${items.length>limit?`<button class="soft more" data-act="more">${t('عرض المزيد','Show more')}</button>`:''}`:none);
+  const help=type==='pen'&&!q?`<button class="suggest" data-act="identify">${icon('compare')}<span>${t('مش عارف اسم القلم؟ ميّزه من شكله','Identify an unknown pen by its features')}</span>${icon('next',16)}</button>`:'';
+  return help+alternate+heading+(items.length?`<div class="rows">${items.slice(0,limit).map(x=>row(x)).join('')}</div>${items.length>limit?`<button class="soft more" data-act="more">${t('عرض المزيد','Show more')}</button>`:''}`:none);
 }
 
 function noteOf(r){return prefs.ar?r.note:r.noteEn}
@@ -181,13 +189,15 @@ function sharedNote(x){
 }
 function details() {
   const x=byId.get(state.id), isTablet=x.type==='device';
-  const matchLabel=isTablet?t('الأقلام المتوافقة','Compatible pens'):t('الأجهزة المتوافقة','Compatible devices');
+  const matchLabel=x.links.some(l=>l.ref.seller)?(isTablet?t('الأقلام المذكورة','Listed pens'):t('الأجهزة المذكورة','Listed devices')):isTablet?t('الأقلام المتوافقة','Compatible pens'):t('الأجهزة المتوافقة','Compatible devices');
   return topBar(t('التوافق','Compatibility'))+`<section class="profile">
-    <div class="profileLine">${x.photo==null?picture(x):`<button class="zoom" data-act="zoom" aria-label="${t('تكبير الصورة','Enlarge photo')}">${picture(x)}${icon('find',14)}</button>`}<div class="identity"><span class="brand" dir="ltr">${esc(x.brand)}</span><h1 dir="ltr">${esc(x.name)}</h1>
-    ${x.code&&x.code!==x.name?`<button class="code" data-act="copy" aria-label="${t('نسخ الكود','Copy code')} ${esc(x.code)}"><bdi>${esc(x.code)}</bdi>${icon('copy',14)}</button>`:''}
+    <div class="profileLine">${photoButton(x)}<div class="identity"><span class="brand" dir="ltr">${esc(x.brand)}</span><h1 dir="ltr">${esc(x.name)}</h1>
+    ${dim(x)!==x.name?`<button class="code" data-act="copy" aria-label="${t('نسخ الكود','Copy code')} ${esc(dim(x))}"><bdi>${esc(dim(x))}</bdi>${icon('copy',14)}</button>`:''}
     </div>${saveBtn(x)}</div>
     ${hint(sharedNote(x))}
    </section>
+   ${isTablet?'':cueBox(x)}
+   ${compareButton(x)}
    <div class="heading"><h2>${matchLabel} <em>${x.links.length}</em></h2></div>
    ${x.links.length>5?searchBox(isTablet?t('ابحث في الأقلام المتوافقة','Filter pens'):t('ابحث في الأجهزة المتوافقة','Filter tablets')):''}
    <div id="results"></div>
@@ -201,8 +211,8 @@ function detailResults(){
   return `<div class="rows matched">${filtered.map(({item,ref})=>`<article>
     ${row(item,true)}
     ${common?'':hint(noteOf(ref))}
-    <footer><span>${icon('check',15)} ${t('متوافق','Compatible')}</span>
-    <a href="${esc(ref.source)}" rel="noreferrer noopener">${t('مصدر الشركة','Official source')} ${icon('link',15)}</a></footer>
+    ${ref.seller?`<footer class="retailer"><span>${icon('info',15)} ${t('راجع الإصدار','Check revision')}</span>`:`<footer><span>${icon('check',15)} ${t('متوافق','Compatible')}</span>`}
+    <a href="${esc(ref.source)}" rel="noreferrer noopener">${ref.seller?t('مصدر الموزّع','Retailer source'):t('مصدر الشركة','Official source')} ${icon('link',15)}</a></footer>
   </article>`).join('')}</div>`;
 }
 function settings(){
@@ -211,10 +221,10 @@ function settings(){
    <button data-act="language">${icon('globe')}<b>${t('اللغة','Language')}</b><span>${t('English','العربية')}</span>${icon('next',17)}</button>
    <button data-act="theme" role="switch" aria-checked="${!prefs.light}">${icon('moon')}<b>${t('الوضع الداكن','Dark mode')}</b><i></i></button>
  </section>
- <section class="about">${logo}<h2 dir="ltr">PenLab Match <small>1.0.0</small></h2>
+ <section class="about">${logo}<h2 dir="ltr">PenLab Match <small>1.1.0</small></h2>
  <p>${t('دليل أقلام تابلت الرسم. اختار جهازك أو قلمك وابحث بالاسم أو بالكود المطبوع على الجهاز أو العلبة.','A drawing tablet and pen guide. Search using a product name or the model number on the device or box.')}</p>
  <div class="stats">${[[directory.device.length,t('موديل جهاز','Tablets')],[directory.pen.length,t('قلم','Pens')],[brandNames.length,t('شركات','Brands')]].map(([n,s])=>`<div><strong>${n}</strong> ${s}</div>`).join('')}</div>
- <p>${t('الدليل بيشتغل من غير نت. روابط الشركات بتفتح في المتصفح وبتحتاج اتصال بالإنترنت. المحفوظات والسجل على جهازك بس.','Search works offline. Manufacturer links open in the browser and require internet. Bookmarks and history stay on your device.')}</p>
+ <p>${t('الدليل بيشتغل من غير نت. روابط الشركات والموزّعين بتفتح في المتصفح وبتحتاج اتصال بالإنترنت. المحفوظات والسجل على جهازك بس.','Search works offline. Manufacturer and seller links open in the browser and require internet. Bookmarks and history stay on your device.')}</p>
  <p>${t('الصور للتوضيح، والرمز البنفسجي رسم عام. الأسماء والصور والعلامات التجارية ملك لأصحابها.','Photos are illustrative and purple icons are generic. Product images, names and marks belong to their owners.')}</p>
  <a dir="ltr" class="credit" href="https://github.com/mohamedsaid5" rel="noreferrer noopener">Developed by Glitch ${icon('link',16)}</a>
  <details><summary>${t('تراخيص الخطوط','Font licenses')}</summary><pre dir="ltr">${esc(LICENSES)}</pre></details></section>`;
@@ -222,7 +232,7 @@ function settings(){
 function redrawList(){
   const results=$('#results');
   if(!results)return;
-  results.innerHTML=state.view==='find'?homeResults():detailResults();
+  results.innerHTML=state.view==='find'?homeResults():state.view==='identify'?identifyResults():state.view==='compare'?compareResults():detailResults();
   const clear=$('.search [data-act=clear]');
   if(clear)clear.hidden=!state.q;
   showPictures();
@@ -239,10 +249,10 @@ function render(){
   lang.classList.toggle('light',prefs.light);
   $('meta[name=theme-color]').content=prefs.light?'#f6f7fb':'#101119';
   const nav=$('#nav');
-  nav.hidden=state.view==='settings'||state.view==='detail';
-  nav.innerHTML=[['find',t('البحث','Search')],['saved',t('المحفوظات','Saved')],['recent',t('السجل','History')]].map(([v,title])=>
-    `<button data-act="nav" data-id="${v}" aria-current="${state.view===v?'page':'false'}"><span>${icon(v==='saved'?'save':v==='recent'?'history':'find',22)}</span>${title}</button>`).join('');
-  $('#main').innerHTML=state.view==='find'?home():state.view==='settings'?settings():state.view==='detail'?details():savedView();
+  nav.hidden=['settings','detail','compare'].includes(state.view);
+  nav.innerHTML=[['find',t('البحث','Search')],['identify',t('تمييز القلم','Identify')],['saved',t('المحفوظات','Saved')],['recent',t('السجل','History')]].map(([v,title])=>
+    `<button data-act="nav" data-id="${v}" aria-current="${state.view===v?'page':'false'}"><span>${icon(v==='saved'?'save':v==='recent'?'history':v==='identify'?'compare':'find',22)}</span>${title}</button>`).join('');
+  $('#main').innerHTML=state.view==='find'?home():state.view==='settings'?settings():state.view==='detail'?details():state.view==='identify'?identify():state.view==='compare'?comparison():savedView();
   if($('#results'))redrawList();else showPictures();
   if($('.brands'))$('.brands').scrollLeft=state.strip||0;
   window.scrollTo(0,state.offset||0);
@@ -254,24 +264,9 @@ function push(next){
   if(stack.length>40)stack.splice(1,1);
   state=next;render();
 }
-let previousFocus;
-function enlarge(){
-  const x=byId.get(state.id);
-  if(!x||x.photo==null)return;
-  const overlay=document.createElement('div');
-  overlay.id='viewer';overlay.setAttribute('role','dialog');
-  overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label',x.name);
-  overlay.innerHTML=`<button data-act="back" aria-label="${t('إغلاق','Close')}"><span class="round">${icon('clear')}</span>
-    <img src="${IMAGES[x.photo]}" alt="${esc(x.name)}"><strong dir="ltr">${esc(x.brand)} · ${esc(x.name)}</strong></button>`;
-  previousFocus=document.activeElement;
-  document.body.appendChild(overlay);
-  $('#shell').setAttribute('inert','');
-  document.body.style.overflow='hidden';
-  overlay.firstChild.focus();
-}
 window.matchBack=function(){
   if($('#viewer')){
-    $('#viewer').remove();
+    $('#viewer').cleanup();$('#viewer').remove();
     $('#shell').removeAttribute('inert');
     document.body.style.overflow='';
     if(previousFocus)previousFocus.focus({preventScroll:true});
@@ -307,11 +302,11 @@ function bookmark(id){
 function filterChanged(){
   state.limit=24;
   redrawList();
-  const bar=$('.tools')||$('.search');
+  const bar=$('.tools')||$('.finder')||$('.search');
   if(bar&&bar.getBoundingClientRect().top<=1)window.scrollTo(0,bar.offsetTop);
 }
 async function copyCode(){
-  const code=byId.get(state.id).code;
+  const code=dim(byId.get(state.id));
   try{
     if(!navigator.clipboard)throw Error();
     await navigator.clipboard.writeText(code);
@@ -343,7 +338,7 @@ document.addEventListener('click',event=>{
   if(!b)return;
   const id=b.dataset.id;
   switch(b.dataset.act) {
-    case 'zoom':enlarge();break;
+    case 'zoom':enlarge(byId.get(id));break;
     case 'open':openModel(id);break;
     case 'back':window.matchBack();break;
     case 'settings':push({view:'settings'});break;
@@ -352,7 +347,7 @@ document.addEventListener('click',event=>{
     case 'mode':switchType(id);break;
     case 'alternate':switchType(opposite(state.type),true);break;
     case 'brand':
-      state.brand=id;
+      state.brand=id;$('#allBrands').value=id;
       for(const chip of document.querySelectorAll('.brands button'))chip.setAttribute('aria-pressed',chip===b);
       b.scrollIntoView({block:'nearest',inline:'nearest'});
       filterChanged();break;
@@ -364,6 +359,8 @@ document.addEventListener('click',event=>{
     case 'save':bookmark(id);break;
     case 'find':
     case 'nav':
+      if(id==='identify'){if(state.view!=='identify')push({view:'identify',brand:state.brand||'',traits:[],q:'',offset:0});break}
+      while(state.view==='identify'&&stack.length)state=stack.pop();
       if($('.brands'))state.strip=$('.brands').scrollLeft;
       stack.length=0;state.view=id||'find';state.offset=0;render();break;
     case 'erase':
@@ -371,6 +368,6 @@ document.addEventListener('click',event=>{
     case 'confirmErase':
       prefs.recent=[];persist();render();break;
     case 'copy':copyCode();break;
+    default:identifyClick(b.dataset.act,id);
   }
 });
-render();

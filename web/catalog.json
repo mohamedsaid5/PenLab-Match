@@ -6,7 +6,10 @@
     "code": "",
     "aliases": [
       "G960S+",
-      "Star G960S+"
+      "Star G960S+",
+      "G960S Plus",
+      "StarG960S-Plus",
+      "XPPen Star G960S Plus"
     ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "اتأكد إن اسم الموديل فيه Plus أو علامة +.",
@@ -16,14 +19,16 @@
       "PH02"
     ],
     "penPhoto": 308,
-    "penPhotoSource": "https://www.xp-pen.com/Uploads/images/2020/11/1604909166c2e10ab5fbf7db30.jpg"
+    "penPhotoSource": "https://www.xp-pen.com/Uploads/images/product/detail/20170828/PH2/2.jpg"
   },
   {
     "brand": "XPPen",
     "pen": "PH2",
     "device": "Artist Pro 16TP",
     "code": "MD160U",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 16TP (4K)"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -32,14 +37,17 @@
       "PH02"
     ],
     "penPhoto": 308,
-    "penPhotoSource": "https://www.xp-pen.com/Uploads/images/2020/11/1604909166c2e10ab5fbf7db30.jpg"
+    "penPhotoSource": "https://www.xp-pen.com/Uploads/images/product/detail/20170828/PH2/2.jpg"
   },
   {
     "brand": "XPPen",
     "pen": "PH3",
     "device": "Star G960S",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "StarG960S",
+      "XPPen Star G960S"
+    ],
     "source": "https://www.xp-pen.com/store/buy/ph03-battery-free-stylus.html",
     "note": "الإصدار العادي من غير Plus.",
     "noteEn": "For the non-Plus model.",
@@ -48,7 +56,7 @@
       "PH03"
     ],
     "penPhoto": 309,
-    "penPhotoSource": "https://www.xp-pen.com/Uploads/images/2020/11/1604909076a24def8af59a1dca.jpg"
+    "penPhotoSource": "https://www.xp-pen.com/Uploads/images/product/detail/20170828/PH3/2.jpg"
   },
   {
     "brand": "XPPen",
@@ -63,7 +71,7 @@
       "PH03"
     ],
     "penPhoto": 309,
-    "penPhotoSource": "https://www.xp-pen.com/Uploads/images/2020/11/1604909076a24def8af59a1dca.jpg"
+    "penPhotoSource": "https://www.xp-pen.com/Uploads/images/product/detail/20170828/PH3/2.jpg"
   },
   {
     "brand": "XPPen",
@@ -82,7 +90,12 @@
     "pen": "P01",
     "device": "Deco Fun XS",
     "code": "CT430",
-    "aliases": [],
+    "aliases": [
+      "XPPen Deco Fun XS (Black)",
+      "XPPen Deco Fun XS (Space Blue)",
+      "XPPen Deco Fun XS (Green)",
+      "XPPen Deco Fun XS (Carmine Red)"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -95,7 +108,12 @@
     "pen": "P01",
     "device": "Deco Fun S",
     "code": "CT640",
-    "aliases": [],
+    "aliases": [
+      "XPPen Deco Fun S (Black)",
+      "XPPen Deco Fun S (Space Blue)",
+      "XPPen Deco Fun S (Green)",
+      "XPPen Deco Fun S (Carmine Red)"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -108,7 +126,9 @@
     "pen": "P01",
     "device": "Deco Fun L",
     "code": "CT1060",
-    "aliases": [],
+    "aliases": [
+      "XPPen Deco Fun L (Black)"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -157,7 +177,10 @@
     "pen": "P01",
     "device": "Star G430S",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "StarG430S",
+      "XPPen Star G430S"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -170,7 +193,10 @@
     "pen": "P01",
     "device": "Star G540",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "StarG540",
+      "XPPen Star G540"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -219,7 +245,10 @@
     "pen": "P01",
     "device": "Star G640",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "StarG640",
+      "XPPen Star G640"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "اتأكد إن الكود بينتهي بـ 640 من غير حرف S.",
     "noteEn": "Check that the code ends in 640 without an S.",
@@ -268,7 +297,10 @@
     "pen": "P03S",
     "device": "Artist 10S",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Artist10S",
+      "XPPen Artist 10S"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -293,7 +325,10 @@
     "pen": "P03S",
     "device": "Artist 15.6",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Artist15.6",
+      "XPPen Artist 15.6"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -342,7 +377,10 @@
     "pen": "P02",
     "device": "Artist 16",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Artist16",
+      "XPPen Artist16"
+    ],
     "source": "https://www.xp-pen.com/product/p02-battery-stylus.html",
     "note": "للإصدار الأصلي بقلم قابل للشحن.",
     "noteEn": "For the original model with a rechargeable stylus.",
@@ -373,7 +411,10 @@
     "pen": "P06",
     "device": "Deco 02",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Deco02",
+      "XPPen Deco 02"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -398,7 +439,10 @@
     "pen": "P05R",
     "device": "Artist 15.6 Pro",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Artist15.6 Pro",
+      "XPPen Artist 15.6 Pro"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -412,7 +456,9 @@
     "device": "Deco Pro S",
     "code": "",
     "aliases": [
-      "Deco Pro Small"
+      "Deco Pro Small",
+      "DecoProS",
+      "XPPen Deco Pro (Small)"
     ],
     "source": "https://www.xp-pen.com/ie-store/buy/pa1-battery-free-stylus.html",
     "note": "للجيل الأول من Deco Pro.",
@@ -427,7 +473,9 @@
     "device": "Deco Pro M",
     "code": "",
     "aliases": [
-      "Deco Pro Medium"
+      "Deco Pro Medium",
+      "DecoProM",
+      "XPPen Deco Pro (Medium)"
     ],
     "source": "https://www.xp-pen.com/ie-store/buy/pa1-battery-free-stylus.html",
     "note": "للجيل الأول من Deco Pro.",
@@ -441,7 +489,10 @@
     "pen": "PA1",
     "device": "Deco Pro SW",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "DecoProSw",
+      "XPPen Deco Pro SW"
+    ],
     "source": "https://www.xp-pen.com/ie-store/buy/pa1-battery-free-stylus.html",
     "note": "للجيل الأول من Deco Pro.",
     "noteEn": "For the first-generation Deco Pro.",
@@ -454,7 +505,10 @@
     "pen": "PA1",
     "device": "Deco Pro MW",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "DecoProMW",
+      "XPPen Deco Pro MW"
+    ],
     "source": "https://www.xp-pen.com/ie-store/buy/pa1-battery-free-stylus.html",
     "note": "للجيل الأول من Deco Pro.",
     "noteEn": "For the first-generation Deco Pro.",
@@ -467,7 +521,10 @@
     "pen": "PA2",
     "device": "Artist 12 Pro",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Artist12Pro",
+      "XPPen Artist 12 Pro"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -480,7 +537,12 @@
     "pen": "PA2",
     "device": "Artist 13.3 Pro",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Artist13.3 Pro",
+      "XPPen Artist 13.3 Pro",
+      "XP-Pen Artist13.3 Pro (Holiday Edition)",
+      "XPPen Artist13.3 Pro (Holiday Edition)"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -493,7 +555,10 @@
     "pen": "PA2",
     "device": "Artist 15.6 Pro",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Artist15.6 Pro",
+      "XPPen Artist 15.6 Pro"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -507,7 +572,9 @@
     "device": "Artist 22R Pro",
     "code": "",
     "aliases": [
-      "Artist Pro 22R"
+      "Artist Pro 22R",
+      "Artist22RPro",
+      "XPPen Artist Pro 22R"
     ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
@@ -521,7 +588,10 @@
     "pen": "PA2",
     "device": "Artist 24 Pro",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Artist24Pro",
+      "XPPen Artist 24 Pro"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -547,7 +617,8 @@
     "device": "Innovator 16",
     "code": "ID160F",
     "aliases": [
-      "Innovator Display 16"
+      "Innovator Display 16",
+      "XPPen Innovator Display 16"
     ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
@@ -562,7 +633,8 @@
     "device": "Artist 22 (2nd Gen)",
     "code": "CD220F",
     "aliases": [
-      "Artist 22 (Gen 2)"
+      "Artist 22 (Gen 2)",
+      "XPPen Artist 22 (2nd Generation)"
     ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
@@ -600,7 +672,10 @@
     "pen": "P05",
     "device": "Artist 13.3 V2",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Artist13.3 V2",
+      "XPPen Artist 13.3 V2"
+    ],
     "source": "https://www.xp-pen.com/product/p05-battery-free-stylus.html",
     "note": "",
     "noteEn": "",
@@ -613,7 +688,10 @@
     "pen": "P05",
     "device": "Artist 15.6",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Artist15.6",
+      "XPPen Artist 15.6"
+    ],
     "source": "https://www.xp-pen.com/product/p05-battery-free-stylus.html",
     "note": "",
     "noteEn": "",
@@ -626,7 +704,14 @@
     "pen": "P05",
     "device": "Deco 01 V2",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Deco01v2",
+      "XPPen Deco 01 V2 - black",
+      "Deco01v2_PK",
+      "XPPen Deco 01 V2 - Pink",
+      "Deco01v2_G",
+      "XPPen Deco 01 V2 - Green"
+    ],
     "source": "https://www.xp-pen.com/product/p05-battery-free-stylus.html",
     "note": "",
     "noteEn": "",
@@ -639,7 +724,10 @@
     "pen": "P05",
     "device": "Star 06C",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Star06c",
+      "XPPen Star 06C"
+    ],
     "source": "https://www.xp-pen.com/product/p05-battery-free-stylus.html",
     "note": "",
     "noteEn": "",
@@ -652,7 +740,10 @@
     "pen": "P05",
     "device": "Star G640S",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "StarG640S",
+      "XPPen Star G640S"
+    ],
     "source": "https://www.xp-pen.com/product/p05-battery-free-stylus.html",
     "note": "اتأكد من حرف S ورقم الإصدار على ظهر الجهاز.",
     "noteEn": "Check for the S and revision on the back of the tablet.",
@@ -665,7 +756,14 @@
     "pen": "P05D",
     "device": "Deco 01 V2",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Deco01v2",
+      "XPPen Deco 01 V2 - black",
+      "Deco01v2_PK",
+      "XPPen Deco 01 V2 - Pink",
+      "Deco01v2_G",
+      "XPPen Deco 01 V2 - Green"
+    ],
     "source": "https://www.xp-pen.com/product/p05d-battery-free-stylus.html",
     "note": "",
     "noteEn": "",
@@ -678,7 +776,12 @@
     "pen": "P05D",
     "device": "Deco 01 V3",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Deco01v3",
+      "XPPen Deco 01 V3 - BLACK",
+      "XPPen Deco 01 V3 - PINK",
+      "XPPen Deco 01 V3 - GREEN"
+    ],
     "source": "https://www.xp-pen.com/product/p05d-battery-free-stylus.html",
     "note": "",
     "noteEn": "",
@@ -703,7 +806,10 @@
     "pen": "P05D",
     "device": "Deco mini7",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "DecoMini7",
+      "XPPen Deco mini7"
+    ],
     "source": "https://www.xp-pen.com/product/p05d-battery-free-stylus.html",
     "note": "",
     "noteEn": "",
@@ -716,7 +822,10 @@
     "pen": "P05D",
     "device": "Deco mini7 V2",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "DecoMini7V2",
+      "XPPen Deco mini7 V2"
+    ],
     "source": "https://www.xp-pen.com/product/p05d-battery-free-stylus.html",
     "note": "",
     "noteEn": "",
@@ -729,7 +838,10 @@
     "pen": "P05D",
     "device": "Deco mini4",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "DecoMini4",
+      "XPPen Deco mini4"
+    ],
     "source": "https://www.xp-pen.com/product/p05d-battery-free-stylus.html",
     "note": "",
     "noteEn": "",
@@ -754,7 +866,10 @@
     "pen": "P05D",
     "device": "Star 06C",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Star06c",
+      "XPPen Star 06C"
+    ],
     "source": "https://www.xp-pen.com/product/p05d-battery-free-stylus.html",
     "note": "",
     "noteEn": "",
@@ -767,7 +882,10 @@
     "pen": "P05D",
     "device": "Artist 13.3 V2",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Artist13.3 V2",
+      "XPPen Artist 13.3 V2"
+    ],
     "source": "https://www.xp-pen.com/product/p05d-battery-free-stylus.html",
     "note": "",
     "noteEn": "",
@@ -780,7 +898,10 @@
     "pen": "P05D",
     "device": "Artist 15.6",
     "code": "",
-    "aliases": [],
+    "aliases": [
+      "Artist15.6",
+      "XPPen Artist 15.6"
+    ],
     "source": "https://www.xp-pen.com/product/p05d-battery-free-stylus.html",
     "note": "",
     "noteEn": "",
@@ -805,7 +926,9 @@
     "pen": "PN01D",
     "device": "Deco 640",
     "code": "IT640",
-    "aliases": [],
+    "aliases": [
+      "XPPen Deco 640"
+    ],
     "source": "https://www.xp-pen.com/store/buy/pn01d-battery-free-stylus.html",
     "note": "",
     "noteEn": "",
@@ -816,7 +939,14 @@
     "pen": "X3 Elite",
     "device": "Deco L",
     "code": "IT1060",
-    "aliases": [],
+    "aliases": [
+      "IT1060_BK",
+      "XPPen Deco L- Black",
+      "IT1060_PK",
+      "XPPen Deco L - Pink",
+      "IT1060_BE",
+      "XPPen Deco L - Blue"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -827,7 +957,16 @@
     "pen": "X3 Elite",
     "device": "Deco LW",
     "code": "IT1060B",
-    "aliases": [],
+    "aliases": [
+      "IT1060B-BK",
+      "XPPen Deco LW - Black",
+      "IT1060B-PK",
+      "XPPen Deco LW - Pink",
+      "IT1060B-G",
+      "XPPen Deco LW - Green",
+      "IT1060B-BE",
+      "XPPen Deco LW - Blue"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -838,7 +977,16 @@
     "pen": "X3 Elite",
     "device": "Deco M",
     "code": "IT850",
-    "aliases": [],
+    "aliases": [
+      "IT850_BK",
+      "XPPen Deco M - Black",
+      "IT850_PK",
+      "XPPen Deco M - pink",
+      "IT850_G",
+      "XPPen Deco M - Green",
+      "IT850_BE",
+      "XPPen Deco M - Blue"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -849,7 +997,16 @@
     "pen": "X3 Elite",
     "device": "Deco MW",
     "code": "IT850B",
-    "aliases": [],
+    "aliases": [
+      "IT850B-BK",
+      "XPPen Deco MW-Black",
+      "IT850B-P",
+      "XPPen Deco MW-pink",
+      "IT850B-BE",
+      "XPPen Deco MW-Blue",
+      "IT850B-G",
+      "XPPen Deco MW- Green"
+    ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
     "noteEn": "",
@@ -861,7 +1018,15 @@
     "device": "Artist 10 (2nd Gen)",
     "code": "CD100FH",
     "aliases": [
-      "Artist 10 (Gen 2)"
+      "Artist 10 (Gen 2)",
+      "CD100FH_BK",
+      "XPPen Artist 10 (2nd Gen) - Black",
+      "CD100FH_PK",
+      "XPPen Artist 10 (2nd Gen) Pink",
+      "CD100FH_G",
+      "XPPen Artist 10 (2nd Gen) -Green",
+      "CD100FH_BE",
+      "XPPen Artist 10 (2nd Gen) - Blue"
     ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
@@ -874,7 +1039,16 @@
     "device": "Artist 12 (2nd Gen)",
     "code": "CD120FH",
     "aliases": [
-      "Artist 12 (Gen 2)"
+      "Artist 12 (Gen 2)",
+      "CD120FH_BK",
+      "XPPen Artist 12 (2nd Gen) - BLACK",
+      "XPPen Artist 12 (2nd Gen) Le Petit Prince Edition",
+      "CD120FH_PK",
+      "XPPen Artist 12 (2nd Gen) - Pink",
+      "CD120FH_G",
+      "XPPen Artist 12 (2nd Gen) - green",
+      "CD120FH_BE",
+      "XPPen Artist 12 (2nd Gen) - Blue"
     ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
@@ -887,7 +1061,15 @@
     "device": "Artist 13 (2nd Gen)",
     "code": "CD130FH",
     "aliases": [
-      "Artist 13 (Gen 2)"
+      "Artist 13 (Gen 2)",
+      "CD130FH_BK",
+      "XPPen Artist 13 (2nd Gen)-BLACK",
+      "CD130FH_G",
+      "XPPen Artist 13 (2nd Gen)-Green",
+      "CD130FH_BE",
+      "XPPen Artist 13 (2nd Gen)-blue",
+      "CD130FH-PK",
+      "XPPen Artist 13 (2nd Gen) - Pink"
     ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
@@ -900,7 +1082,16 @@
     "device": "Artist 16 (2nd Gen)",
     "code": "CD160FH",
     "aliases": [
-      "Artist 16 (Gen 2)"
+      "Artist 16 (Gen 2)",
+      "CD160FH_BK",
+      "XPPen Artist 16 (2nd Gen)-Black",
+      "XPPen Artist 16 (2nd Gen) - Le Petit Prince Edition",
+      "CD160FH_PK",
+      "XPPen Artist 16 (2nd Gen)-Pink",
+      "CD160FH_G",
+      "XPPen Artist 16 (2nd Gen)-Green",
+      "CD160FH_BE",
+      "XPPen Artist 16 (2nd Gen)-Blue"
     ],
     "source": "https://www.xp-pen.com/series/stylus-pen-for-drawing-tablets.html",
     "note": "",
@@ -912,7 +1103,14 @@
     "pen": "X3 Elite Plus",
     "device": "Deco L",
     "code": "IT1060",
-    "aliases": [],
+    "aliases": [
+      "IT1060_BK",
+      "XPPen Deco L- Black",
+      "IT1060_PK",
+      "XPPen Deco L - Pink",
+      "IT1060_BE",
+      "XPPen Deco L - Blue"
+    ],
     "source": "https://www.xp-pen.com/store/buy/x3-elite-plus-stylus.html",
     "note": "",
     "noteEn": "",
@@ -923,7 +1121,16 @@
     "pen": "X3 Elite Plus",
     "device": "Deco LW",
     "code": "IT1060B",
-    "aliases": [],
+    "aliases": [
+      "IT1060B-BK",
+      "XPPen Deco LW - Black",
+      "IT1060B-PK",
+      "XPPen Deco LW - Pink",
+      "IT1060B-G",
+      "XPPen Deco LW - Green",
+      "IT1060B-BE",
+      "XPPen Deco LW - Blue"
+    ],
     "source": "https://www.xp-pen.com/store/buy/x3-elite-plus-stylus.html",
     "note": "",
     "noteEn": "",
@@ -934,7 +1141,16 @@
     "pen": "X3 Elite Plus",
     "device": "Deco M",
     "code": "IT850",
-    "aliases": [],
+    "aliases": [
+      "IT850_BK",
+      "XPPen Deco M - Black",
+      "IT850_PK",
+      "XPPen Deco M - pink",
+      "IT850_G",
+      "XPPen Deco M - Green",
+      "IT850_BE",
+      "XPPen Deco M - Blue"
+    ],
     "source": "https://www.xp-pen.com/store/buy/x3-elite-plus-stylus.html",
     "note": "",
     "noteEn": "",
@@ -945,7 +1161,16 @@
     "pen": "X3 Elite Plus",
     "device": "Deco MW",
     "code": "IT850B",
-    "aliases": [],
+    "aliases": [
+      "IT850B-BK",
+      "XPPen Deco MW-Black",
+      "IT850B-P",
+      "XPPen Deco MW-pink",
+      "IT850B-BE",
+      "XPPen Deco MW-Blue",
+      "IT850B-G",
+      "XPPen Deco MW- Green"
+    ],
     "source": "https://www.xp-pen.com/store/buy/x3-elite-plus-stylus.html",
     "note": "",
     "noteEn": "",
@@ -957,7 +1182,15 @@
     "device": "Artist 10 (2nd Gen)",
     "code": "CD100FH",
     "aliases": [
-      "Artist 10 (Gen 2)"
+      "Artist 10 (Gen 2)",
+      "CD100FH_BK",
+      "XPPen Artist 10 (2nd Gen) - Black",
+      "CD100FH_PK",
+      "XPPen Artist 10 (2nd Gen) Pink",
+      "CD100FH_G",
+      "XPPen Artist 10 (2nd Gen) -Green",
+      "CD100FH_BE",
+      "XPPen Artist 10 (2nd Gen) - Blue"
     ],
     "source": "https://www.xp-pen.com/store/buy/x3-elite-plus-stylus.html",
     "note": "",
@@ -970,7 +1203,16 @@
     "device": "Artist 12 (2nd Gen)",
     "code": "CD120FH",
     "aliases": [
-      "Artist 12 (Gen 2)"
+      "Artist 12 (Gen 2)",
+      "CD120FH_BK",
+      "XPPen Artist 12 (2nd Gen) - BLACK",
+      "XPPen Artist 12 (2nd Gen) Le Petit Prince Edition",
+      "CD120FH_PK",
+      "XPPen Artist 12 (2nd Gen) - Pink",
+      "CD120FH_G",
+      "XPPen Artist 12 (2nd Gen) - green",
+      "CD120FH_BE",
+      "XPPen Artist 12 (2nd Gen) - Blue"
     ],
     "source": "https://www.xp-pen.com/store/buy/x3-elite-plus-stylus.html",
     "note": "",
@@ -983,7 +1225,15 @@
     "device": "Artist 13 (2nd Gen)",
     "code": "CD130FH",
     "aliases": [
-      "Artist 13 (Gen 2)"
+      "Artist 13 (Gen 2)",
+      "CD130FH_BK",
+      "XPPen Artist 13 (2nd Gen)-BLACK",
+      "CD130FH_G",
+      "XPPen Artist 13 (2nd Gen)-Green",
+      "CD130FH_BE",
+      "XPPen Artist 13 (2nd Gen)-blue",
+      "CD130FH-PK",
+      "XPPen Artist 13 (2nd Gen) - Pink"
     ],
     "source": "https://www.xp-pen.com/store/buy/x3-elite-plus-stylus.html",
     "note": "",
@@ -996,7 +1246,16 @@
     "device": "Artist 16 (2nd Gen)",
     "code": "CD160FH",
     "aliases": [
-      "Artist 16 (Gen 2)"
+      "Artist 16 (Gen 2)",
+      "CD160FH_BK",
+      "XPPen Artist 16 (2nd Gen)-Black",
+      "XPPen Artist 16 (2nd Gen) - Le Petit Prince Edition",
+      "CD160FH_PK",
+      "XPPen Artist 16 (2nd Gen)-Pink",
+      "CD160FH_G",
+      "XPPen Artist 16 (2nd Gen)-Green",
+      "CD160FH_BE",
+      "XPPen Artist 16 (2nd Gen)-Blue"
     ],
     "source": "https://www.xp-pen.com/store/buy/x3-elite-plus-stylus.html",
     "note": "",
@@ -1008,7 +1267,9 @@
     "pen": "X3 Elite Plus",
     "device": "Artist Pro 16",
     "code": "ID160F-E",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 16"
+    ],
     "source": "https://www.xp-pen.com/product/artist-pro-16.html",
     "note": "راجع كود ID160F-E لأن الجيل التاني له قلم مختلف.",
     "noteEn": "Check for ID160F-E. Gen 2 uses a different stylus.",
@@ -1021,7 +1282,8 @@
     "code": "CD121FH",
     "aliases": [
       "Artist 12 (3rd Gen)",
-      "Artist 12 (Gen 3)"
+      "Artist 12 (Gen 3)",
+      "XPPen Artist 12 3rd - BLACK"
     ],
     "source": "https://www.xp-pen.com/store/buy/x4-smart-chip-stylus.html",
     "note": "",
@@ -1040,7 +1302,8 @@
     "code": "CD161FH",
     "aliases": [
       "Artist 16 (3rd Gen)",
-      "Artist 16 (Gen 3)"
+      "Artist 16 (Gen 3)",
+      "XPPen Artist 16 3rd - BLACK"
     ],
     "source": "https://www.xp-pen.com/store/buy/x4-smart-chip-stylus.html",
     "note": "",
@@ -1075,7 +1338,9 @@
     "pen": "X4",
     "device": "Magic Pro 13",
     "code": "MDP1311",
-    "aliases": [],
+    "aliases": [
+      "XPPen Magic Pro 13 Professional Drawing Pad (all in one)"
+    ],
     "source": "https://www.xp-pen.com/store/buy/x4-smart-chip-stylus.html",
     "note": "",
     "noteEn": "",
@@ -1092,7 +1357,8 @@
     "device": "Deco Pro MW (Gen 2)",
     "code": "MT0962B",
     "aliases": [
-      "Deco Pro MW (2nd Gen)"
+      "Deco Pro MW (2nd Gen)",
+      "XPPen Deco Pro MW (Gen 2)"
     ],
     "source": "https://www.xp-pen.com/product/x3-pro-smart-chip-stylus.html",
     "note": "",
@@ -1111,7 +1377,8 @@
     "device": "Deco Pro LW (Gen 2)",
     "code": "MT1172B",
     "aliases": [
-      "Deco Pro LW (2nd Gen)"
+      "Deco Pro LW (2nd Gen)",
+      "XPPen Deco Pro LW (Gen 2)"
     ],
     "source": "https://www.xp-pen.com/product/x3-pro-smart-chip-stylus.html",
     "note": "",
@@ -1130,7 +1397,8 @@
     "device": "Deco Pro XLW (Gen 2)",
     "code": "MT1592B",
     "aliases": [
-      "Deco Pro XLW (2nd Gen)"
+      "Deco Pro XLW (2nd Gen)",
+      "XPPen Deco Pro XLW (Gen 2)"
     ],
     "source": "https://www.xp-pen.com/product/x3-pro-smart-chip-stylus.html",
     "note": "",
@@ -1148,7 +1416,9 @@
     "pen": "X3 Pro",
     "device": "Artist Pro 14 (Gen 2)",
     "code": "MD140FH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 14 (Gen 2)"
+    ],
     "source": "https://www.xp-pen.com/product/x3-pro-smart-chip-stylus.html",
     "note": "",
     "noteEn": "",
@@ -1165,7 +1435,9 @@
     "pen": "X3 Pro",
     "device": "Artist Pro 16 (Gen 2)",
     "code": "MD160QH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 16 (Gen 2)"
+    ],
     "source": "https://www.xp-pen.com/product/x3-pro-smart-chip-stylus.html",
     "note": "",
     "noteEn": "",
@@ -1183,7 +1455,8 @@
     "device": "Deco Pro MW (Gen 2)",
     "code": "MT0962B",
     "aliases": [
-      "Deco Pro MW (2nd Gen)"
+      "Deco Pro MW (2nd Gen)",
+      "XPPen Deco Pro MW (Gen 2)"
     ],
     "source": "https://www.xp-pen.com/product/x3-pro-roller-stylus",
     "note": "",
@@ -1201,7 +1474,8 @@
     "device": "Deco Pro LW (Gen 2)",
     "code": "MT1172B",
     "aliases": [
-      "Deco Pro LW (2nd Gen)"
+      "Deco Pro LW (2nd Gen)",
+      "XPPen Deco Pro LW (Gen 2)"
     ],
     "source": "https://www.xp-pen.com/product/x3-pro-roller-stylus",
     "note": "",
@@ -1219,7 +1493,8 @@
     "device": "Deco Pro XLW (Gen 2)",
     "code": "MT1592B",
     "aliases": [
-      "Deco Pro XLW (2nd Gen)"
+      "Deco Pro XLW (2nd Gen)",
+      "XPPen Deco Pro XLW (Gen 2)"
     ],
     "source": "https://www.xp-pen.com/product/x3-pro-roller-stylus",
     "note": "",
@@ -1236,7 +1511,9 @@
     "pen": "X3 Pro Roller",
     "device": "Artist Pro 14 (Gen 2)",
     "code": "MD140FH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 14 (Gen 2)"
+    ],
     "source": "https://www.xp-pen.com/product/x3-pro-roller-stylus",
     "note": "",
     "noteEn": "",
@@ -1252,7 +1529,9 @@
     "pen": "X3 Pro Roller",
     "device": "Artist Pro 16 (Gen 2)",
     "code": "MD160QH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 16 (Gen 2)"
+    ],
     "source": "https://www.xp-pen.com/product/x3-pro-roller-stylus",
     "note": "",
     "noteEn": "",
@@ -1268,7 +1547,9 @@
     "pen": "X3 Pro Roller",
     "device": "Artist Pro 24 (Gen 2) 4K",
     "code": "MD240UH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 24 (Gen2) Drawing Display - 4K"
+    ],
     "source": "https://www.xp-pen.com/product/x3-pro-roller-stylus",
     "note": "",
     "noteEn": "",
@@ -1299,7 +1580,9 @@
     "pen": "X3 Pro Roller",
     "device": "Artist 22 Plus",
     "code": "MD220FH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist 22 Plus (16K) Pressure Levels"
+    ],
     "source": "https://www.xp-pen.com/product/x3-pro-roller-stylus",
     "note": "",
     "noteEn": "",
@@ -1316,7 +1599,8 @@
     "device": "Deco Pro MW (Gen 2)",
     "code": "MT0962B",
     "aliases": [
-      "Deco Pro MW (2nd Gen)"
+      "Deco Pro MW (2nd Gen)",
+      "XPPen Deco Pro MW (Gen 2)"
     ],
     "source": "https://www.xp-pen.com/store/buy/x3-pro-slim-stylus.html",
     "note": "",
@@ -1334,7 +1618,8 @@
     "device": "Deco Pro LW (Gen 2)",
     "code": "MT1172B",
     "aliases": [
-      "Deco Pro LW (2nd Gen)"
+      "Deco Pro LW (2nd Gen)",
+      "XPPen Deco Pro LW (Gen 2)"
     ],
     "source": "https://www.xp-pen.com/store/buy/x3-pro-slim-stylus.html",
     "note": "",
@@ -1352,7 +1637,8 @@
     "device": "Deco Pro XLW (Gen 2)",
     "code": "MT1592B",
     "aliases": [
-      "Deco Pro XLW (2nd Gen)"
+      "Deco Pro XLW (2nd Gen)",
+      "XPPen Deco Pro XLW (Gen 2)"
     ],
     "source": "https://www.xp-pen.com/store/buy/x3-pro-slim-stylus.html",
     "note": "",
@@ -1369,7 +1655,9 @@
     "pen": "X3 Pro Slim",
     "device": "Artist Pro 14 (Gen 2)",
     "code": "MD140FH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 14 (Gen 2)"
+    ],
     "source": "https://www.xp-pen.com/store/buy/x3-pro-slim-stylus.html",
     "note": "",
     "noteEn": "",
@@ -1385,7 +1673,9 @@
     "pen": "X3 Pro Slim",
     "device": "Artist Pro 16 (Gen 2)",
     "code": "MD160QH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 16 (Gen 2)"
+    ],
     "source": "https://www.xp-pen.com/store/buy/x3-pro-slim-stylus.html",
     "note": "",
     "noteEn": "",
@@ -1418,7 +1708,9 @@
     "pen": "X3 Pro",
     "device": "Artist Pro 24 (Gen 2) 4K",
     "code": "MD240UH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 24 (Gen2) Drawing Display - 4K"
+    ],
     "source": "https://www.xp-pen.com/store/buy/x3-pro-stylus.html",
     "note": "المتجر بيحدد نسخة القلم PD21C.",
     "noteEn": "The store specifies the PD21C stylus.",
@@ -1451,7 +1743,9 @@
     "pen": "X3 Pro",
     "device": "Artist 22 Plus",
     "code": "MD220FH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist 22 Plus (16K) Pressure Levels"
+    ],
     "source": "https://www.xp-pen.com/store/buy/x3-pro-stylus.html",
     "note": "المتجر بيحدد نسخة القلم PD21C.",
     "noteEn": "The store specifies the PD21C stylus.",
@@ -1468,7 +1762,9 @@
     "pen": "X3 Pro",
     "device": "Artist Pro 22 (Gen 2)",
     "code": "MD220QH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 22 (Gen2) Drawing Display - QHD"
+    ],
     "source": "https://www.xp-pen.com/store/buy/x3-pro-stylus.html",
     "note": "المتجر بيحدد نسخة القلم PD21C.",
     "noteEn": "The store specifies the PD21C stylus.",
@@ -1485,7 +1781,9 @@
     "pen": "X3 Pro",
     "device": "Artist Pro 27 (Gen 2) Touch",
     "code": "MD270UH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 27 (Gen 2) - Touch"
+    ],
     "source": "https://www.xp-pen.com/store/buy/x3-pro-stylus.html",
     "note": "المتجر بيحدد نسخة القلم PD21C.",
     "noteEn": "The store specifies the PD21C stylus.",
@@ -1502,7 +1800,9 @@
     "pen": "X3 Pro",
     "device": "Artist 13.3 Pro V2",
     "code": "MD130FH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist 13.3 Pro V2"
+    ],
     "source": "https://www.xp-pen.com/store/buy/x3-pro-stylus.html",
     "note": "المتجر بيحدد نسخة القلم PD21C.",
     "noteEn": "The store specifies the PD21C stylus.",
@@ -1519,7 +1819,9 @@
     "pen": "X3 Pro",
     "device": "Artist 15.6 Pro V2",
     "code": "MD160FH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist 15.6 Pro V2"
+    ],
     "source": "https://www.xp-pen.com/store/buy/x3-pro-stylus.html",
     "note": "المتجر بيحدد نسخة القلم PD21C.",
     "noteEn": "The store specifies the PD21C stylus.",
@@ -1536,7 +1838,9 @@
     "pen": "X3 Pro Slim",
     "device": "Artist Pro 24 (Gen 2) 4K",
     "code": "MD240UH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 24 (Gen2) Drawing Display - 4K"
+    ],
     "source": "https://www.xp-pen.com/user-manual/artist-pro-24-gen-2.html",
     "note": "",
     "noteEn": "",
@@ -1567,7 +1871,9 @@
     "pen": "X3 Pro Slim",
     "device": "Artist Pro 27 (Gen 2) Touch",
     "code": "MD270UH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 27 (Gen 2) - Touch"
+    ],
     "source": "https://www.xp-pen.com/product/artist-pro-27-gen-2.html",
     "note": "",
     "noteEn": "",
@@ -1583,7 +1889,9 @@
     "pen": "X3 Pro Slim",
     "device": "Artist Ultra 16",
     "code": "MD160UH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Ultra 16 - 4K OLED"
+    ],
     "source": "https://www.xp-pen.com/faq-0-1975.html",
     "note": "",
     "noteEn": "",
@@ -1614,7 +1922,9 @@
     "pen": "X3 Pro Slim",
     "device": "Artist Pro 19 (Gen 2)",
     "code": "MD180UH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 19 (Gen 2) 4k"
+    ],
     "source": "https://www.xp-pen.com/user-manual/artist-pro-19-gen-2.html",
     "note": "ده إصدار من غير لمس. اختار Slim أو Roller.",
     "noteEn": "For the non-touch display, choose Slim or Roller.",
@@ -1630,7 +1940,9 @@
     "pen": "X3 Pro Slim",
     "device": "Artist Ultra 14",
     "code": "MD140QH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Ultra 14"
+    ],
     "source": "https://www.xp-pen.com/user-manual/artist-ultra-14.html",
     "note": "",
     "noteEn": "",
@@ -1646,7 +1958,9 @@
     "pen": "X3 Pro Roller",
     "device": "Artist Ultra 16",
     "code": "MD160UH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Ultra 16 - 4K OLED"
+    ],
     "source": "https://www.xp-pen.com/faq-0-1975.html",
     "note": "",
     "noteEn": "",
@@ -1677,7 +1991,9 @@
     "pen": "X3 Pro Roller",
     "device": "Artist Pro 19 (Gen 2)",
     "code": "MD180UH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 19 (Gen 2) 4k"
+    ],
     "source": "https://www.xp-pen.com/user-manual/artist-pro-19-gen-2.html",
     "note": "ده إصدار من غير لمس. اختار Slim أو Roller.",
     "noteEn": "For the non-touch display, choose Slim or Roller.",
@@ -1693,7 +2009,9 @@
     "pen": "X3 Pro",
     "device": "Artist Ultra 16",
     "code": "MD160UH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Ultra 16 - 4K OLED"
+    ],
     "source": "https://www.xp-pen.com/faq-0-1975.html",
     "note": "",
     "noteEn": "",
@@ -1726,7 +2044,9 @@
     "pen": "X3 Pro",
     "device": "Artist Ultra 14",
     "code": "MD140QH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Ultra 14"
+    ],
     "source": "https://www.xp-pen.com/user-manual/artist-ultra-14.html",
     "note": "راجع كود القلم PD21D.",
     "noteEn": "Check the PD21D pen code.",
@@ -1743,7 +2063,9 @@
     "pen": "X3 Pro Pencil 2",
     "device": "Magic Note Pad",
     "code": "MNP1095",
-    "aliases": [],
+    "aliases": [
+      "XPPen Magic Note Pad"
+    ],
     "source": "https://www.xp-pen.com/store/buy/magic-note-pad",
     "note": "كود القلم PD04D.",
     "noteEn": "Pen code PD04D.",
@@ -1759,7 +2081,8 @@
     "code": "9494G",
     "aliases": [
       "Magic Drawing Pad 9494G",
-      "Magic Drawing Pad 9494"
+      "Magic Drawing Pad 9494",
+      "XPPen Magic Drawing Pad (all in one tablet)"
     ],
     "source": "https://www.xp-pen.com/store/buy/magic-drawing-pad-pencil.html",
     "note": "لإصدار 9494G بقلم PD04 وزر واحد.",
@@ -1790,7 +2113,9 @@
     "pen": "X3 Pro Roller",
     "device": "Artist Pro 27 (Gen 2) Touch",
     "code": "MD270UH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Pro 27 (Gen 2) - Touch"
+    ],
     "source": "https://www.xp-pen.com/product/artist-pro-27-gen-2.html",
     "note": "",
     "noteEn": "",
@@ -1806,7 +2131,9 @@
     "pen": "X3 Pro Roller",
     "device": "Artist Ultra 14",
     "code": "MD140QH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist Ultra 14"
+    ],
     "source": "https://www.xp-pen.com/store/buy/artist-ultra-14.html",
     "note": "",
     "noteEn": "",
@@ -1822,7 +2149,9 @@
     "pen": "X3 Pro Slim",
     "device": "Artist 22 Plus",
     "code": "MD220FH",
-    "aliases": [],
+    "aliases": [
+      "XPPen Artist 22 Plus (16K) Pressure Levels"
+    ],
     "source": "https://www.xp-pen.com/store/buy/x3-pro-slim-stylus.html",
     "note": "الدعم الفني أكّد التوافق في قسم الأسئلة.",
     "noteEn": "Support confirms compatibility in the product Q&A.",
@@ -2002,7 +2331,9 @@
     "pen": "PE330",
     "device": "GT-156HD V2",
     "code": "GT-156HD V2",
-    "aliases": [],
+    "aliases": [
+      "GT156V2"
+    ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "القلم ده توقف إنتاجه. شوف بديل PEN68D لنفس الموديل.",
     "noteEn": "This pen is discontinued. See PEN68D for the same model.",
@@ -2014,7 +2345,9 @@
     "pen": "PEN68D",
     "device": "GT-156HD V2",
     "code": "GT-156HD V2",
-    "aliases": [],
+    "aliases": [
+      "GT156V2"
+    ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "اتأكد من علامة HD على الموديل قبل الاختيار.",
     "noteEn": "Check for HD on the model before choosing a pen.",
@@ -2026,7 +2359,10 @@
     "pen": "PEN68D",
     "device": "GT-185",
     "code": "GT-185",
-    "aliases": [],
+    "aliases": [
+      "GT185",
+      "Huion GT185"
+    ],
     "source": "https://store.huion.com/eu/products/battery-pen-pen68d",
     "note": "للأجهزة المصنّعة بعد 1 يناير 2017 فقط. راجع تاريخ التصنيع مع دعم Huion.",
     "noteEn": "Only for units made after January 1, 2017. Confirm the manufacture date with Huion.",
@@ -2090,7 +2426,9 @@
     "device": "GT-220 V2 (8192)",
     "code": "GT-220 V2 (8192)",
     "aliases": [
-      "GT-220 V2"
+      "GT-220 V2",
+      "GT-220 v2",
+      "Huion GT-220 v2"
     ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "لنسخة 8192 مستوى ضغط فقط.",
@@ -2104,7 +2442,9 @@
     "pen": "PEN68",
     "device": "H58L",
     "code": "H58L",
-    "aliases": [],
+    "aliases": [
+      "Huion H58L"
+    ],
     "source": "https://store.huion.com/global/products/battery-pen-pen68?vid=182",
     "note": "",
     "noteEn": "",
@@ -2117,7 +2457,9 @@
     "pen": "PEN80",
     "device": "H58L",
     "code": "H58L",
-    "aliases": [],
+    "aliases": [
+      "Huion H58L"
+    ],
     "source": "https://store.huion.com/global/products/rechargeable-pen-pen80?vid=185",
     "note": "",
     "noteEn": "",
@@ -2130,7 +2472,9 @@
     "pen": "PEN68",
     "device": "H420",
     "code": "H420",
-    "aliases": [],
+    "aliases": [
+      "Huion H420"
+    ],
     "source": "https://store.huion.com/global/products/battery-pen-pen68?vid=182",
     "note": "",
     "noteEn": "",
@@ -2143,7 +2487,9 @@
     "pen": "PEN80",
     "device": "H420",
     "code": "H420",
-    "aliases": [],
+    "aliases": [
+      "Huion H420"
+    ],
     "source": "https://store.huion.com/global/products/rechargeable-pen-pen80?vid=185",
     "note": "",
     "noteEn": "",
@@ -2253,7 +2599,8 @@
     "device": "HS64",
     "code": "HS64",
     "aliases": [
-      "Inspiroy HS64"
+      "Inspiroy HS64",
+      "HUION HS64"
     ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw100",
     "note": "",
@@ -2269,7 +2616,9 @@
     "code": "HS64 Chips",
     "aliases": [
       "HS64 Chips&Co",
-      "HS64 Special Edition"
+      "HS64 Special Edition",
+      "HS64-chips",
+      "HUION HS64 Chips&Co - Special Edition"
     ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "",
@@ -2283,7 +2632,9 @@
     "pen": "PW110",
     "device": "Inspiroy 2 L",
     "code": "H1061P",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy 2 L (H1061P)"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-pen-pw110",
     "note": "",
     "noteEn": "",
@@ -2296,7 +2647,9 @@
     "pen": "PW550",
     "device": "Inspiroy 2 L",
     "code": "H1061P",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy 2 L (H1061P)"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "",
     "noteEn": "",
@@ -2309,7 +2662,9 @@
     "pen": "PW550S",
     "device": "Inspiroy 2 L",
     "code": "H1061P",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy 2 L (H1061P)"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "",
     "noteEn": "",
@@ -2322,7 +2677,9 @@
     "pen": "PW110",
     "device": "Inspiroy 2 M",
     "code": "H951P",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy 2 M (H951P)"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-pen-pw110",
     "note": "",
     "noteEn": "",
@@ -2335,7 +2692,9 @@
     "pen": "PW550",
     "device": "Inspiroy 2 M",
     "code": "H951P",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy 2 M (H951P)"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "",
     "noteEn": "",
@@ -2348,7 +2707,9 @@
     "pen": "PW550S",
     "device": "Inspiroy 2 M",
     "code": "H951P",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy 2 M (H951P)"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "",
     "noteEn": "",
@@ -2361,7 +2722,9 @@
     "pen": "PW110",
     "device": "Inspiroy 2 S",
     "code": "H641P",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy 2 S (H641P)"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-pen-pw110",
     "note": "",
     "noteEn": "",
@@ -2374,7 +2737,9 @@
     "pen": "PW550",
     "device": "Inspiroy 2 S",
     "code": "H641P",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy 2 S (H641P)"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "",
     "noteEn": "",
@@ -2387,7 +2752,9 @@
     "pen": "PW550S",
     "device": "Inspiroy 2 S",
     "code": "H641P",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy 2 S (H641P)"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "",
     "noteEn": "",
@@ -2400,7 +2767,9 @@
     "pen": "PW500",
     "device": "Inspiroy Dial",
     "code": "Q620M",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy Dial Q620M - black"
+    ],
     "source": "https://store.huion.com/products/battery-free-pen-pw500",
     "note": "",
     "noteEn": "",
@@ -2413,7 +2782,9 @@
     "pen": "PW517",
     "device": "Inspiroy Dial 2",
     "code": "Q630M",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy Dial 2 Q630M - black"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw517",
     "note": "",
     "noteEn": "",
@@ -2426,7 +2797,9 @@
     "pen": "PW550",
     "device": "Inspiroy Dial 2",
     "code": "Q630M",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy Dial 2 Q630M - black"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "",
     "noteEn": "",
@@ -2439,7 +2812,9 @@
     "pen": "PW550S",
     "device": "Inspiroy Dial 2",
     "code": "Q630M",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy Dial 2 Q630M - black"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "",
     "noteEn": "",
@@ -2464,7 +2839,9 @@
     "pen": "PW550S",
     "device": "Inspiroy Frego M",
     "code": "L610",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy Frego M"
+    ],
     "source": "https://support.huion.com/en/support/solutions/articles/44002551726-huion-inspiroy-frego-s-m-faqs",
     "note": "",
     "noteEn": "",
@@ -2477,7 +2854,9 @@
     "pen": "PW550",
     "device": "Inspiroy Frego M",
     "code": "L610",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy Frego M"
+    ],
     "source": "https://www.huion.com/products/inspiroy-frego-m",
     "note": "",
     "noteEn": "",
@@ -2490,7 +2869,9 @@
     "pen": "PW550S",
     "device": "Inspiroy Frego S",
     "code": "L310",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy Frego S"
+    ],
     "source": "https://support.huion.com/en/support/solutions/articles/44002551726-huion-inspiroy-frego-s-m-faqs",
     "note": "",
     "noteEn": "",
@@ -2503,7 +2884,9 @@
     "pen": "PW550",
     "device": "Inspiroy Frego S",
     "code": "L310",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy Frego S"
+    ],
     "source": "https://www.huion.com/products/inspiroy-frego-s",
     "note": "",
     "noteEn": "",
@@ -2516,7 +2899,9 @@
     "pen": "PW517",
     "device": "Inspiroy Giano",
     "code": "G930L",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy Giano G930L- black"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw517",
     "note": "",
     "noteEn": "",
@@ -2529,7 +2914,9 @@
     "pen": "PW550",
     "device": "Inspiroy Giano",
     "code": "G930L",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy Giano G930L- black"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "",
     "noteEn": "",
@@ -2542,7 +2929,9 @@
     "pen": "PW550S",
     "device": "Inspiroy Giano",
     "code": "G930L",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy Giano G930L- black"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "",
     "noteEn": "",
@@ -2591,7 +2980,9 @@
     "pen": "PW100",
     "device": "Inspiroy H420X",
     "code": "H420X",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy H420X"
+    ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "",
     "noteEn": "",
@@ -2616,7 +3007,9 @@
     "pen": "PW100",
     "device": "Inspiroy H580X",
     "code": "H580X",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy H580X"
+    ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "",
     "noteEn": "",
@@ -2629,7 +3022,9 @@
     "pen": "PW100",
     "device": "Inspiroy H610X",
     "code": "H610X",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy H610X"
+    ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "",
     "noteEn": "",
@@ -2654,7 +3049,9 @@
     "pen": "PW100",
     "device": "Inspiroy H950P",
     "code": "H950P",
-    "aliases": [],
+    "aliases": [
+      "HUION Inspiroy Drawing Tablet (H950P)"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw100",
     "note": "",
     "noteEn": "",
@@ -2667,19 +3064,24 @@
     "pen": "PW100",
     "device": "Inspiroy H1060P",
     "code": "H1060P",
-    "aliases": [],
+    "aliases": [
+      "Huion INSPIROY H1060P"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw100",
     "note": "",
     "noteEn": "",
     "penPhoto": 402,
-    "penPhotoSource": "https://www.huion.com/uploadfile/2019/0124/20190124031153812.png"
+    "penPhotoSource": "https://www.huion.com/uploadfile/2019/0124/20190124031153812.png",
+    "photo": 35
   },
   {
     "brand": "Huion",
     "pen": "PW100",
     "device": "Inspiroy H1161",
     "code": "H1161",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy H1161"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw100",
     "note": "",
     "noteEn": "",
@@ -2692,7 +3094,9 @@
     "pen": "PW100",
     "device": "Inspiroy HS610",
     "code": "HS610",
-    "aliases": [],
+    "aliases": [
+      "Huion INSPIROY HS610"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw100",
     "note": "",
     "noteEn": "",
@@ -2705,7 +3109,9 @@
     "pen": "PW500",
     "device": "Inspiroy HS611",
     "code": "HS611",
-    "aliases": [],
+    "aliases": [
+      "Huion INSPIROY HS611 (Space Grey)"
+    ],
     "source": "https://store.huion.com/products/battery-free-pen-pw500",
     "note": "",
     "noteEn": "",
@@ -2730,7 +3136,9 @@
     "pen": "PW517",
     "device": "Inspiroy Keydial",
     "code": "KD200",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy Keydial KD200"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw517",
     "note": "",
     "noteEn": "",
@@ -2743,7 +3151,9 @@
     "pen": "PW550",
     "device": "Inspiroy Keydial",
     "code": "KD200",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy Keydial KD200"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "",
     "noteEn": "",
@@ -2756,7 +3166,9 @@
     "pen": "PW550S",
     "device": "Inspiroy Keydial",
     "code": "KD200",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy Keydial KD200"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "",
     "noteEn": "",
@@ -2793,7 +3205,9 @@
     "pen": "PW400",
     "device": "Inspiroy RTE-100",
     "code": "RTE-100",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy RTE-100"
+    ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "",
     "noteEn": "",
@@ -2806,7 +3220,9 @@
     "pen": "PW400",
     "device": "Inspiroy RTM-500",
     "code": "RTM-500",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy RTM-500"
+    ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "",
     "noteEn": "",
@@ -2819,7 +3235,9 @@
     "pen": "PW400",
     "device": "Inspiroy RTP-700",
     "code": "RTP-700",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy RTP-700"
+    ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "",
     "noteEn": "",
@@ -2832,7 +3250,9 @@
     "pen": "PW400",
     "device": "Inspiroy RTS-300",
     "code": "RTS-300",
-    "aliases": [],
+    "aliases": [
+      "Huion Inspiroy RTS-300"
+    ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "",
     "noteEn": "",
@@ -2929,7 +3349,9 @@
     "pen": "PW517",
     "device": "Kamvas 13",
     "code": "GS1331",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 13 - Without Stand"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw517",
     "note": "اتأكد إن الكود GS1331. نسخة Gen 3 ليها أقلام مختلفة.",
     "noteEn": "Check for GS1331. Gen 3 takes different pens.",
@@ -2942,7 +3364,9 @@
     "pen": "PW550",
     "device": "Kamvas 13",
     "code": "GS1331",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 13 - Without Stand"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "اتأكد إن الكود GS1331. نسخة Gen 3 ليها أقلام مختلفة.",
     "noteEn": "Check for GS1331. Gen 3 takes different pens.",
@@ -2955,7 +3379,9 @@
     "pen": "PW550S",
     "device": "Kamvas 13",
     "code": "GS1331",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 13 - Without Stand"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "اتأكد إن الكود GS1331. نسخة Gen 3 ليها أقلام مختلفة.",
     "noteEn": "Check for GS1331. Gen 3 takes different pens.",
@@ -2968,7 +3394,9 @@
     "pen": "PW600L",
     "device": "Kamvas 13 (Gen 3)",
     "code": "GS1333",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 13 (Gen 3) - with Stand"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-pen-pw600l",
     "note": "",
     "noteEn": "",
@@ -2981,7 +3409,9 @@
     "pen": "PW600",
     "device": "Kamvas 13 (Gen 3)",
     "code": "GS1333",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 13 (Gen 3) - with Stand"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-pen-pw600",
     "note": "",
     "noteEn": "",
@@ -2994,7 +3424,9 @@
     "pen": "PW600S",
     "device": "Kamvas 13 (Gen 3)",
     "code": "GS1333",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 13 (Gen 3) - with Stand"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw600s?vid=1258",
     "note": "",
     "noteEn": "",
@@ -3007,7 +3439,9 @@
     "pen": "PW600A",
     "device": "Kamvas 13 (Gen 3)",
     "code": "GS1333",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 13 (Gen 3) - with Stand"
+    ],
     "source": "https://community.huion.com/blog/what-are-the-differences-between-pw600-pw600s-pw600l-and-pw600a",
     "note": "القلم ده بييجي مع Kamvas Pro 16 V2 وشركة Huion مش بتبيعه منفصل.",
     "noteEn": "Huion bundles this pen with Kamvas Pro 16 V2 and does not sell it separately.",
@@ -3030,7 +3464,9 @@
     "pen": "PW517",
     "device": "Kamvas 16 (2021)",
     "code": "GS1562",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 16 (2021) - Without Stand"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw517",
     "note": "لإصدار 2021 بكود GS1562 فقط.",
     "noteEn": "Only for the 2021 GS1562 revision.",
@@ -3043,7 +3479,9 @@
     "pen": "PW550",
     "device": "Kamvas 16 (2021)",
     "code": "GS1562",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 16 (2021) - Without Stand"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "لإصدار 2021 بكود GS1562 فقط.",
     "noteEn": "Only for the 2021 GS1562 revision.",
@@ -3056,7 +3494,9 @@
     "pen": "PW550S",
     "device": "Kamvas 16 (2021)",
     "code": "GS1562",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 16 (2021) - Without Stand"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "لإصدار 2021 بكود GS1562 فقط.",
     "noteEn": "Only for the 2021 GS1562 revision.",
@@ -3069,7 +3509,10 @@
     "pen": "PW600L",
     "device": "Kamvas 16 (Gen 3)",
     "code": "GS1563",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 16 (Gen 3) - Without Stand",
+      "Huion Kamvas 16 (Gen 3) - With Stand"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-pen-pw600l",
     "note": "",
     "noteEn": "",
@@ -3082,7 +3525,10 @@
     "pen": "PW600",
     "device": "Kamvas 16 (Gen 3)",
     "code": "GS1563",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 16 (Gen 3) - Without Stand",
+      "Huion Kamvas 16 (Gen 3) - With Stand"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-pen-pw600",
     "note": "",
     "noteEn": "",
@@ -3095,7 +3541,10 @@
     "pen": "PW600S",
     "device": "Kamvas 16 (Gen 3)",
     "code": "GS1563",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 16 (Gen 3) - Without Stand",
+      "Huion Kamvas 16 (Gen 3) - With Stand"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw600s?vid=1258",
     "note": "",
     "noteEn": "",
@@ -3108,7 +3557,10 @@
     "pen": "PW600A",
     "device": "Kamvas 16 (Gen 3)",
     "code": "GS1563",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 16 (Gen 3) - Without Stand",
+      "Huion Kamvas 16 (Gen 3) - With Stand"
+    ],
     "source": "https://community.huion.com/blog/what-are-the-differences-between-pw600-pw600s-pw600l-and-pw600a",
     "note": "القلم ده بييجي مع Kamvas Pro 16 V2 وشركة Huion مش بتبيعه منفصل.",
     "noteEn": "Huion bundles this pen with Kamvas Pro 16 V2 and does not sell it separately.",
@@ -3119,7 +3571,9 @@
     "pen": "PW507",
     "device": "Kamvas 20",
     "code": "GS1901",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 20"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw507",
     "note": "للنسخة الأولى بكود GS1901 فقط.",
     "noteEn": "For the original GS1901 revision only.",
@@ -3132,7 +3586,9 @@
     "pen": "PW517",
     "device": "Kamvas 22",
     "code": "GS2201",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 22"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw517",
     "note": "اتأكد إن الكود GS2201. نسخة Gen 3 ليها أقلام مختلفة.",
     "noteEn": "Check for GS2201. Gen 3 takes different pens.",
@@ -3145,7 +3601,9 @@
     "pen": "PW550",
     "device": "Kamvas 22",
     "code": "GS2201",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 22"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "اتأكد إن الكود GS2201. نسخة Gen 3 ليها أقلام مختلفة.",
     "noteEn": "Check for GS2201. Gen 3 takes different pens.",
@@ -3158,7 +3616,9 @@
     "pen": "PW550S",
     "device": "Kamvas 22",
     "code": "GS2201",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 22"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "اتأكد إن الكود GS2201. نسخة Gen 3 ليها أقلام مختلفة.",
     "noteEn": "Check for GS2201. Gen 3 takes different pens.",
@@ -3207,7 +3667,9 @@
     "pen": "PW517",
     "device": "Kamvas 22 Plus",
     "code": "GS2202",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 22 Plus"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw517",
     "note": "",
     "noteEn": "",
@@ -3220,7 +3682,9 @@
     "pen": "PW550",
     "device": "Kamvas 22 Plus",
     "code": "GS2202",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 22 Plus"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "",
     "noteEn": "",
@@ -3233,7 +3697,9 @@
     "pen": "PW550S",
     "device": "Kamvas 22 Plus",
     "code": "GS2202",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 22 Plus"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "",
     "noteEn": "",
@@ -3282,7 +3748,9 @@
     "pen": "PW517",
     "device": "Kamvas 24 Plus",
     "code": "GS2402",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 24 Plus"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw517",
     "note": "",
     "noteEn": "",
@@ -3295,7 +3763,9 @@
     "pen": "PW550",
     "device": "Kamvas 24 Plus",
     "code": "GS2402",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 24 Plus"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "",
     "noteEn": "",
@@ -3308,7 +3778,9 @@
     "pen": "PW550S",
     "device": "Kamvas 24 Plus",
     "code": "GS2402",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas 24 Plus"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "",
     "noteEn": "",
@@ -3321,7 +3793,9 @@
     "pen": "PE330",
     "device": "Kamvas GT-191",
     "code": "GT-191",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas GT-191"
+    ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "القلم ده توقف إنتاجه. شوف بديل PEN68D لنفس الموديل.",
     "noteEn": "This pen is discontinued. See PEN68D for the same model.",
@@ -3334,7 +3808,9 @@
     "pen": "PEN68D",
     "device": "Kamvas GT-191",
     "code": "GT-191",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas GT-191"
+    ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "للنسخة الأولى. لو عندك V2 راجع الرقم التسلسلي.",
     "noteEn": "For the original revision. Check the serial number for V2.",
@@ -3349,7 +3825,8 @@
     "code": "GT-191 V2 (500K)",
     "aliases": [
       "GT-191 V2",
-      "GT-191V2"
+      "GT-191V2",
+      "Huion Kamvas GT-191 V2"
     ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "راجع الرقم التسلسلي على ظهر الشاشة. الخانتين الرابعة والخامسة لازم يكونوا D0.",
@@ -3378,7 +3855,9 @@
     "pen": "PE330",
     "device": "Kamvas GT-221 Pro",
     "code": "GT-221 Pro",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas GT-221 Pro"
+    ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "القلم ده توقف إنتاجه. شوف بديل PEN68D لنفس الموديل.",
     "noteEn": "This pen is discontinued. See PEN68D for the same model.",
@@ -3391,7 +3870,9 @@
     "pen": "PEN68D",
     "device": "Kamvas GT-221 Pro",
     "code": "GT-221 Pro",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas GT-221 Pro"
+    ],
     "source": "https://support.huion.com/ja-JP/support/solutions/articles/44002337828",
     "note": "",
     "noteEn": "",
@@ -3404,7 +3885,9 @@
     "pen": "PW507",
     "device": "Kamvas Pro 12",
     "code": "GT-116",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 12"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw507",
     "note": "",
     "noteEn": "",
@@ -3417,7 +3900,9 @@
     "pen": "PW507",
     "device": "Kamvas Pro 13",
     "code": "GT-133",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 13"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw507",
     "note": "لنسخة GT-133 فقط. راجع الكود لو شاشتك 2.5K.",
     "noteEn": "For GT-133 only. Check the model if you have the 2.5K edition.",
@@ -3430,7 +3915,9 @@
     "pen": "PW517",
     "device": "Kamvas Pro 13 (2.5K)",
     "code": "GT1302",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 13 (2.5K)"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw517",
     "note": "",
     "noteEn": "",
@@ -3443,7 +3930,9 @@
     "pen": "PW550",
     "device": "Kamvas Pro 13 (2.5K)",
     "code": "GT1302",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 13 (2.5K)"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "",
     "noteEn": "",
@@ -3456,7 +3945,9 @@
     "pen": "PW550S",
     "device": "Kamvas Pro 13 (2.5K)",
     "code": "GT1302",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 13 (2.5K)"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "",
     "noteEn": "",
@@ -3469,7 +3960,10 @@
     "pen": "PW507",
     "device": "Kamvas Pro 16",
     "code": "GT-156",
-    "aliases": [],
+    "aliases": [
+      "GT-156 Pro",
+      "Huion Kamvas Pro 16"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw507",
     "note": "لنسخة GT-156 الأولى فقط. راجع الكود لو عندك V2 أو 2.5K أو 4K.",
     "noteEn": "For the original GT-156 only. Check the code if yours is V2, 2.5K or 4K.",
@@ -3482,7 +3976,9 @@
     "pen": "PW517",
     "device": "Kamvas Pro 16 (2.5K)",
     "code": "GT1602",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 16 (2.5K)"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw517",
     "note": "",
     "noteEn": "",
@@ -3495,7 +3991,9 @@
     "pen": "PW550",
     "device": "Kamvas Pro 16 (2.5K)",
     "code": "GT1602",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 16 (2.5K)"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "",
     "noteEn": "",
@@ -3508,7 +4006,9 @@
     "pen": "PW550S",
     "device": "Kamvas Pro 16 (2.5K)",
     "code": "GT1602",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 16 (2.5K)"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "",
     "noteEn": "",
@@ -3521,7 +4021,9 @@
     "pen": "PW517",
     "device": "Kamvas Pro 16 (4K)",
     "code": "GT1561",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 16 (4K) - Silvery Frost"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw517",
     "note": "",
     "noteEn": "",
@@ -3534,7 +4036,9 @@
     "pen": "PW550",
     "device": "Kamvas Pro 16 (4K)",
     "code": "GT1561",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 16 (4K) - Silvery Frost"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "",
     "noteEn": "",
@@ -3547,7 +4051,9 @@
     "pen": "PW550S",
     "device": "Kamvas Pro 16 (4K)",
     "code": "GT1561",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 16 (4K) - Silvery Frost"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "",
     "noteEn": "",
@@ -3750,7 +4256,9 @@
     "pen": "PW500",
     "device": "Kamvas Pro 22 (2019)",
     "code": "GT2201",
-    "aliases": [],
+    "aliases": [
+      "GT-221V2"
+    ],
     "source": "https://store.huion.com/products/battery-free-pen-pw500",
     "note": "",
     "noteEn": "",
@@ -3762,7 +4270,9 @@
     "pen": "PW310",
     "device": "Kamvas Pro 22 (2019)",
     "code": "GT2201",
-    "aliases": [],
+    "aliases": [
+      "GT-221V2"
+    ],
     "source": "https://support.huion.com/en/support/solutions/articles/44002389269-what-are-the-different-types-of-huion-pens-",
     "note": "قلم Scribo بالحبر. استخدمه على ورق علشان تحمي الشاشة.",
     "noteEn": "Scribo is an ink pen. Use paper to protect the screen.",
@@ -3774,7 +4284,9 @@
     "pen": "PW517",
     "device": "Kamvas Pro 24",
     "code": "GT-240",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 24"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw517",
     "note": "اتأكد إن الكود GT-240 قبل اختيار القلم.",
     "noteEn": "Check for GT-240 before choosing a pen.",
@@ -3787,7 +4299,9 @@
     "pen": "PW550",
     "device": "Kamvas Pro 24",
     "code": "GT-240",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 24"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "اتأكد إن الكود GT-240 قبل اختيار القلم.",
     "noteEn": "Check for GT-240 before choosing a pen.",
@@ -3800,7 +4314,9 @@
     "pen": "PW550S",
     "device": "Kamvas Pro 24",
     "code": "GT-240",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 24"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "اتأكد إن الكود GT-240 قبل اختيار القلم.",
     "noteEn": "Check for GT-240 before choosing a pen.",
@@ -3813,7 +4329,9 @@
     "pen": "PW517",
     "device": "Kamvas Pro 24 (4K)",
     "code": "GT2401",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 24(4K)"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw517",
     "note": "",
     "noteEn": "",
@@ -3826,7 +4344,9 @@
     "pen": "PW550",
     "device": "Kamvas Pro 24 (4K)",
     "code": "GT2401",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 24(4K)"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "",
     "noteEn": "",
@@ -3839,7 +4359,9 @@
     "pen": "PW550S",
     "device": "Kamvas Pro 24 (4K)",
     "code": "GT2401",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Pro 24(4K)"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "",
     "noteEn": "",
@@ -3980,7 +4502,9 @@
     "pen": "PW517",
     "device": "Kamvas RDS-160",
     "code": "RDS-160",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas RDS-160"
+    ],
     "source": "https://www.huion.com/products/kamvas-rds-160",
     "note": "",
     "noteEn": "",
@@ -3993,7 +4517,9 @@
     "pen": "PW517",
     "device": "Kamvas RDS-220",
     "code": "RDS-220",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas RDS-220"
+    ],
     "source": "https://www.huion.com/products/kamvas-rds-220",
     "note": "",
     "noteEn": "",
@@ -4006,7 +4532,9 @@
     "pen": "PW550",
     "device": "Kamvas Studio 16",
     "code": "KS1601",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Studio 16 (ALL in One )"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "",
     "noteEn": "",
@@ -4019,7 +4547,9 @@
     "pen": "PW550S",
     "device": "Kamvas Studio 16",
     "code": "KS1601",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Studio 16 (ALL in One )"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "",
     "noteEn": "",
@@ -4044,7 +4574,9 @@
     "pen": "PW550",
     "device": "Kamvas Studio 24",
     "code": "KS2401",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Studio 24 (ALL in One )"
+    ],
     "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
     "note": "",
     "noteEn": "",
@@ -4057,7 +4589,9 @@
     "pen": "PW550S",
     "device": "Kamvas Studio 24",
     "code": "KS2401",
-    "aliases": [],
+    "aliases": [
+      "Huion Kamvas Studio 24 (ALL in One )"
+    ],
     "source": "https://store.huion.com/global/products/battery-free-slim-pen-pw550s",
     "note": "",
     "noteEn": "",
@@ -4099,7 +4633,9 @@
     "device": "New 1060 Plus (8192)",
     "code": "New 1060 Plus (8192)",
     "aliases": [
-      "New 1060 Plus"
+      "New 1060 Plus",
+      "New 1060 PLUS",
+      "Huion New 1060 PLUS"
     ],
     "source": "https://store.huion.com/global/products/battery-pen-pen68?vid=182",
     "note": "لنسخة 8192 مستوى ضغط فقط. اتأكد من الإصدار قبل الاختيار.",
@@ -4114,7 +4650,9 @@
     "device": "New 1060 Plus (8192)",
     "code": "New 1060 Plus (8192)",
     "aliases": [
-      "New 1060 Plus"
+      "New 1060 Plus",
+      "New 1060 PLUS",
+      "Huion New 1060 PLUS"
     ],
     "source": "https://store.huion.com/global/products/rechargeable-pen-pen80?vid=185",
     "note": "لنسخة 8192 مستوى ضغط فقط. اتأكد من الإصدار قبل الاختيار.",
@@ -4128,7 +4666,9 @@
     "pen": "PW320",
     "device": "Note X10",
     "code": "X10",
-    "aliases": [],
+    "aliases": [
+      "Huion Note X10"
+    ],
     "source": "https://www.huion.com/b2b/products/educational/Huion-Note-X10",
     "note": "",
     "noteEn": "",
@@ -4207,7 +4747,8 @@
     "code": "WH1409 V2",
     "aliases": [
       "WH1409-V2",
-      "Inspiroy WH1409 V2"
+      "Inspiroy WH1409 V2",
+      "Huion WH1409 V2"
     ],
     "source": "https://store.huion.com/products/battery-free-pen-pw500",
     "note": "",
@@ -4222,7 +4763,9 @@
     "device": "Turing Lite S",
     "code": "T411",
     "photo": 12,
-    "aliases": [],
+    "aliases": [
+      "DIGIDRAW Turing Lite Pen Tablet - T411"
+    ],
     "source": "https://www.digidraw.com/PenTabletSeries2/T611T411",
     "note": "راجع الكود على ظهر الجهاز للتأكد من إصدار Lite.",
     "noteEn": "Verify the Lite model code on the back of your tablet."
@@ -4234,7 +4777,8 @@
     "code": "T611",
     "photo": 9,
     "aliases": [
-      "Turing Lite L"
+      "Turing Lite L",
+      "DIGIDRAW Turing Lite Pen Tablet - T611"
     ],
     "source": "https://www.digidraw.com/PenTabletSeries2/T611T411",
     "note": "راجع الكود على ظهر الجهاز للتأكد من إصدار Lite.",
@@ -4246,7 +4790,9 @@
     "device": "Turing Smart S",
     "code": "TW410",
     "photo": 14,
-    "aliases": [],
+    "aliases": [
+      "DIGIDRAW Drawing Tablet Turing Smart S"
+    ],
     "source": "https://www.digidraw.com/PenTabletSeries2/TW610TW410",
     "note": "",
     "noteEn": "",
@@ -4259,7 +4805,9 @@
     "device": "Turing Smart M",
     "code": "TW610",
     "photo": 10,
-    "aliases": [],
+    "aliases": [
+      "DIGIDRAW Drawing Tablet Turing Smart M"
+    ],
     "source": "https://www.digidraw.com/PenTabletSeries2/TW610TW410",
     "note": "",
     "noteEn": "",
@@ -4272,7 +4820,9 @@
     "device": "Turing Basic S",
     "code": "T410",
     "photo": 13,
-    "aliases": [],
+    "aliases": [
+      "DIGIDRAW Drawing Tablet Turing Basic S"
+    ],
     "source": "https://www.digidraw.com/PenTabletSeries2/TW610TW410",
     "note": "",
     "noteEn": "",
@@ -4285,7 +4835,9 @@
     "device": "Turing Basic M",
     "code": "T610",
     "photo": 19,
-    "aliases": [],
+    "aliases": [
+      "DIGIDRAW Drawing Tablet Turing Basic M"
+    ],
     "source": "https://www.digidraw.com/PenTabletSeries2/TW610TW410",
     "note": "",
     "noteEn": "",
@@ -4298,7 +4850,9 @@
     "device": "Turing 14 2.5K",
     "code": "D1401",
     "photo": 54,
-    "aliases": [],
+    "aliases": [
+      "DIGIDRAW Turing 14 2.5K"
+    ],
     "source": "https://www.digidraw.com/PenDisplaySeries1/D1401T",
     "note": "",
     "noteEn": "",
@@ -4324,7 +4878,8 @@
     "code": "D1901T",
     "photo": 63,
     "aliases": [
-      "Turing 19 Pro"
+      "Turing 19 Pro",
+      "DIGIDRAW Turing Pro 19 touch - 4K"
     ],
     "source": "https://www.digidraw.com/PenDisplaySeries1/D1401T",
     "note": "",
@@ -4338,7 +4893,9 @@
     "device": "VK430",
     "code": "",
     "photo": 21,
-    "aliases": [],
+    "aliases": [
+      "VEIKK Creator Pop VK430"
+    ],
     "source": "https://veikk.com/products/p05-battery-stylus",
     "note": "",
     "noteEn": ""
@@ -4359,7 +4916,12 @@
     "device": "VK640",
     "code": "",
     "photo": 125,
-    "aliases": [],
+    "aliases": [
+      "Creator VK640",
+      "Creator VK640 V2",
+      "VK640 V2",
+      "VEIKK VK640"
+    ],
     "source": "https://veikk.com/products/p05-battery-stylus",
     "note": "",
     "noteEn": ""
@@ -4420,7 +4982,9 @@
     "device": "VK1060",
     "code": "",
     "photo": 17,
-    "aliases": [],
+    "aliases": [
+      "VEIKK Creator VK1060"
+    ],
     "source": "https://veikk.com/products/p05-battery-stylus",
     "note": "",
     "noteEn": ""
@@ -4441,7 +5005,10 @@
     "device": "Voila L",
     "code": "",
     "photo": 124,
-    "aliases": [],
+    "aliases": [
+      "VO1060",
+      "VEIKK Voila L"
+    ],
     "source": "https://veikk.com/products/p05-battery-stylus",
     "note": "",
     "noteEn": ""
@@ -4492,7 +5059,9 @@
     "device": "M908",
     "code": "",
     "photo": 4,
-    "aliases": [],
+    "aliases": [
+      "UGEE M908 Graphic Tablet"
+    ],
     "source": "https://www.ugee.com/seau/store/accessories/56",
     "note": "",
     "noteEn": ""
@@ -4524,7 +5093,9 @@
     "code": "",
     "photo": 73,
     "aliases": [
-      "UE12+"
+      "UE12+",
+      "UE12 PLUS",
+      "UGEE UE12 PLUS Graphic Display"
     ],
     "source": "https://www.ugee.com/seau/store/accessories/56",
     "note": "",
@@ -4536,7 +5107,9 @@
     "device": "Q6",
     "code": "",
     "photo": 130,
-    "aliases": [],
+    "aliases": [
+      "ugee 6\" Mobile Drawing Tablet Q6"
+    ],
     "source": "https://www.ugee.com/seau/store/accessories/55",
     "note": "",
     "noteEn": ""
@@ -4548,61 +5121,67 @@
     "device": "UE16",
     "code": "",
     "photo": 61,
-    "aliases": [],
+    "aliases": [
+      "UGEE UE16 Graphic Display"
+    ],
     "source": "https://www.ugee.com/drawing-monitors/ue16",
     "note": "",
     "noteEn": ""
   },
   {
     "brand": "UGEE",
-    "pen": "Stylus for S640 / S1060",
+    "pen": "P01D",
     "device": "S640",
     "code": "",
     "photo": 129,
-    "aliases": [],
-    "source": "https://www.ugee.com/seau/store/accessories/stylus",
-    "note": "اختار النسخة المكتوب عليها S640/S640W/S1060/S1060W/M708.",
-    "noteEn": "Choose the S640/S640W/S1060/S1060W/M708 option."
+    "aliases": [
+      "ugee 6.5″ Drawing Tablet S640",
+      "ugee 6.5″ Drawing Tablet S640 - red",
+      "ugee 6.5″ Drawing Tablet S640 - Purple"
+    ],
+    "source": "https://shop.ugee.com/fr/blogs/buying-guides/finding-your-perfect-digital-drawing-stylus",
+    "note": "",
+    "noteEn": ""
   },
   {
     "brand": "UGEE",
-    "pen": "Stylus for S640 / S1060",
+    "pen": "P01D",
     "device": "S640W",
     "code": "",
     "aliases": [],
-    "source": "https://www.ugee.com/seau/store/accessories/stylus",
-    "note": "اختار النسخة المكتوب عليها S640/S640W/S1060/S1060W/M708.",
-    "noteEn": "Choose the S640/S640W/S1060/S1060W/M708 option."
+    "source": "https://shop.ugee.com/fr/blogs/buying-guides/finding-your-perfect-digital-drawing-stylus",
+    "note": "",
+    "noteEn": ""
   },
   {
     "brand": "UGEE",
-    "pen": "Stylus for S640 / S1060",
+    "pen": "P01D",
     "device": "S1060",
     "code": "",
     "aliases": [],
-    "source": "https://www.ugee.com/seau/store/accessories/stylus",
-    "note": "اختار النسخة المكتوب عليها S640/S640W/S1060/S1060W/M708.",
-    "noteEn": "Choose the S640/S640W/S1060/S1060W/M708 option."
+    "source": "https://shop.ugee.com/fr/blogs/buying-guides/finding-your-perfect-digital-drawing-stylus",
+    "note": "",
+    "noteEn": ""
   },
   {
     "brand": "UGEE",
-    "pen": "Stylus for S640 / S1060",
+    "pen": "P01D",
     "device": "S1060W",
     "code": "",
     "aliases": [],
-    "source": "https://www.ugee.com/seau/store/accessories/stylus",
-    "note": "اختار النسخة المكتوب عليها S640/S640W/S1060/S1060W/M708.",
-    "noteEn": "Choose the S640/S640W/S1060/S1060W/M708 option."
+    "source": "https://shop.ugee.com/fr/blogs/buying-guides/finding-your-perfect-digital-drawing-stylus",
+    "note": "",
+    "noteEn": ""
   },
   {
     "brand": "UGEE",
-    "pen": "Stylus for S640 / S1060",
-    "device": "M708",
+    "pen": "P01D",
+    "device": "M708 V3",
     "code": "",
     "aliases": [],
-    "source": "https://www.ugee.com/seau/store/accessories/stylus",
-    "note": "اختار النسخة المكتوب عليها S640/S640W/S1060/S1060W/M708.",
-    "noteEn": "Choose the S640/S640W/S1060/S1060W/M708 option."
+    "source": "https://shop.ugee.com/fr/blogs/buying-guides/finding-your-perfect-digital-drawing-stylus",
+    "note": "اتأكد إن النسخة V3 قبل اختيار القلم.",
+    "noteEn": "Check that this is the V3 revision."
   },
   {
     "brand": "UGEE",
@@ -4621,10 +5200,14 @@
     "device": "Pen Tablet Small",
     "code": "BPH0812W-A",
     "photo": 47,
-    "aliases": [],
+    "aliases": [
+      "Xencelabs Pen Tablet Small - BPH0812W-A"
+    ],
     "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000744126-what-is-the-correct-pen-for-my-xencelabs-device-",
     "note": "",
-    "noteEn": ""
+    "noteEn": "",
+    "penPhoto": 600,
+    "penPhotoSource": "https://www.xencelabs.com/store/Uploads/us/goods/20250707/836715109ae7b4b2c31b36557645f55b.jpg"
   },
   {
     "brand": "Xencelabs",
@@ -4633,10 +5216,14 @@
     "device": "Pen Tablet Small",
     "code": "BPH0812W-A",
     "photo": 47,
-    "aliases": [],
+    "aliases": [
+      "Xencelabs Pen Tablet Small - BPH0812W-A"
+    ],
     "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000744126-what-is-the-correct-pen-for-my-xencelabs-device-",
     "note": "",
-    "noteEn": ""
+    "noteEn": "",
+    "penPhoto": 601,
+    "penPhotoSource": "https://www.xencelabs.com/store/Uploads/us/goods/20250707/2c297f05d82f26c25c50021df3afa70b.jpg"
   },
   {
     "brand": "Xencelabs",
@@ -4647,11 +5234,19 @@
     "photo": 48,
     "aliases": [
       "Medium Bundle",
-      "Special Edition"
+      "Special Edition",
+      "Education Pack",
+      "Pen Tablet Medium V1",
+      "BPH1212W-K02A",
+      "Xencelabs Pen Tablet M -BPH1212W-A",
+      "Xencelabs Pen Tablet Medium Education Pack - BPH1212W-A (10 Pcs)",
+      "Xencelabs Pen Tablet Medium Bundle"
     ],
     "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000744126-what-is-the-correct-pen-for-my-xencelabs-device-",
-    "note": "",
-    "noteEn": ""
+    "note": "للجيل الأول. لو مكتوب V2 بجانب السيريال، اختار Pen Tablet Medium V2.",
+    "noteEn": "First generation. If V2 appears beside the serial number, select Pen Tablet Medium V2.",
+    "penPhoto": 600,
+    "penPhotoSource": "https://www.xencelabs.com/store/Uploads/us/goods/20250707/836715109ae7b4b2c31b36557645f55b.jpg"
   },
   {
     "brand": "Xencelabs",
@@ -4662,23 +5257,37 @@
     "photo": 48,
     "aliases": [
       "Medium Bundle",
-      "Special Edition"
+      "Special Edition",
+      "Education Pack",
+      "Pen Tablet Medium V1",
+      "BPH1212W-K02A",
+      "Xencelabs Pen Tablet M -BPH1212W-A",
+      "Xencelabs Pen Tablet Medium Education Pack - BPH1212W-A (10 Pcs)",
+      "Xencelabs Pen Tablet Medium Bundle"
+    ],
+    "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000744126-what-is-the-correct-pen-for-my-xencelabs-device-",
+    "note": "للجيل الأول. لو مكتوب V2 بجانب السيريال، اختار Pen Tablet Medium V2.",
+    "noteEn": "First generation. If V2 appears beside the serial number, select Pen Tablet Medium V2.",
+    "penPhoto": 601,
+    "penPhotoSource": "https://www.xencelabs.com/store/Uploads/us/goods/20250707/2c297f05d82f26c25c50021df3afa70b.jpg"
+  },
+  {
+    "brand": "Xencelabs",
+    "pen": "3-Button Pen V2",
+    "penCode": "PH35",
+    "device": "Pen Display 16",
+    "code": "",
+    "photo": 188,
+    "aliases": [
+      "LPH1612U-A",
+      "Essentials",
+      "Xencelabs Pen Display 16 Essentials"
     ],
     "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000744126-what-is-the-correct-pen-for-my-xencelabs-device-",
     "note": "",
-    "noteEn": ""
-  },
-  {
-    "brand": "Xencelabs",
-    "pen": "3-Button Pen V2",
-    "penCode": "PH35",
-    "device": "Pen Display 16",
-    "code": "",
-    "photo": 188,
-    "aliases": [],
-    "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000744126-what-is-the-correct-pen-for-my-xencelabs-device-",
-    "note": "",
-    "noteEn": ""
+    "noteEn": "",
+    "penPhoto": 602,
+    "penPhotoSource": "https://www.xencelabs.com/store/Uploads/us/goods/20250707/8dafdd55ac7044b93c95855b3384080f.jpg"
   },
   {
     "brand": "Xencelabs",
@@ -4687,10 +5296,16 @@
     "device": "Pen Display 16",
     "code": "",
     "photo": 188,
-    "aliases": [],
+    "aliases": [
+      "LPH1612U-A",
+      "Essentials",
+      "Xencelabs Pen Display 16 Essentials"
+    ],
     "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000744126-what-is-the-correct-pen-for-my-xencelabs-device-",
     "note": "",
-    "noteEn": ""
+    "noteEn": "",
+    "penPhoto": 603,
+    "penPhotoSource": "https://www.xencelabs.com/store/Uploads/us/goods/20250707/efdc0aa95f192a803192bc723a59a7a6.jpg"
   },
   {
     "brand": "Xencelabs",
@@ -4699,10 +5314,15 @@
     "device": "Pen Display 24",
     "code": "",
     "photo": 187,
-    "aliases": [],
+    "aliases": [
+      "LPH2412U-A",
+      "Xencelabs Pen Display 24"
+    ],
     "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000744126-what-is-the-correct-pen-for-my-xencelabs-device-",
     "note": "",
-    "noteEn": ""
+    "noteEn": "",
+    "penPhoto": 602,
+    "penPhotoSource": "https://www.xencelabs.com/store/Uploads/us/goods/20250707/8dafdd55ac7044b93c95855b3384080f.jpg"
   },
   {
     "brand": "Xencelabs",
@@ -4711,10 +5331,15 @@
     "device": "Pen Display 24",
     "code": "",
     "photo": 187,
-    "aliases": [],
+    "aliases": [
+      "LPH2412U-A",
+      "Xencelabs Pen Display 24"
+    ],
     "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000744126-what-is-the-correct-pen-for-my-xencelabs-device-",
     "note": "",
-    "noteEn": ""
+    "noteEn": "",
+    "penPhoto": 603,
+    "penPhotoSource": "https://www.xencelabs.com/store/Uploads/us/goods/20250707/efdc0aa95f192a803192bc723a59a7a6.jpg"
   },
   {
     "brand": "Wacom",
@@ -4728,7 +5353,16 @@
       "CTL4100WL",
       "CTL4100WLK-N",
       "CTL4100WLE-N",
-      "Intuos Small Bluetooth"
+      "Intuos Small Bluetooth",
+      "Intuos Manga Edition",
+      "CTL-4100WLK-M2",
+      "CTL-4100K-N",
+      "Wacom Intuos CTL-4100K (Small/Black)",
+      "CTL-4100WLK-N",
+      "Wacom Intuos CTL-4100WLK-N Bluetooth (Small/Black)",
+      "CTL-4100WLE-N",
+      "Wacom Intuos CTL-4100WLE-N Bluetooth (Small/Pistachio)",
+      "Wacom Intuos Manga Edition"
     ],
     "source": "https://estore.wacom.com/en-us/accessories/accessories-accessories-pens/wacom-pen-4k-lp1100k.html",
     "note": "",
@@ -4745,7 +5379,13 @@
       "CTL6100WL",
       "CTL6100WLK-N",
       "CTL6100WLE-N",
-      "Intuos Medium Bluetooth"
+      "Intuos Medium Bluetooth",
+      "CTL-6100K",
+      "Wacom Intuos CTL-6100 (Medium/Black)",
+      "CTL-6100WLK-N",
+      "Wacom Intuos CTL-6100WLK-N Bluetooth (Medium/Black)",
+      "CTL-6100WLE-N",
+      "Wacom Intuos CTL-6100WLE-N Bluetooth (Medium/Pistachio)"
     ],
     "source": "https://estore.wacom.com/en-us/accessories/accessories-accessories-pens/wacom-pen-4k-lp1100k.html",
     "note": "",
@@ -4759,7 +5399,8 @@
     "code": "CTL-472",
     "photo": 131,
     "aliases": [
-      "CTL-472-N"
+      "CTL-472-N",
+      "One by Wacom Small - CTL-472-N"
     ],
     "source": "https://estore.wacom.com/en-us/wacom-pen-2k-lp190k.html",
     "note": "",
@@ -4773,7 +5414,9 @@
     "code": "CTL-672",
     "photo": 132,
     "aliases": [
-      "CTL-672-N"
+      "CTL-672-N",
+      "CTL-672/K2-F",
+      "One by Wacom Medium - CTL-672-N"
     ],
     "source": "https://estore.wacom.com/en-us/wacom-pen-2k-lp190k.html",
     "note": "",
@@ -4819,7 +5462,10 @@
     "device": "Cintiq Pro 24 Touch",
     "code": "DTH2420",
     "photo": 191,
-    "aliases": [],
+    "aliases": [
+      "DTH-2420",
+      "Wacom Cintiq Pro 24 - touch"
+    ],
     "source": "https://estore.wacom.com/en-gb/nib-selector/cintiq-pro-cintiq-intuos-pro",
     "note": "",
     "noteEn": ""
@@ -4831,7 +5477,10 @@
     "device": "Cintiq Pro 24",
     "code": "DTK2420",
     "photo": 192,
-    "aliases": [],
+    "aliases": [
+      "DTK-2420",
+      "Wacom Cintiq Pro 24"
+    ],
     "source": "https://estore.wacom.com/en-gb/nib-selector/cintiq-pro-cintiq-intuos-pro",
     "note": "",
     "noteEn": ""
@@ -4843,7 +5492,9 @@
     "device": "Cintiq Pro 16",
     "code": "DTH167",
     "photo": 193,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq Pro 16"
+    ],
     "source": "https://estore.wacom.com/en-gb/nib-selector/cintiq-pro-cintiq-intuos-pro",
     "note": "",
     "noteEn": ""
@@ -4856,7 +5507,9 @@
     "code": "PTH460",
     "photo": 118,
     "aliases": [
-      "Intuos Pro Small"
+      "Intuos Pro Small",
+      "PTH-460K0B",
+      "Wacom Intuos Pro PTH-460K0B (Small, Black, 2019)"
     ],
     "source": "https://estore.wacom.com/en-gb/nib-selector/cintiq-pro-cintiq-intuos-pro",
     "note": "",
@@ -4870,7 +5523,9 @@
     "code": "PTH660",
     "photo": 42,
     "aliases": [
-      "Intuos Pro Medium"
+      "Intuos Pro Medium",
+      "PTH-660-N",
+      "Wacom Intuos Pro PTH-660-N (Medium, Black)"
     ],
     "source": "https://estore.wacom.com/en-gb/nib-selector/cintiq-pro-cintiq-intuos-pro",
     "note": "",
@@ -4884,7 +5539,9 @@
     "code": "PTH860",
     "photo": 117,
     "aliases": [
-      "Intuos Pro Large"
+      "Intuos Pro Large",
+      "PTH-860N",
+      "Wacom Intuos Pro PTH-860N (Large, Black)"
     ],
     "source": "https://estore.wacom.com/en-gb/nib-selector/cintiq-pro-cintiq-intuos-pro",
     "note": "",
@@ -4897,7 +5554,10 @@
     "device": "Cintiq 16 (2019)",
     "code": "DTK1660",
     "photo": 56,
-    "aliases": [],
+    "aliases": [
+      "DTK-1660/K0-BX",
+      "Wacom Cintiq 16"
+    ],
     "source": "https://estore.wacom.com/en-gb/nib-selector/cintiq-pro-cintiq-intuos-pro",
     "note": "",
     "noteEn": ""
@@ -4909,7 +5569,10 @@
     "device": "Cintiq 22",
     "code": "DTK2260",
     "photo": 194,
-    "aliases": [],
+    "aliases": [
+      "DTK-2260/K0",
+      "Wacom Cintiq 22"
+    ],
     "source": "https://estore.wacom.com/en-gb/nib-selector/cintiq-pro-cintiq-intuos-pro",
     "note": "",
     "noteEn": ""
@@ -4922,11 +5585,14 @@
     "code": "PTK470",
     "photo": 38,
     "aliases": [
-      "Intuos Pro Small 2025"
+      "Intuos Pro Small 2025",
+      "Wacom Intuos Pro S (2025) - PTK470"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
-    "noteEn": ""
+    "noteEn": "",
+    "penPhoto": 604,
+    "penPhotoSource": "https://community.wacom.com/en-us/wp-content/uploads/sites/40/2023/04/Community_ProductPage_CintiqPro_ProdFeature-ProPen3_1020x276.jpg"
   },
   {
     "brand": "Wacom",
@@ -4936,7 +5602,8 @@
     "code": "PTK470",
     "photo": 38,
     "aliases": [
-      "Intuos Pro Small 2025"
+      "Intuos Pro Small 2025",
+      "Wacom Intuos Pro S (2025) - PTK470"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -4950,7 +5617,8 @@
     "code": "PTK470",
     "photo": 38,
     "aliases": [
-      "Intuos Pro Small 2025"
+      "Intuos Pro Small 2025",
+      "Wacom Intuos Pro S (2025) - PTK470"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -4968,7 +5636,8 @@
     "code": "PTK470",
     "photo": 38,
     "aliases": [
-      "Intuos Pro Small 2025"
+      "Intuos Pro Small 2025",
+      "Wacom Intuos Pro S (2025) - PTK470"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -4982,11 +5651,14 @@
     "code": "PTK670",
     "photo": 40,
     "aliases": [
-      "Intuos Pro Medium 2025"
+      "Intuos Pro Medium 2025",
+      "Wacom Intuos Pro M (2025) - PTK670"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
-    "noteEn": ""
+    "noteEn": "",
+    "penPhoto": 604,
+    "penPhotoSource": "https://community.wacom.com/en-us/wp-content/uploads/sites/40/2023/04/Community_ProductPage_CintiqPro_ProdFeature-ProPen3_1020x276.jpg"
   },
   {
     "brand": "Wacom",
@@ -4996,7 +5668,8 @@
     "code": "PTK670",
     "photo": 40,
     "aliases": [
-      "Intuos Pro Medium 2025"
+      "Intuos Pro Medium 2025",
+      "Wacom Intuos Pro M (2025) - PTK670"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5010,7 +5683,8 @@
     "code": "PTK670",
     "photo": 40,
     "aliases": [
-      "Intuos Pro Medium 2025"
+      "Intuos Pro Medium 2025",
+      "Wacom Intuos Pro M (2025) - PTK670"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5028,7 +5702,8 @@
     "code": "PTK670",
     "photo": 40,
     "aliases": [
-      "Intuos Pro Medium 2025"
+      "Intuos Pro Medium 2025",
+      "Wacom Intuos Pro M (2025) - PTK670"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5042,11 +5717,14 @@
     "code": "PTK870",
     "photo": 43,
     "aliases": [
-      "Intuos Pro Large 2025"
+      "Intuos Pro Large 2025",
+      "Wacom Intuos Pro L (2025) - PTK870"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
-    "noteEn": ""
+    "noteEn": "",
+    "penPhoto": 604,
+    "penPhotoSource": "https://community.wacom.com/en-us/wp-content/uploads/sites/40/2023/04/Community_ProductPage_CintiqPro_ProdFeature-ProPen3_1020x276.jpg"
   },
   {
     "brand": "Wacom",
@@ -5056,7 +5734,8 @@
     "code": "PTK870",
     "photo": 43,
     "aliases": [
-      "Intuos Pro Large 2025"
+      "Intuos Pro Large 2025",
+      "Wacom Intuos Pro L (2025) - PTK870"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5070,7 +5749,8 @@
     "code": "PTK870",
     "photo": 43,
     "aliases": [
-      "Intuos Pro Large 2025"
+      "Intuos Pro Large 2025",
+      "Wacom Intuos Pro L (2025) - PTK870"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5088,7 +5768,8 @@
     "code": "PTK870",
     "photo": 43,
     "aliases": [
-      "Intuos Pro Large 2025"
+      "Intuos Pro Large 2025",
+      "Wacom Intuos Pro L (2025) - PTK870"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5101,10 +5782,14 @@
     "device": "Cintiq 16 (2025)",
     "code": "DTK168",
     "photo": 72,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq 16 (2025) - DTK168"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/32396136895639-What-Pens-are-compatible-with-the-Wacom-Cintiq-16-24-2025",
     "note": "",
-    "noteEn": ""
+    "noteEn": "",
+    "penPhoto": 604,
+    "penPhotoSource": "https://community.wacom.com/en-us/wp-content/uploads/sites/40/2023/04/Community_ProductPage_CintiqPro_ProdFeature-ProPen3_1020x276.jpg"
   },
   {
     "brand": "Wacom",
@@ -5113,7 +5798,9 @@
     "device": "Cintiq 16 (2025)",
     "code": "DTK168",
     "photo": 72,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq 16 (2025) - DTK168"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/32396136895639-What-Pens-are-compatible-with-the-Wacom-Cintiq-16-24-2025",
     "note": "",
     "noteEn": ""
@@ -5125,7 +5812,9 @@
     "device": "Cintiq 16 (2025)",
     "code": "DTK168",
     "photo": 72,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq 16 (2025) - DTK168"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/32396136895639-What-Pens-are-compatible-with-the-Wacom-Cintiq-16-24-2025",
     "note": "",
     "noteEn": "",
@@ -5141,7 +5830,9 @@
     "device": "Cintiq 16 (2025)",
     "code": "DTK168",
     "photo": 72,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq 16 (2025) - DTK168"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/32396136895639-What-Pens-are-compatible-with-the-Wacom-Cintiq-16-24-2025",
     "note": "",
     "noteEn": ""
@@ -5153,10 +5844,14 @@
     "device": "Cintiq 24 (2025)",
     "code": "DTK246",
     "photo": 77,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq 24 (2025) - DTK246"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/32396136895639-What-Pens-are-compatible-with-the-Wacom-Cintiq-16-24-2025",
     "note": "",
-    "noteEn": ""
+    "noteEn": "",
+    "penPhoto": 604,
+    "penPhotoSource": "https://community.wacom.com/en-us/wp-content/uploads/sites/40/2023/04/Community_ProductPage_CintiqPro_ProdFeature-ProPen3_1020x276.jpg"
   },
   {
     "brand": "Wacom",
@@ -5165,7 +5860,9 @@
     "device": "Cintiq 24 (2025)",
     "code": "DTK246",
     "photo": 77,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq 24 (2025) - DTK246"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/32396136895639-What-Pens-are-compatible-with-the-Wacom-Cintiq-16-24-2025",
     "note": "",
     "noteEn": ""
@@ -5177,7 +5874,9 @@
     "device": "Cintiq 24 (2025)",
     "code": "DTK246",
     "photo": 77,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq 24 (2025) - DTK246"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/32396136895639-What-Pens-are-compatible-with-the-Wacom-Cintiq-16-24-2025",
     "note": "",
     "noteEn": "",
@@ -5193,7 +5892,9 @@
     "device": "Cintiq 24 (2025)",
     "code": "DTK246",
     "photo": 77,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq 24 (2025) - DTK246"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/32396136895639-What-Pens-are-compatible-with-the-Wacom-Cintiq-16-24-2025",
     "note": "",
     "noteEn": ""
@@ -5279,7 +5980,9 @@
     "device": "Cintiq Pro 27",
     "code": "DTH271",
     "photo": 190,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq Pro 27 with stand"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/17716233148311-What-are-the-accessory-pens-I-can-use-with-the-Wacom-Cintiq-Pro-17-22-27",
     "note": "",
     "noteEn": ""
@@ -5291,7 +5994,9 @@
     "device": "Cintiq Pro 27",
     "code": "DTH271",
     "photo": 190,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq Pro 27 with stand"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/17716233148311-What-are-the-accessory-pens-I-can-use-with-the-Wacom-Cintiq-Pro-17-22-27",
     "note": "",
     "noteEn": "",
@@ -5307,7 +6012,9 @@
     "device": "Cintiq Pro 27",
     "code": "DTH271",
     "photo": 190,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq Pro 27 with stand"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/17716233148311-What-are-the-accessory-pens-I-can-use-with-the-Wacom-Cintiq-Pro-17-22-27",
     "note": "",
     "noteEn": ""
@@ -5321,7 +6028,9 @@
     "aliases": [],
     "source": "https://estore.wacom.com/en-us/acp50000dz.html",
     "note": "",
-    "noteEn": ""
+    "noteEn": "",
+    "penPhoto": 604,
+    "penPhotoSource": "https://community.wacom.com/en-us/wp-content/uploads/sites/40/2023/04/Community_ProductPage_CintiqPro_ProdFeature-ProPen3_1020x276.jpg"
   },
   {
     "brand": "Wacom",
@@ -5332,7 +6041,9 @@
     "aliases": [],
     "source": "https://estore.wacom.com/en-us/acp50000dz.html",
     "note": "",
-    "noteEn": ""
+    "noteEn": "",
+    "penPhoto": 604,
+    "penPhotoSource": "https://community.wacom.com/en-us/wp-content/uploads/sites/40/2023/04/Community_ProductPage_CintiqPro_ProdFeature-ProPen3_1020x276.jpg"
   },
   {
     "brand": "Wacom",
@@ -5341,10 +6052,14 @@
     "device": "Cintiq Pro 27",
     "code": "DTH271",
     "photo": 190,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq Pro 27 with stand"
+    ],
     "source": "https://estore.wacom.com/en-us/acp50000dz.html",
     "note": "",
-    "noteEn": ""
+    "noteEn": "",
+    "penPhoto": 604,
+    "penPhotoSource": "https://community.wacom.com/en-us/wp-content/uploads/sites/40/2023/04/Community_ProductPage_CintiqPro_ProdFeature-ProPen3_1020x276.jpg"
   },
   {
     "brand": "Wacom",
@@ -5353,10 +6068,15 @@
     "device": "Movink 13",
     "code": "DTH135",
     "photo": 76,
-    "aliases": [],
+    "aliases": [
+      "DTH135K0B",
+      "Wacom Movink 13 Pen Touch"
+    ],
     "source": "https://estore.wacom.com/en-us/acp50000dz.html",
     "note": "",
-    "noteEn": ""
+    "noteEn": "",
+    "penPhoto": 604,
+    "penPhotoSource": "https://community.wacom.com/en-us/wp-content/uploads/sites/40/2023/04/Community_ProductPage_CintiqPro_ProdFeature-ProPen3_1020x276.jpg"
   },
   {
     "brand": "Wacom",
@@ -5367,7 +6087,9 @@
     "photo": 189,
     "aliases": [
       "Wacom One 13",
-      "DTC133"
+      "DTC133",
+      "DTC133-W0A",
+      "Wacom One 2019 (Gen1)"
     ],
     "source": "https://estore.wacom.com/en-us/wacom-one-standard-pen-cp92303b2z.html",
     "note": "",
@@ -5380,7 +6102,10 @@
     "device": "One 12",
     "code": "DTC121W",
     "photo": 64,
-    "aliases": [],
+    "aliases": [
+      "DTC121",
+      "Wacom One 12 pen display"
+    ],
     "source": "https://estore.wacom.com/en-us/wacom-one-standard-pen-cp92303b2z.html",
     "note": "",
     "noteEn": ""
@@ -5392,7 +6117,10 @@
     "device": "One 13 Touch",
     "code": "DTH134W",
     "photo": 71,
-    "aliases": [],
+    "aliases": [
+      "DTH134",
+      "Wacom One 13 touch pen display"
+    ],
     "source": "https://estore.wacom.com/en-us/wacom-one-standard-pen-cp92303b2z.html",
     "note": "",
     "noteEn": ""
@@ -5404,7 +6132,10 @@
     "device": "One S",
     "code": "CTC4110WL",
     "photo": 37,
-    "aliases": [],
+    "aliases": [
+      "CTC4110WLW1B",
+      "Wacom One pen tablet small"
+    ],
     "source": "https://estore.wacom.com/en-us/wacom-one-standard-pen-cp92303b2z.html",
     "note": "",
     "noteEn": ""
@@ -5416,7 +6147,10 @@
     "device": "One M",
     "code": "CTC6110WL",
     "photo": 31,
-    "aliases": [],
+    "aliases": [
+      "CTC6110WLW1B",
+      "Wacom One pen tablet medium"
+    ],
     "source": "https://estore.wacom.com/en-us/wacom-one-standard-pen-cp92303b2z.html",
     "note": "",
     "noteEn": ""
@@ -5430,7 +6164,9 @@
     "photo": 189,
     "aliases": [
       "Wacom One 13",
-      "DTC133"
+      "DTC133",
+      "DTC133-W0A",
+      "Wacom One 2019 (Gen1)"
     ],
     "source": "https://estore.wacom.com/en-us/wacom-one-pen-cp91300b2z.html",
     "note": "",
@@ -5443,7 +6179,10 @@
     "device": "One 12",
     "code": "DTC121W",
     "photo": 64,
-    "aliases": [],
+    "aliases": [
+      "DTC121",
+      "Wacom One 12 pen display"
+    ],
     "source": "https://estore.wacom.com/en-us/wacom-one-pen-cp91300b2z.html",
     "note": "",
     "noteEn": ""
@@ -5455,7 +6194,10 @@
     "device": "One 13 Touch",
     "code": "DTH134W",
     "photo": 71,
-    "aliases": [],
+    "aliases": [
+      "DTH134",
+      "Wacom One 13 touch pen display"
+    ],
     "source": "https://estore.wacom.com/en-us/wacom-one-pen-cp91300b2z.html",
     "note": "",
     "noteEn": ""
@@ -5467,7 +6209,10 @@
     "device": "One S",
     "code": "CTC4110WL",
     "photo": 37,
-    "aliases": [],
+    "aliases": [
+      "CTC4110WLW1B",
+      "Wacom One pen tablet small"
+    ],
     "source": "https://estore.wacom.com/en-us/wacom-one-pen-cp91300b2z.html",
     "note": "",
     "noteEn": ""
@@ -5479,7 +6224,10 @@
     "device": "One M",
     "code": "CTC6110WL",
     "photo": 31,
-    "aliases": [],
+    "aliases": [
+      "CTC6110WLW1B",
+      "Wacom One pen tablet medium"
+    ],
     "source": "https://estore.wacom.com/en-us/wacom-one-pen-cp91300b2z.html",
     "note": "",
     "noteEn": ""
@@ -5491,7 +6239,9 @@
     "device": "One 14",
     "code": "DTC141",
     "photo": 60,
-    "aliases": [],
+    "aliases": [
+      "Wacom One Pen Display 14"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/34979574126103-Are-any-other-Wacom-pens-compatible-with-Wacom-One-14-DTC141",
     "note": "",
     "noteEn": ""
@@ -5503,10 +6253,14 @@
     "device": "MovinkPad 11",
     "code": "DTHA116C",
     "photo": 210,
-    "aliases": [],
+    "aliases": [
+      "Wacom MovinkPad 11 (All-in-one)"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/33513200455703-What-Pens-are-compatible-with-the-Wacom-MovinkPad-11",
     "note": "راجع إعدادات القلم في الجهاز لو محتاج تفعيل القلم الإضافي.",
-    "noteEn": "Check the pen settings on the device to enable an additional pen if needed."
+    "noteEn": "Check the pen settings on the device to enable an additional pen if needed.",
+    "penPhoto": 604,
+    "penPhotoSource": "https://community.wacom.com/en-us/wp-content/uploads/sites/40/2023/04/Community_ProductPage_CintiqPro_ProdFeature-ProPen3_1020x276.jpg"
   },
   {
     "brand": "Wacom",
@@ -5515,7 +6269,9 @@
     "device": "MovinkPad 11",
     "code": "DTHA116C",
     "photo": 210,
-    "aliases": [],
+    "aliases": [
+      "Wacom MovinkPad 11 (All-in-one)"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/33513200455703-What-Pens-are-compatible-with-the-Wacom-MovinkPad-11",
     "note": "راجع إعدادات القلم في الجهاز لو محتاج تفعيل القلم الإضافي.",
     "noteEn": "Check the pen settings on the device to enable an additional pen if needed."
@@ -5527,7 +6283,9 @@
     "device": "MovinkPad 11",
     "code": "DTHA116C",
     "photo": 210,
-    "aliases": [],
+    "aliases": [
+      "Wacom MovinkPad 11 (All-in-one)"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/33513200455703-What-Pens-are-compatible-with-the-Wacom-MovinkPad-11",
     "note": "راجع إعدادات القلم في الجهاز لو محتاج تفعيل القلم الإضافي.",
     "noteEn": "Check the pen settings on the device to enable an additional pen if needed."
@@ -5539,7 +6297,9 @@
     "device": "MovinkPad 11",
     "code": "DTHA116C",
     "photo": 210,
-    "aliases": [],
+    "aliases": [
+      "Wacom MovinkPad 11 (All-in-one)"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/33513200455703-What-Pens-are-compatible-with-the-Wacom-MovinkPad-11",
     "note": "راجع إعدادات القلم في الجهاز لو محتاج تفعيل القلم الإضافي.",
     "noteEn": "Check the pen settings on the device to enable an additional pen if needed."
@@ -5552,7 +6312,8 @@
     "code": "PTK470",
     "photo": 38,
     "aliases": [
-      "Intuos Pro Small 2025"
+      "Intuos Pro Small 2025",
+      "Wacom Intuos Pro S (2025) - PTK470"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5566,7 +6327,8 @@
     "code": "PTK470",
     "photo": 38,
     "aliases": [
-      "Intuos Pro Small 2025"
+      "Intuos Pro Small 2025",
+      "Wacom Intuos Pro S (2025) - PTK470"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5583,7 +6345,8 @@
     "code": "PTK470",
     "photo": 38,
     "aliases": [
-      "Intuos Pro Small 2025"
+      "Intuos Pro Small 2025",
+      "Wacom Intuos Pro S (2025) - PTK470"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5600,7 +6363,8 @@
     "code": "PTK470",
     "photo": 38,
     "aliases": [
-      "Intuos Pro Small 2025"
+      "Intuos Pro Small 2025",
+      "Wacom Intuos Pro S (2025) - PTK470"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5617,7 +6381,8 @@
     "code": "PTK470",
     "photo": 38,
     "aliases": [
-      "Intuos Pro Small 2025"
+      "Intuos Pro Small 2025",
+      "Wacom Intuos Pro S (2025) - PTK470"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5634,7 +6399,8 @@
     "code": "PTK470",
     "photo": 38,
     "aliases": [
-      "Intuos Pro Small 2025"
+      "Intuos Pro Small 2025",
+      "Wacom Intuos Pro S (2025) - PTK470"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5648,7 +6414,8 @@
     "code": "PTK470",
     "photo": 38,
     "aliases": [
-      "Intuos Pro Small 2025"
+      "Intuos Pro Small 2025",
+      "Wacom Intuos Pro S (2025) - PTK470"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5662,7 +6429,8 @@
     "code": "PTK470",
     "photo": 38,
     "aliases": [
-      "Intuos Pro Small 2025"
+      "Intuos Pro Small 2025",
+      "Wacom Intuos Pro S (2025) - PTK470"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5676,7 +6444,8 @@
     "code": "PTK670",
     "photo": 40,
     "aliases": [
-      "Intuos Pro Medium 2025"
+      "Intuos Pro Medium 2025",
+      "Wacom Intuos Pro M (2025) - PTK670"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5690,7 +6459,8 @@
     "code": "PTK670",
     "photo": 40,
     "aliases": [
-      "Intuos Pro Medium 2025"
+      "Intuos Pro Medium 2025",
+      "Wacom Intuos Pro M (2025) - PTK670"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5707,7 +6477,8 @@
     "code": "PTK670",
     "photo": 40,
     "aliases": [
-      "Intuos Pro Medium 2025"
+      "Intuos Pro Medium 2025",
+      "Wacom Intuos Pro M (2025) - PTK670"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5724,7 +6495,8 @@
     "code": "PTK670",
     "photo": 40,
     "aliases": [
-      "Intuos Pro Medium 2025"
+      "Intuos Pro Medium 2025",
+      "Wacom Intuos Pro M (2025) - PTK670"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5741,7 +6513,8 @@
     "code": "PTK670",
     "photo": 40,
     "aliases": [
-      "Intuos Pro Medium 2025"
+      "Intuos Pro Medium 2025",
+      "Wacom Intuos Pro M (2025) - PTK670"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5758,7 +6531,8 @@
     "code": "PTK670",
     "photo": 40,
     "aliases": [
-      "Intuos Pro Medium 2025"
+      "Intuos Pro Medium 2025",
+      "Wacom Intuos Pro M (2025) - PTK670"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5772,7 +6546,8 @@
     "code": "PTK670",
     "photo": 40,
     "aliases": [
-      "Intuos Pro Medium 2025"
+      "Intuos Pro Medium 2025",
+      "Wacom Intuos Pro M (2025) - PTK670"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5786,7 +6561,8 @@
     "code": "PTK670",
     "photo": 40,
     "aliases": [
-      "Intuos Pro Medium 2025"
+      "Intuos Pro Medium 2025",
+      "Wacom Intuos Pro M (2025) - PTK670"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5800,7 +6576,8 @@
     "code": "PTK870",
     "photo": 43,
     "aliases": [
-      "Intuos Pro Large 2025"
+      "Intuos Pro Large 2025",
+      "Wacom Intuos Pro L (2025) - PTK870"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5814,7 +6591,8 @@
     "code": "PTK870",
     "photo": 43,
     "aliases": [
-      "Intuos Pro Large 2025"
+      "Intuos Pro Large 2025",
+      "Wacom Intuos Pro L (2025) - PTK870"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5831,7 +6609,8 @@
     "code": "PTK870",
     "photo": 43,
     "aliases": [
-      "Intuos Pro Large 2025"
+      "Intuos Pro Large 2025",
+      "Wacom Intuos Pro L (2025) - PTK870"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5848,7 +6627,8 @@
     "code": "PTK870",
     "photo": 43,
     "aliases": [
-      "Intuos Pro Large 2025"
+      "Intuos Pro Large 2025",
+      "Wacom Intuos Pro L (2025) - PTK870"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5865,7 +6645,8 @@
     "code": "PTK870",
     "photo": 43,
     "aliases": [
-      "Intuos Pro Large 2025"
+      "Intuos Pro Large 2025",
+      "Wacom Intuos Pro L (2025) - PTK870"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5882,7 +6663,8 @@
     "code": "PTK870",
     "photo": 43,
     "aliases": [
-      "Intuos Pro Large 2025"
+      "Intuos Pro Large 2025",
+      "Wacom Intuos Pro L (2025) - PTK870"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5896,7 +6678,8 @@
     "code": "PTK870",
     "photo": 43,
     "aliases": [
-      "Intuos Pro Large 2025"
+      "Intuos Pro Large 2025",
+      "Wacom Intuos Pro L (2025) - PTK870"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5910,7 +6693,8 @@
     "code": "PTK870",
     "photo": 43,
     "aliases": [
-      "Intuos Pro Large 2025"
+      "Intuos Pro Large 2025",
+      "Wacom Intuos Pro L (2025) - PTK870"
     ],
     "source": "https://support.wacom.com/hc/en-us/articles/29420307349399-What-pens-are-compatible-with-the-Wacom-Intuos-Pro-2025",
     "note": "",
@@ -5923,7 +6707,9 @@
     "device": "Cintiq 16 (2025)",
     "code": "DTK168",
     "photo": 72,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq 16 (2025) - DTK168"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/32396136895639-What-Pens-are-compatible-with-the-Wacom-Cintiq-16-24-2025",
     "note": "",
     "noteEn": "",
@@ -5938,7 +6724,9 @@
     "device": "Cintiq 16 (2025)",
     "code": "DTK168",
     "photo": 72,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq 16 (2025) - DTK168"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/32396136895639-What-Pens-are-compatible-with-the-Wacom-Cintiq-16-24-2025",
     "note": "",
     "noteEn": "",
@@ -5953,7 +6741,9 @@
     "device": "Cintiq 16 (2025)",
     "code": "DTK168",
     "photo": 72,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq 16 (2025) - DTK168"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/32396136895639-What-Pens-are-compatible-with-the-Wacom-Cintiq-16-24-2025",
     "note": "",
     "noteEn": ""
@@ -5965,7 +6755,9 @@
     "device": "Cintiq 24 (2025)",
     "code": "DTK246",
     "photo": 77,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq 24 (2025) - DTK246"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/32396136895639-What-Pens-are-compatible-with-the-Wacom-Cintiq-16-24-2025",
     "note": "",
     "noteEn": "",
@@ -5980,7 +6772,9 @@
     "device": "Cintiq 24 (2025)",
     "code": "DTK246",
     "photo": 77,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq 24 (2025) - DTK246"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/32396136895639-What-Pens-are-compatible-with-the-Wacom-Cintiq-16-24-2025",
     "note": "",
     "noteEn": "",
@@ -5995,7 +6789,9 @@
     "device": "Cintiq 24 (2025)",
     "code": "DTK246",
     "photo": 77,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq 24 (2025) - DTK246"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/32396136895639-What-Pens-are-compatible-with-the-Wacom-Cintiq-16-24-2025",
     "note": "",
     "noteEn": ""
@@ -6057,7 +6853,9 @@
     "device": "Cintiq Pro 27",
     "code": "DTH271",
     "photo": 190,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq Pro 27 with stand"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/17716233148311-What-are-the-accessory-pens-I-can-use-with-the-Wacom-Cintiq-Pro-17-22-27",
     "note": "",
     "noteEn": "",
@@ -6072,9 +6870,1447 @@
     "device": "Cintiq Pro 27",
     "code": "DTH271",
     "photo": 190,
-    "aliases": [],
+    "aliases": [
+      "Wacom Cintiq Pro 27 with stand"
+    ],
     "source": "https://support.wacom.com/hc/en-us/articles/17716233148311-What-are-the-accessory-pens-I-can-use-with-the-Wacom-Cintiq-Pro-17-22-27",
     "note": "",
     "noteEn": ""
+  },
+  {
+    "brand": "UGEE",
+    "pen": "PH08",
+    "device": "Q8W",
+    "code": "",
+    "photo": 126,
+    "aliases": [
+      "Q8W Bluetooth",
+      "ugee 8\" Bluetooth Drawing Tablet Q8W"
+    ],
+    "source": "https://shop.ugee.com/fr/blogs/buying-guides/finding-your-perfect-digital-drawing-stylus",
+    "note": "",
+    "noteEn": ""
+  },
+  {
+    "brand": "UGEE",
+    "pen": "U-Pencil 311A",
+    "device": "Trio Pad UT3",
+    "code": "UT3",
+    "photo": 213,
+    "aliases": [
+      "UT3 Drawing Pad",
+      "ugee UT3 Drawing pad"
+    ],
+    "source": "https://shop.ugee.com/products/u-pencil-311a-for-ut3",
+    "note": "القلم ده محتاج شحن.",
+    "noteEn": "This pen needs charging."
+  },
+  {
+    "brand": "GAOMON",
+    "pen": "PW102",
+    "device": "M5 (8192)",
+    "code": "M5",
+    "photo": 153,
+    "aliases": [
+      "M5 Chinese Version",
+      "M5 2019",
+      "GAOMON M5 (Chinese Version)"
+    ],
+    "source": "https://www.gaomon.cn/news/108.html",
+    "note": "قلم الرسم لإصدار 8192 مستوى ضغط.",
+    "noteEn": "Drawing pen for the 8192-level model."
+  },
+  {
+    "brand": "GAOMON",
+    "pen": "PEN42",
+    "device": "M5 (8192)",
+    "code": "M5",
+    "photo": 153,
+    "aliases": [
+      "M5 Chinese Version",
+      "M5 2019",
+      "GAOMON M5 (Chinese Version)"
+    ],
+    "source": "https://www.gaomon.cn/news/108.html",
+    "note": "قلم حبر اختياري لإصدار 8192. استخدمه على ورق فوق اللوحة.",
+    "noteEn": "Optional ink pen for the 8192-level model. Use on paper over the tablet."
+  },
+  {
+    "brand": "GAOMON",
+    "pen": "PW102",
+    "device": "M5 (16384)",
+    "code": "M5",
+    "aliases": [
+      "M5 Chinese Version"
+    ],
+    "source": "https://www.gaomon.cn/Pen_Tablet/M5.html",
+    "note": "قلم الرسم لإصدار 16384 مستوى ضغط.",
+    "noteEn": "Drawing pen for the 16384-level model."
+  },
+  {
+    "brand": "GAOMON",
+    "pen": "PW310",
+    "device": "M5 (16384)",
+    "code": "M5",
+    "aliases": [
+      "M5 Chinese Version"
+    ],
+    "source": "https://www.gaomon.cn/Pen_Tablet/M5.html",
+    "note": "قلم حبر اختياري لإصدار 16384. استخدمه على ورق فوق اللوحة.",
+    "noteEn": "Optional ink pen for the 16384-level model. Use on paper over the tablet."
+  },
+  {
+    "brand": "TCL",
+    "pen": "T-Pen",
+    "device": "NXTPAPER 14",
+    "code": "9491G",
+    "photo": 214,
+    "aliases": [
+      "TAB NXTPAPER 14",
+      "TCL TAB NXTPAPER 14 - Android"
+    ],
+    "source": "https://www.tcl.com/jp/ja/tablets/tcl-nxtpaper-14",
+    "note": "",
+    "noteEn": ""
+  },
+  {
+    "brand": "TCL",
+    "pen": "T-Pen 2",
+    "device": "NXTPAPER 14",
+    "code": "9491G",
+    "photo": 214,
+    "aliases": [
+      "TAB NXTPAPER 14",
+      "TCL TAB NXTPAPER 14 - Android"
+    ],
+    "source": "https://us.tcl.com/products/tcl-t-pen-2",
+    "note": "",
+    "noteEn": ""
+  },
+  {
+    "brand": "TCL",
+    "pen": "T-Pen",
+    "device": "TAB 10 Gen 2",
+    "code": "8496G",
+    "photo": 215,
+    "aliases": [
+      "TAB10 Gen 2",
+      "TCL TAB 10 Gen 2 /Android 13 -Space Gray"
+    ],
+    "source": "https://www.tcl.com/asia/en/tablets/tcl-tab-10-gen-2",
+    "note": "",
+    "noteEn": ""
+  },
+  {
+    "brand": "Xencelabs",
+    "pen": "3-Button Pen V2",
+    "penCode": "PH35",
+    "device": "Pen Tablet Medium V2",
+    "code": "",
+    "aliases": [
+      "Pen Tablet Medium Bundle V2",
+      "Pen Tablet Medium Bundle SE V2",
+      "BPH1212W-A",
+      "BPH1212W-K02A"
+    ],
+    "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000745459-will-the-pen-from-my-pen-display-work-on-my-pen-tablet-",
+    "note": "راجع السيريال على ظهر اللوحة. لازم تلاقي V2 فيه، وشعار القلم أصفر.",
+    "noteEn": "Look for V2 in the serial number on the back of the tablet and a yellow pen logo.",
+    "penPhoto": 602,
+    "penPhotoSource": "https://www.xencelabs.com/store/Uploads/us/goods/20250707/8dafdd55ac7044b93c95855b3384080f.jpg"
+  },
+  {
+    "brand": "Xencelabs",
+    "pen": "Thin Pen V2",
+    "penCode": "PH36",
+    "device": "Pen Tablet Medium V2",
+    "code": "",
+    "aliases": [
+      "Pen Tablet Medium Bundle V2",
+      "Pen Tablet Medium Bundle SE V2",
+      "BPH1212W-A",
+      "BPH1212W-K02A"
+    ],
+    "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000745459-will-the-pen-from-my-pen-display-work-on-my-pen-tablet-",
+    "note": "راجع السيريال على ظهر اللوحة. لازم تلاقي V2 فيه، وشعار القلم أصفر.",
+    "noteEn": "Look for V2 in the serial number on the back of the tablet and a yellow pen logo.",
+    "penPhoto": 603,
+    "penPhotoSource": "https://www.xencelabs.com/store/Uploads/us/goods/20250707/efdc0aa95f192a803192bc723a59a7a6.jpg"
+  },
+  {
+    "brand": "Wacom",
+    "pen": "Pro Pen 2",
+    "penCode": "KP504E",
+    "device": "Intuos Pro Paper Edition M",
+    "code": "PTH-660P",
+    "photo": 120,
+    "aliases": [
+      "Intuos Pro Paper Edition Medium",
+      "Intuos Pro M Paper Edition",
+      "Wacom Intuos Pro Paper Edition PTH-660P (Medium, Black)"
+    ],
+    "source": "https://estore.wacom.com/media/sebwite/productdownloads/i/n/intuos_pro_factsheet_en_weg_41.pdf#page=2",
+    "note": "للرسم مباشرة على سطح اللوحة.",
+    "noteEn": "For drawing directly on the tablet surface."
+  },
+  {
+    "brand": "Wacom",
+    "pen": "Pro Pen Slim",
+    "penCode": "KP301E00DZ",
+    "device": "Intuos Pro Paper Edition M",
+    "code": "PTH-660P",
+    "photo": 120,
+    "aliases": [
+      "Intuos Pro Paper Edition Medium",
+      "Intuos Pro M Paper Edition",
+      "Wacom Intuos Pro Paper Edition PTH-660P (Medium, Black)"
+    ],
+    "source": "https://estore.wacom.com/media/sebwite/productdownloads/i/n/intuos_pro_factsheet_en_weg_41.pdf#page=2",
+    "note": "للرسم مباشرة على سطح اللوحة.",
+    "noteEn": "For drawing directly on the tablet surface.",
+    "penAliases": [
+      "KP301E",
+      "Pro Pen 2 Slim"
+    ]
+  },
+  {
+    "brand": "Wacom",
+    "pen": "Pro Pen 3D",
+    "penCode": "KP505",
+    "device": "Intuos Pro Paper Edition M",
+    "code": "PTH-660P",
+    "photo": 120,
+    "aliases": [
+      "Intuos Pro Paper Edition Medium",
+      "Intuos Pro M Paper Edition",
+      "Wacom Intuos Pro Paper Edition PTH-660P (Medium, Black)"
+    ],
+    "source": "https://estore.wacom.com/media/sebwite/productdownloads/i/n/intuos_pro_factsheet_en_weg_41.pdf#page=2",
+    "note": "للرسم مباشرة على سطح اللوحة.",
+    "noteEn": "For drawing directly on the tablet surface."
+  },
+  {
+    "brand": "Wacom",
+    "pen": "Finetip Pen",
+    "penCode": "KP132",
+    "device": "Intuos Pro Paper Edition M",
+    "code": "PTH-660P",
+    "photo": 120,
+    "aliases": [
+      "Intuos Pro Paper Edition Medium",
+      "Intuos Pro M Paper Edition",
+      "Wacom Intuos Pro Paper Edition PTH-660P (Medium, Black)"
+    ],
+    "source": "https://estore.wacom.com/media/sebwite/productdownloads/i/n/intuos_pro_factsheet_en_weg_41.pdf#page=2",
+    "note": "قلم حبر لوضع الورق. ثبّت ورقة على اللوحة قبل الكتابة.",
+    "noteEn": "Ink pen for paper mode. Secure paper on the tablet before writing."
+  },
+  {
+    "brand": "Wacom",
+    "pen": "Ballpoint Pen",
+    "penCode": "KP133",
+    "device": "Intuos Pro Paper Edition M",
+    "code": "PTH-660P",
+    "photo": 120,
+    "aliases": [
+      "Intuos Pro Paper Edition Medium",
+      "Intuos Pro M Paper Edition",
+      "Wacom Intuos Pro Paper Edition PTH-660P (Medium, Black)"
+    ],
+    "source": "https://estore.wacom.com/media/sebwite/productdownloads/i/n/intuos_pro_factsheet_en_weg_41.pdf#page=2",
+    "note": "قلم حبر لوضع الورق. ثبّت ورقة على اللوحة قبل الكتابة.",
+    "noteEn": "Ink pen for paper mode. Secure paper on the tablet before writing."
+  },
+  {
+    "brand": "Wacom",
+    "pen": "Pro Pen 2",
+    "penCode": "KP504E",
+    "device": "Intuos Pro Paper Edition L",
+    "code": "PTH-860P",
+    "photo": 119,
+    "aliases": [
+      "Intuos Pro Paper Edition Large",
+      "Intuos Pro L Paper Edition",
+      "Wacom Intuos Pro Paper Edition PTH-860P (Large, Black)"
+    ],
+    "source": "https://estore.wacom.com/media/sebwite/productdownloads/i/n/intuos_pro_factsheet_en_weg_41.pdf#page=2",
+    "note": "للرسم مباشرة على سطح اللوحة.",
+    "noteEn": "For drawing directly on the tablet surface."
+  },
+  {
+    "brand": "Wacom",
+    "pen": "Pro Pen Slim",
+    "penCode": "KP301E00DZ",
+    "device": "Intuos Pro Paper Edition L",
+    "code": "PTH-860P",
+    "photo": 119,
+    "aliases": [
+      "Intuos Pro Paper Edition Large",
+      "Intuos Pro L Paper Edition",
+      "Wacom Intuos Pro Paper Edition PTH-860P (Large, Black)"
+    ],
+    "source": "https://estore.wacom.com/media/sebwite/productdownloads/i/n/intuos_pro_factsheet_en_weg_41.pdf#page=2",
+    "note": "للرسم مباشرة على سطح اللوحة.",
+    "noteEn": "For drawing directly on the tablet surface.",
+    "penAliases": [
+      "KP301E",
+      "Pro Pen 2 Slim"
+    ]
+  },
+  {
+    "brand": "Wacom",
+    "pen": "Pro Pen 3D",
+    "penCode": "KP505",
+    "device": "Intuos Pro Paper Edition L",
+    "code": "PTH-860P",
+    "photo": 119,
+    "aliases": [
+      "Intuos Pro Paper Edition Large",
+      "Intuos Pro L Paper Edition",
+      "Wacom Intuos Pro Paper Edition PTH-860P (Large, Black)"
+    ],
+    "source": "https://estore.wacom.com/media/sebwite/productdownloads/i/n/intuos_pro_factsheet_en_weg_41.pdf#page=2",
+    "note": "للرسم مباشرة على سطح اللوحة.",
+    "noteEn": "For drawing directly on the tablet surface."
+  },
+  {
+    "brand": "Wacom",
+    "pen": "Finetip Pen",
+    "penCode": "KP132",
+    "device": "Intuos Pro Paper Edition L",
+    "code": "PTH-860P",
+    "photo": 119,
+    "aliases": [
+      "Intuos Pro Paper Edition Large",
+      "Intuos Pro L Paper Edition",
+      "Wacom Intuos Pro Paper Edition PTH-860P (Large, Black)"
+    ],
+    "source": "https://estore.wacom.com/media/sebwite/productdownloads/i/n/intuos_pro_factsheet_en_weg_41.pdf#page=2",
+    "note": "قلم حبر لوضع الورق. ثبّت ورقة على اللوحة قبل الكتابة.",
+    "noteEn": "Ink pen for paper mode. Secure paper on the tablet before writing."
+  },
+  {
+    "brand": "Wacom",
+    "pen": "Ballpoint Pen",
+    "penCode": "KP133",
+    "device": "Intuos Pro Paper Edition L",
+    "code": "PTH-860P",
+    "photo": 119,
+    "aliases": [
+      "Intuos Pro Paper Edition Large",
+      "Intuos Pro L Paper Edition",
+      "Wacom Intuos Pro Paper Edition PTH-860P (Large, Black)"
+    ],
+    "source": "https://estore.wacom.com/media/sebwite/productdownloads/i/n/intuos_pro_factsheet_en_weg_41.pdf#page=2",
+    "note": "قلم حبر لوضع الورق. ثبّت ورقة على اللوحة قبل الكتابة.",
+    "noteEn": "Ink pen for paper mode. Secure paper on the tablet before writing."
+  },
+  {
+    "brand": "Wacom",
+    "pen": "Pro Pen 3",
+    "penCode": "ACP50000DZ",
+    "device": "MovinkPad Pro 14",
+    "code": "DTHA140",
+    "photo": 209,
+    "aliases": [
+      "Movink Pad Pro 14",
+      "Wacom MovinkPad Pro 14 (All-in-one)"
+    ],
+    "source": "https://estore.wacom.com/en-gb/nib-selector/wacom-movinkpad-pro-14",
+    "note": "",
+    "noteEn": "",
+    "penPhoto": 604,
+    "penPhotoSource": "https://community.wacom.com/en-us/wp-content/uploads/sites/40/2023/04/Community_ProductPage_CintiqPro_ProdFeature-ProPen3_1020x276.jpg"
+  },
+  {
+    "brand": "Wacom",
+    "pen": "Art Pen 2",
+    "penCode": "ACP70000DZ",
+    "device": "MovinkPad Pro 14",
+    "code": "DTHA140",
+    "photo": 209,
+    "aliases": [
+      "Movink Pad Pro 14",
+      "Wacom MovinkPad Pro 14 (All-in-one)"
+    ],
+    "source": "https://estore.wacom.com/en-gb/nib-selector/wacom-movinkpad-pro-14",
+    "note": "",
+    "noteEn": "",
+    "penPhoto": 605,
+    "penPhotoSource": "https://community.wacom.com/en-us/wp-content/uploads/sites/40/2026/04/Wacom-Art-Pen-2_with-POM_LR_cropped-1080x149.jpg"
+  },
+  {
+    "brand": "Wacom",
+    "pen": "One Standard Pen",
+    "penCode": "CP92303B2Z",
+    "device": "MovinkPad Pro 14",
+    "code": "DTHA140",
+    "photo": 209,
+    "aliases": [
+      "Movink Pad Pro 14",
+      "Wacom MovinkPad Pro 14 (All-in-one)"
+    ],
+    "source": "https://support.wacom.com/hc/en-us/articles/35305493946519-What-Pens-are-compatible-with-the-Wacom-MovinkPad-Pro-14",
+    "note": "لو القلم مشتغلش، راجع تفعيل الأقلام الإضافية في إعدادات القلم.",
+    "noteEn": "If the pen does not respond, check the additional pens option in Pen settings."
+  },
+  {
+    "brand": "Wacom",
+    "pen": "One Pen",
+    "penCode": "CP91300B2Z",
+    "device": "MovinkPad Pro 14",
+    "code": "DTHA140",
+    "photo": 209,
+    "aliases": [
+      "Movink Pad Pro 14",
+      "Wacom MovinkPad Pro 14 (All-in-one)"
+    ],
+    "source": "https://support.wacom.com/hc/en-us/articles/35305493946519-What-Pens-are-compatible-with-the-Wacom-MovinkPad-Pro-14",
+    "note": "لو القلم مشتغلش، راجع تفعيل الأقلام الإضافية في إعدادات القلم.",
+    "noteEn": "If the pen does not respond, check the additional pens option in Pen settings."
+  },
+  {
+    "brand": "Wacom",
+    "pen": "Hi-uni Digital",
+    "penCode": "CP20206BZ",
+    "device": "MovinkPad Pro 14",
+    "code": "DTHA140",
+    "photo": 209,
+    "aliases": [
+      "Movink Pad Pro 14",
+      "Wacom MovinkPad Pro 14 (All-in-one)"
+    ],
+    "source": "https://support.wacom.com/hc/en-us/articles/35305493946519-What-Pens-are-compatible-with-the-Wacom-MovinkPad-Pro-14",
+    "note": "لو القلم مشتغلش، راجع تفعيل الأقلام الإضافية في إعدادات القلم.",
+    "noteEn": "If the pen does not respond, check the additional pens option in Pen settings."
+  },
+  {
+    "brand": "Wacom",
+    "pen": "Dr. Grip Digital",
+    "penCode": "CP202A01A / CP202A02A",
+    "device": "MovinkPad Pro 14",
+    "code": "DTHA140",
+    "photo": 209,
+    "aliases": [
+      "Movink Pad Pro 14",
+      "Wacom MovinkPad Pro 14 (All-in-one)"
+    ],
+    "source": "https://support.wacom.com/hc/en-us/articles/35305493946519-What-Pens-are-compatible-with-the-Wacom-MovinkPad-Pro-14",
+    "note": "لو القلم مشتغلش، راجع تفعيل الأقلام الإضافية في إعدادات القلم.",
+    "noteEn": "If the pen does not respond, check the additional pens option in Pen settings.",
+    "penAliases": [
+      "CP202A01A",
+      "CP202A02A"
+    ]
+  },
+  {
+    "brand": "Wacom",
+    "pen": "UP6710",
+    "device": "DTU-1031X",
+    "code": "",
+    "photo": 231,
+    "aliases": [
+      "DTU1031X Interactive Pen Display",
+      "DTU1031X",
+      "Wacom DTU-1031X Interactive Pen Display (International Warranty)"
+    ],
+    "source": "https://estore.wacom.com/en-us/pen-for-stu-540-stu-541-dtu-1031x-dtu-1031ax-up6710.html",
+    "note": "",
+    "noteEn": ""
+  },
+  {
+    "brand": "Wacom",
+    "pen": "UP-610-74A-1",
+    "device": "STU-500B",
+    "code": "",
+    "aliases": [
+      "STU-500 Signature Pad"
+    ],
+    "source": "https://cdn-media.wacom.com/events/-/media/graveyard/wacomdotcom/files/eu-certificates/ce-rohs-stu500b.pdf?hash=EC1BD0DE841AED1A4A8E258854BC40B7&rev=0bba911a1cba4e568227147e67689e1b#page=1",
+    "note": "اتأكد من وجود حرف B آخر الموديل. التوافق ده مؤكد لنسخة STU-500B فقط.",
+    "noteEn": "Check for the final B. Compatibility is confirmed only for STU-500B."
+  },
+  {
+    "brand": "BOSTO",
+    "device": "T1060K",
+    "code": "T1060K",
+    "aliases": [
+      "BOSTO T1060K Graphics Tablet"
+    ],
+    "pen": "W11",
+    "source": "https://bostotech.com/products/bosto-t1060k-pen-tablet-drawing-tablet",
+    "note": "",
+    "noteEn": "",
+    "photo": 15,
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "T430K",
+    "code": "T430K",
+    "aliases": [
+      "BOSTO T430K Graphics Tablet"
+    ],
+    "pen": "W11",
+    "source": "https://bostotech.com/products/bosto-t430k-drawing-tablet",
+    "note": "",
+    "noteEn": "",
+    "photo": 18,
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "T640K",
+    "code": "T640K",
+    "aliases": [
+      "T0640K",
+      "BOSTO T640K Graphics Tablet"
+    ],
+    "pen": "W11",
+    "source": "https://bostotech.com/products/bosto-t640k-pen-tablet",
+    "note": "",
+    "noteEn": "",
+    "photo": 20,
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "P70",
+    "code": "P70",
+    "aliases": [
+      "Bosto 7 inch P70",
+      "Bosto P70 7\" Portable Multi-Touch Pen Display with Folio Leather Case & 16K Stylus – Premium Gift Box"
+    ],
+    "pen": "W11",
+    "source": "https://bostotech.com/products/bosto-p70-pen-display-drawing",
+    "note": "",
+    "noteEn": "",
+    "photo": 74,
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "T640",
+    "code": "T640",
+    "aliases": [],
+    "pen": "W11",
+    "source": "https://bostotech.com/products/bosto-t640-pen-tablet-1",
+    "note": "",
+    "noteEn": "",
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": [],
+    "photo": 517,
+    "photoSource": "https://sklep.bostopolska.pl/wp-content/uploads/2025/12/Tablet-graficzny-piorkowy-BOSTO-T640.jpg"
+  },
+  {
+    "brand": "BOSTO",
+    "device": "P120",
+    "code": "P120",
+    "aliases": [],
+    "pen": "W11",
+    "source": "https://bostotech.com/products/bosto-p120-pen-display-drawing",
+    "note": "",
+    "noteEn": "",
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "P120T",
+    "code": "P120T",
+    "aliases": [],
+    "pen": "W11",
+    "source": "https://bostotech.com/products/bosto-p120-pen-display-drawing",
+    "note": "",
+    "noteEn": "",
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-101C",
+    "code": "BT-101C",
+    "aliases": [
+      "101C",
+      "BT101C Gray",
+      "BT101C Blue",
+      "BOSTO BT-101C Pen tablet monitor - Gray",
+      "BOSTO BT-101C Pen tablet monitor - blue"
+    ],
+    "pen": "W11",
+    "source": "https://bostotech.com/products/bosto-101c-pen-display-tablet",
+    "note": "الشركة بتذكر W11 وموزّع مصر بيذكر W10 كمان. راجع كود القلم الأصلي أو جرّب القلم قبل الشراء.",
+    "noteEn": "BOSTO lists W11. The Egyptian seller also lists W10. Check the original pen code or test before buying.",
+    "photo": 50,
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-101C",
+    "code": "BT-101C",
+    "aliases": [
+      "101C",
+      "BT101C Gray",
+      "BT101C Blue",
+      "BOSTO BT-101C Pen tablet monitor - Gray",
+      "BOSTO BT-101C Pen tablet monitor - blue"
+    ],
+    "pen": "W10",
+    "source": "https://dgtizers.eg/bosto-battery-free-stylus-w10",
+    "note": "الموزّع المصري بيذكر W10، وصفحة الشركة بتذكر W11. اتأكد من القلم الأصلي قبل الشراء.",
+    "noteEn": "The Egyptian seller lists W10 and the manufacturer lists W11. Confirm the original pen before buying.",
+    "seller": true,
+    "photo": 50,
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-X7 Pen Display",
+    "code": "BT-X7",
+    "aliases": [
+      "BST-X7 Pen Display",
+      "X7 Touch",
+      "X7",
+      "Bosto BT-X7 Pen Display - Touch"
+    ],
+    "pen": "W09",
+    "source": "https://dgtizers.eg/bosto-bt-x7-pen-display-touch",
+    "note": "شاشة اللمس 8192. محتويات العلبة بتذكر W09. راجع القلم الأصلي لأن فيه كمبيوتر X7 بنفس الاسم.",
+    "noteEn": "The 8,192-level touch display lists W09 in the box. Check the original pen. X7 is also the name of a pen computer.",
+    "seller": true,
+    "photo": 227,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-X7 Pen Display",
+    "code": "BT-X7",
+    "aliases": [
+      "BST-X7 Pen Display",
+      "X7 Touch",
+      "X7",
+      "Bosto BT-X7 Pen Display - Touch"
+    ],
+    "pen": "W10",
+    "source": "https://dgtizers.eg/bosto-battery-free-stylus-w10",
+    "note": "الموزّع كاتب X7 من غير تحديد النسخة. شاشة 8192 مذكور معاها W09. جرّب W10 على نفس الجهاز قبل الشراء.",
+    "noteEn": "The seller lists X7 without a variant. The 8,192-level display lists W09 in the box. Test W10 on your own unit first.",
+    "seller": true,
+    "photo": 227,
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "X5 Pen Computer",
+    "code": "X5",
+    "aliases": [
+      "BST-X5",
+      "X5 All-in-One"
+    ],
+    "pen": "W10",
+    "source": "https://bostotech.com/products/bosto-w10-stylus-pen-for-computer",
+    "note": "للجهاز اللي فيه كمبيوتر مدمج بنظام ويندوز.",
+    "noteEn": "For the all-in-one model with a built-in Windows computer.",
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "X6 Pen Computer",
+    "code": "X6",
+    "aliases": [
+      "BST-X6",
+      "X6 All-in-One"
+    ],
+    "pen": "W10",
+    "source": "https://bostotech.com/products/bosto-w10-stylus-pen-for-computer",
+    "note": "للجهاز اللي فيه كمبيوتر مدمج بنظام ويندوز.",
+    "noteEn": "For the all-in-one model with a built-in Windows computer.",
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "X7 Pen Computer",
+    "code": "X7",
+    "aliases": [
+      "BST-X7",
+      "X7 All-in-One",
+      "X7 Plus",
+      "X7 Pro"
+    ],
+    "pen": "W10",
+    "source": "https://bostotech.com/products/bosto-w10-stylus-pen-for-computer",
+    "note": "للجهاز اللي فيه كمبيوتر مدمج بنظام ويندوز.",
+    "noteEn": "For the all-in-one model with a built-in Windows computer.",
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-19UHD",
+    "code": "BT-19UHD",
+    "aliases": [
+      "19UHD"
+    ],
+    "pen": "W10",
+    "source": "https://dgtizers.eg/bosto-battery-free-stylus-w10",
+    "note": "الموزّع بيذكر W10 للموديل ده. الشركة بتذكر W09 كمان. اتأكد من كود القلم الأصلي وإصدار الشاشة.",
+    "noteEn": "The seller lists W10. The manufacturer also mentions W09. Check the original pen code and display revision.",
+    "seller": true,
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-19UHD",
+    "code": "BT-19UHD",
+    "aliases": [
+      "19UHD"
+    ],
+    "pen": "W09",
+    "source": "https://bostotech.com/products/bosto-battery-free-stylus-pen",
+    "note": "الشركة بتذكر 19UHD ضمن أجهزة W09 والموزّع بيذكر W10 كمان. راجع كود القلم الأصلي وإصدار الشاشة.",
+    "noteEn": "BOSTO mentions 19UHD for W09 and a local seller lists W10. Check the original pen code and display revision.",
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-19UHDT(M)",
+    "code": "BT-19UHDT(M)",
+    "aliases": [
+      "19UHDT(M)"
+    ],
+    "pen": "W10",
+    "source": "https://bostotech.com/products/bosto-19uhd-pen-display-4k-screen",
+    "note": "تأكد من وجود حرف T والرمز بين القوسين في اسم الشاشة.",
+    "noteEn": "Check for T and the letter in parentheses in the display model.",
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-19UHDT(P)",
+    "code": "BT-19UHDT(P)",
+    "aliases": [
+      "19UHDT(P)"
+    ],
+    "pen": "W10",
+    "source": "https://bostotech.com/products/bosto-19uhd-pen-display-4k-screen",
+    "note": "تأكد من وجود حرف T والرمز بين القوسين في اسم الشاشة.",
+    "noteEn": "Check for T and the letter in parentheses in the display model.",
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-12HDK",
+    "code": "BT-12HDK",
+    "aliases": [
+      "12HDK"
+    ],
+    "pen": "W09",
+    "source": "https://bostotech.com/products/bosto-battery-free-stylus-pen",
+    "note": "",
+    "noteEn": "",
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-16HDK",
+    "code": "BT-16HDK",
+    "aliases": [
+      "16HDK"
+    ],
+    "pen": "W09",
+    "source": "https://bostotech.com/products/bosto-battery-free-stylus-pen",
+    "note": "",
+    "noteEn": "",
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-19HD",
+    "code": "BT-19HD",
+    "aliases": [
+      "19HD"
+    ],
+    "pen": "W09",
+    "source": "https://bostotech.com/products/bosto-battery-free-stylus-pen",
+    "note": "",
+    "noteEn": "",
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-101A",
+    "code": "BT-101A",
+    "aliases": [
+      "101A"
+    ],
+    "pen": "W11",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w11/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": [],
+    "photo": 510,
+    "photoSource": "https://sklep.bostopolska.pl/wp-content/uploads/2026/08/Bosto-tablet-graficzny-BT-101A-v2.jpg"
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-101B",
+    "code": "BT-101B",
+    "aliases": [
+      "101B"
+    ],
+    "pen": "W11",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w11/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": [],
+    "photo": 510,
+    "photoSource": "https://sklep.bostopolska.pl/wp-content/uploads/2026/08/Bosto-tablet-graficzny-BT-101A-v2.jpg"
+  },
+  {
+    "brand": "BOSTO",
+    "device": "P121",
+    "code": "P121",
+    "aliases": [],
+    "pen": "W11",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w11/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "P121T",
+    "code": "P121T",
+    "aliases": [],
+    "pen": "W11",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w11/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "P160",
+    "code": "P160",
+    "aliases": [],
+    "pen": "W11",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w11/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "P160T",
+    "code": "P160T",
+    "aliases": [],
+    "pen": "W11",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w11/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "T430",
+    "code": "T430",
+    "aliases": [],
+    "pen": "W11",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w11/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": [],
+    "photo": 515,
+    "photoSource": "https://sklep.bostopolska.pl/wp-content/uploads/2025/12/Tablet-graficzny-piorkowy-BOSTO-T430.jpg"
+  },
+  {
+    "brand": "BOSTO",
+    "device": "T430KD",
+    "code": "T430KD",
+    "aliases": [],
+    "pen": "W11",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w11/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": [],
+    "photo": 516,
+    "photoSource": "https://sklep.bostopolska.pl/wp-content/uploads/2025/12/Tablet-graficzny-piorkowy-BOSTO-T430KD.jpg"
+  },
+  {
+    "brand": "BOSTO",
+    "device": "T640KD",
+    "code": "T640KD",
+    "aliases": [],
+    "pen": "W11",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w11/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": [],
+    "photo": 518,
+    "photoSource": "https://sklep.bostopolska.pl/wp-content/uploads/2025/12/Tablet-graficzny-piorkowy-BOSTO-T640KD.jpg"
+  },
+  {
+    "brand": "BOSTO",
+    "device": "T1060KD",
+    "code": "T1060KD",
+    "aliases": [],
+    "pen": "W11",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w11/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": [],
+    "photo": 514,
+    "photoSource": "https://sklep.bostopolska.pl/wp-content/uploads/2025/12/Tablet-graficzny-piorkowy-BOSTO-T1060KD.jpg"
+  },
+  {
+    "brand": "BOSTO",
+    "device": "A5",
+    "code": "A5",
+    "aliases": [],
+    "pen": "W10",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w10/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-16UHD",
+    "code": "BT-16UHD",
+    "aliases": [
+      "16UHD"
+    ],
+    "pen": "W10",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w10/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-19HDT(M)",
+    "code": "BT-19HDT(M)",
+    "aliases": [
+      "19HDT(M)"
+    ],
+    "pen": "W10",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w10/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-19HDT(P)",
+    "code": "BT-19HDT(P)",
+    "aliases": [
+      "19HDT(P)"
+    ],
+    "pen": "W10",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w10/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-12HD",
+    "code": "BT-12HD",
+    "aliases": [
+      "12HD"
+    ],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w09/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-12HDK-T",
+    "code": "BT-12HDK-T",
+    "aliases": [
+      "12HDK-T"
+    ],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w09/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-12HDT",
+    "code": "BT-12HDT",
+    "aliases": [
+      "12HDT"
+    ],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w09/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-22UX",
+    "code": "BT-22UX",
+    "aliases": [
+      "22UX"
+    ],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w09/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "STUDIO 16HD",
+    "code": "STUDIO 16HD",
+    "aliases": [],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w09/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "STUDIO 16HD Pro",
+    "code": "STUDIO 16HD Pro",
+    "aliases": [],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w09/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "STUDIO 16HDT",
+    "code": "STUDIO 16HDT",
+    "aliases": [],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/piorko-bosto-w09/",
+    "note": "",
+    "noteEn": "",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-16HD (8192)",
+    "code": "BT-16HD",
+    "aliases": [
+      "16HD"
+    ],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/tablet-graficzny-bosto-bt-16hd/",
+    "note": "النسخة دي بتدعم 8192 مستوى ضغط. راجع مواصفات جهازك لأن نسخة 16K ليها قلم تاني.",
+    "noteEn": "For the 8,192-level version. Check the device specifications because the 16K edition uses a different pen.",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ],
+    "photo": 511,
+    "photoSource": "https://sklep.bostopolska.pl/wp-content/uploads/2024/10/Bosto-BT-16HD.jpg"
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-16HD Pro (8192)",
+    "code": "BT-16HD Pro",
+    "aliases": [
+      "16HD Pro"
+    ],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/tablet-graficzny-bosto-bt-16hd-pro/",
+    "note": "النسخة دي بتدعم 8192 مستوى ضغط. راجع مواصفات جهازك لأن نسخة 16K ليها قلم تاني.",
+    "noteEn": "For the 8,192-level version. Check the device specifications because the 16K edition uses a different pen.",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ],
+    "photo": 512,
+    "photoSource": "https://sklep.bostopolska.pl/wp-content/uploads/2026/01/Tablet-graficzny-z-ekranem-lcd-Bosto-BT-16HD-pro-2.jpg"
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-16HDT (8192)",
+    "code": "BT-16HDT",
+    "aliases": [
+      "16HDT"
+    ],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/tablet-graficzny-bosto-bt-16hdt/",
+    "note": "النسخة دي بتدعم 8192 مستوى ضغط. راجع مواصفات جهازك لأن نسخة 16K ليها قلم تاني.",
+    "noteEn": "For the 8,192-level version. Check the device specifications because the 16K edition uses a different pen.",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-22HD (8192)",
+    "code": "BT-22HD",
+    "aliases": [
+      "22HD"
+    ],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/tablet-graficzny-bosto-bt-22hd/",
+    "note": "النسخة دي بتدعم 8192 مستوى ضغط. راجع مواصفات جهازك لأن نسخة 16K ليها قلم تاني.",
+    "noteEn": "For the 8,192-level version. Check the device specifications because the 16K edition uses a different pen.",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-22HDT (8192)",
+    "code": "BT-22HDT",
+    "aliases": [
+      "22HDT"
+    ],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/tablet-graficzny-bosto-bt-22hdt/",
+    "note": "النسخة دي بتدعم 8192 مستوى ضغط. راجع مواصفات جهازك لأن نسخة 16K ليها قلم تاني.",
+    "noteEn": "For the 8,192-level version. Check the device specifications because the 16K edition uses a different pen.",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "T1060 (8192)",
+    "code": "T1060",
+    "aliases": [],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/tablet-graficzny-bosto-t1060/",
+    "note": "النسخة دي بتدعم 8192 مستوى ضغط. راجع مواصفات جهازك لأن نسخة 16K ليها قلم تاني.",
+    "noteEn": "For the 8,192-level version. Check the device specifications because the 16K edition uses a different pen.",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-16HD (16K)",
+    "code": "BT-16HD",
+    "aliases": [
+      "16HD Gen 2",
+      "BT-16HD Gen 2",
+      "16HD"
+    ],
+    "pen": "W10",
+    "source": "https://bostotech.com/products/bosto-16hdk-pen-display-tablet-drawing",
+    "note": "لنسخة 16384 مستوى ضغط. راجع مواصفات الشاشة قبل اختيار القلم.",
+    "noteEn": "For the 16,384-level version. Check the pressure rating in the device specifications.",
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-16HDT (16K)",
+    "code": "BT-16HDT",
+    "aliases": [
+      "16HDT"
+    ],
+    "pen": "W10",
+    "source": "https://bostotech.com/products/bosto-16hdk-pen-display-tablet-drawing",
+    "note": "لنسخة 16384 مستوى ضغط. راجع مواصفات الشاشة قبل اختيار القلم.",
+    "noteEn": "For the 16,384-level version. Check the pressure rating in the device specifications.",
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-16HD Pro (16K)",
+    "code": "BT-16HD Pro",
+    "aliases": [
+      "16HD Pro"
+    ],
+    "pen": "W10",
+    "source": "https://bostotech.com/products/bosto-16hd-pro-series-pen-display-tablet",
+    "note": "لنسخة 16384 مستوى ضغط. راجع مواصفات الشاشة قبل اختيار القلم.",
+    "noteEn": "For the 16,384-level version. Check the pressure rating in the device specifications.",
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-16HDT Pro (16K)",
+    "code": "BT-16HDT Pro",
+    "aliases": [
+      "16HDT Pro"
+    ],
+    "pen": "W10",
+    "source": "https://bostotech.com/products/bosto-16hd-pro-series-pen-display-tablet",
+    "note": "لنسخة 16384 مستوى ضغط. راجع مواصفات الشاشة قبل اختيار القلم.",
+    "noteEn": "For the 16,384-level version. Check the pressure rating in the device specifications.",
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-22HD (16K)",
+    "code": "BT-22HD",
+    "aliases": [
+      "22HD"
+    ],
+    "pen": "W10",
+    "source": "https://bostotech.com/products/bosto-22hd-series-pen-display",
+    "note": "لنسخة 16384 مستوى ضغط. راجع مواصفات الشاشة قبل اختيار القلم.",
+    "noteEn": "For the 16,384-level version. Check the pressure rating in the device specifications.",
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-22HDT (16K)",
+    "code": "BT-22HDT",
+    "aliases": [
+      "22HDT"
+    ],
+    "pen": "W10",
+    "source": "https://bostotech.com/products/bosto-22hd-series-pen-display",
+    "note": "لنسخة 16384 مستوى ضغط. راجع مواصفات الشاشة قبل اختيار القلم.",
+    "noteEn": "For the 16,384-level version. Check the pressure rating in the device specifications.",
+    "penPhoto": 501,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w10-battery-free-pen-149219.jpg?v=1728686351",
+    "penAliases": []
+  },
+  {
+    "brand": "BOSTO",
+    "device": "T1060 (16K)",
+    "code": "T1060",
+    "aliases": [],
+    "pen": "W11",
+    "source": "https://bostotech.com/products/bosto-t1060-pen-tablet-drawing-tablet-1",
+    "note": "للنسخة اللي بتدعم 16384 مستوى ضغط. راجع مواصفات الجهاز الأول.",
+    "noteEn": "For the 16,384-level version. Check the pressure rating in the device specifications.",
+    "penPhoto": 502,
+    "penPhotoSource": "https://dgtizers.eg/image/cache/catalog/product/Accessories/Others/DIGIDRAW/PEN/W11/DIGIDRAW%20Battery%20free%20stylus-W11-1024x1024.jpg",
+    "penAliases": [],
+    "photo": 513,
+    "photoSource": "https://bostotech.com/cdn/shop/files/1060.jpg?v=1795501274"
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-12HD-A (8192)",
+    "code": "BT-12HD-A",
+    "aliases": [
+      "12HD-A"
+    ],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/tablet-graficzny-bosto-bt-12hd-a/",
+    "note": "التوثيق هنا لإصدار 8192 مستوى ضغط. اتأكد من مواصفات شاشتك.",
+    "noteEn": "The source covers the 8,192-level version. Check the specifications of your display.",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-13HDK-T (8192)",
+    "code": "BT-13HDK-T",
+    "aliases": [
+      "13HDK-T"
+    ],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/tablet-graficzny-bosto-bt-13hdk-t/",
+    "note": "التوثيق هنا لإصدار 8192 مستوى ضغط. اتأكد من مواصفات شاشتك.",
+    "noteEn": "The source covers the 8,192-level version. Check the specifications of your display.",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-13HDK (8192)",
+    "code": "BT-13HDK",
+    "aliases": [
+      "13HDK"
+    ],
+    "pen": "W09",
+    "source": "https://bostopolska.pl/produkt/tablet-graficzny-bosto-bt-13hdk/",
+    "note": "التوثيق هنا لإصدار 8192 مستوى ضغط. اتأكد من مواصفات شاشتك.",
+    "noteEn": "The source covers the 8,192-level version. Check the specifications of your display.",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ]
+  },
+  {
+    "brand": "BOSTO",
+    "device": "BT-16HDT Pro (8192)",
+    "code": "BT-16HDT Pro",
+    "aliases": [
+      "16HDT Pro"
+    ],
+    "pen": "W09",
+    "source": "https://sklep.bostopolska.pl/produkt/tablet-graficzny-bosto-bt-16hdt-pro/",
+    "note": "النسخة دي بتدعم 8192 مستوى ضغط. راجع مواصفات جهازك لأن نسخة 16K ليها قلم تاني.",
+    "noteEn": "For the 8,192-level version. Check the device specifications because the 16K edition uses a different pen.",
+    "seller": true,
+    "penPhoto": 500,
+    "penPhotoSource": "https://bostotech.com/cdn/shop/files/bosto-w09-battery-free-pen-155177.jpg?v=1728686285",
+    "penAliases": [
+      "W9"
+    ],
+    "photo": 512,
+    "photoSource": "https://sklep.bostopolska.pl/wp-content/uploads/2026/01/Tablet-graficzny-z-ekranem-lcd-Bosto-BT-16HD-pro-2.jpg"
   }
 ]
