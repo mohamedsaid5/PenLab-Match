@@ -9,7 +9,8 @@
       "traits": [
         "three",
         "eraser"
-      ]
+      ],
+      "width": 11.8
     },
     {
       "brand": "Huion",
@@ -21,7 +22,8 @@
         "two",
         "eraser",
         "thin"
-      ]
+      ],
+      "width": 9.5
     },
     {
       "brand": "Huion",
@@ -33,7 +35,8 @@
         "three",
         "plain"
       ],
-      "extra": "https://store.huion.com/au/products/kamvas-pro-16-v2"
+      "extra": "https://store.huion.com/au/products/kamvas-pro-16-v2",
+      "width": 11.8
     },
     {
       "brand": "Huion",
@@ -45,7 +48,8 @@
         "three",
         "plain"
       ],
-      "extra": "https://store.huion.com/au/products/kamvas-pro-16-v2"
+      "extra": "https://store.huion.com/au/products/kamvas-pro-16-v2",
+      "width": 11.8
     },
     {
       "brand": "Huion",
@@ -53,7 +57,12 @@
       "ar": "طوله 157.5 مم وقطره 12 مم. لو قطره 9.5 مم، راجع موديل PW550S الرفيع.",
       "en": "157.5 mm long and 12 mm wide. For a 9.5 mm barrel, check the slimmer PW550S.",
       "source": "https://store.huion.com/eu/products/battery-free-pen-pw550",
-      "traits": []
+      "traits": [
+        "free"
+      ],
+      "width": 12,
+      "length": 157.5,
+      "extraSource": "https://support.huion.com/en/support/solutions/articles/44002389269-what-are-the-different-types-of-huion-pens-"
     },
     {
       "brand": "Huion",
@@ -62,8 +71,12 @@
       "en": "Pencil-thin at 9.5 mm wide and 157.5 mm long. Check for S in the model name.",
       "source": "https://store.huion.com/eu/products/battery-free-slim-pen-pw550s?vid=1119",
       "traits": [
-        "thin"
-      ]
+        "thin",
+        "free"
+      ],
+      "width": 9.5,
+      "length": 157.5,
+      "extraSource": "https://support.huion.com/en/support/solutions/articles/44002389269-what-are-the-different-types-of-huion-pens-"
     },
     {
       "brand": "XPPen",
@@ -72,8 +85,10 @@
       "en": "Look for a protruding tail eraser. It weighs 14.6 g and comes with Star G960S Plus.",
       "source": "https://www.xp-pen.com/product/ph2-battery-free-stylus.html",
       "traits": [
-        "eraser"
-      ]
+        "eraser",
+        "free"
+      ],
+      "weight": 14.6
     },
     {
       "brand": "XPPen",
@@ -83,8 +98,10 @@
       "source": "https://www.xp-pen.com/product/ph3-battery-free-stylus.html",
       "traits": [
         "plain",
-        "hole"
-      ]
+        "hole",
+        "free"
+      ],
+      "weight": 8
     },
     {
       "brand": "XPPen",
@@ -94,7 +111,8 @@
       "source": "https://www.xp-pen.com/product/x3-pro-smart-chip-stylus.html",
       "traits": [
         "two",
-        "eraser"
+        "eraser",
+        "free"
       ]
     },
     {
@@ -105,19 +123,23 @@
       "source": "https://www.xp-pen.com/product/x3-pro-roller-stylus",
       "traits": [
         "two",
-        "wheel"
-      ]
+        "wheel",
+        "free"
+      ],
+      "length": 147
     },
     {
       "brand": "XPPen",
       "pen": "X3 Pro Slim",
-      "ar": "قلم رفيع طوله 157 مم. الزرارين ممكن يتغطوا بغطاء سادة، وفي آخره مكان لسن احتياطي.",
-      "en": "A slim 157 mm pen. A plain cover can hide the two buttons. There’s a spare nib compartment in the tail.",
+      "ar": "قلم رفيع طوله 157 مم. الزرارين ممكن يتغطوا بغطاء سادة، وفي آخره مكان لسن احتياطي. راجع PD51B أو PD51A على العبوة.",
+      "en": "A slim 157 mm pen. A plain cover can hide the two buttons. There’s a spare nib compartment in the tail. Check for PD51B or PD51A on the box.",
       "source": "https://www.xp-pen.com/store/buy/x3-pro-slim-stylus.html",
       "traits": [
         "two",
-        "thin"
-      ]
+        "thin",
+        "free"
+      ],
+      "length": 157
     },
     {
       "brand": "XPPen",
@@ -127,8 +149,11 @@
       "source": "https://www.xp-pen.com/product/x3-elite-x3-elite-plus-stylus.html",
       "traits": [
         "two",
-        "plain"
-      ]
+        "plain",
+        "free"
+      ],
+      "length": 150,
+      "extraSource": "https://www.storexppen.eu/buy/284.html"
     },
     {
       "brand": "XPPen",
@@ -138,8 +163,11 @@
       "source": "https://www.xp-pen.com/product/x3-elite-x3-elite-plus-stylus.html",
       "traits": [
         "two",
-        "eraser"
-      ]
+        "eraser",
+        "free"
+      ],
+      "length": 155,
+      "extraSource": "https://www.storexppen.eu/buy/286.html"
     },
     {
       "brand": "XPPen",
@@ -148,8 +176,10 @@
       "en": "A cylindrical pen with a rounded end and two adjacent buttons. It weighs 10 g.",
       "source": "https://www.xp-pen.com/store/buy/p01-battery-free-stylus.html",
       "traits": [
-        "two"
-      ]
+        "two",
+        "free"
+      ],
+      "weight": 10
     },
     {
       "brand": "XPPen",
@@ -157,7 +187,9 @@
       "ar": "مسكة مانعة للانزلاق وآخر القلم بيضيق عند الشعار. شكله قريب من P05D، راجع الاسم كامل على العلبة.",
       "en": "A non-slip grip and a tapered end near the logo. It looks like P05D, so check the full model on the box.",
       "source": "https://www.xp-pen.com/product/p05-battery-free-stylus.html",
-      "traits": []
+      "traits": [
+        "free"
+      ]
     },
     {
       "brand": "XPPen",
@@ -165,7 +197,9 @@
       "ar": "آخر القلم بيضيق عند الشعار وشكله قريب جدًا من P05. اتأكد من حرف D في اسم الموديل.",
       "en": "The end narrows near the logo and looks much like P05. Check for the D suffix in the model name.",
       "source": "https://www.xp-pen.com/Uploads/images/2020/11/16049093414926eaa94614cf1a.jpg",
-      "traits": []
+      "traits": [
+        "free"
+      ]
     },
     {
       "brand": "XPPen",
@@ -174,7 +208,8 @@
       "en": "A thin red ring around the middle and a logo near the tail. PA2 also has a red ring, so check the model name.",
       "source": "https://www.xp-pen.com/Uploads/images/2019/04/15547168709e20f3bbe04a2863.jpg",
       "traits": [
-        "red"
+        "red",
+        "free"
       ]
     },
     {
@@ -184,7 +219,8 @@
       "en": "A red middle ring and a light outline around the side switch. Check the name, as P05R also has a red ring.",
       "source": "https://www.xp-pen.com/Uploads/images/2019/09/1567583072db0748a9c59ce4b1.jpg",
       "traits": [
-        "red"
+        "red",
+        "free"
       ]
     },
     {
@@ -194,7 +230,8 @@
       "en": "A silver upper barrel, black grip and silver nose around the nib.",
       "source": "https://www.xp-pen.com/Uploads/images/2019/07/156300448403b3d09a9e562f9e.jpg",
       "traits": [
-        "silver"
+        "silver",
+        "free"
       ]
     },
     {
@@ -203,7 +240,9 @@
       "ar": "جسم أسود بالكامل وآخره مدبب شوية. الشعار فوق المسكة.",
       "en": "An all-black body with a tapered end and the logo above the grip.",
       "source": "https://www.xp-pen.com/Uploads/images/2020/11/1604909436eec635ee76d797d6.jpg",
-      "traits": []
+      "traits": [
+        "free"
+      ]
     },
     {
       "brand": "XPPen",
@@ -212,7 +251,8 @@
       "en": "A thin silver band in the middle and a long switch on a black body. The logo sits on a flat area near the tail.",
       "source": "https://www.xp-pen.com/Uploads/images/2021/03/16165712803ee83667774f5c4a.jpg",
       "traits": [
-        "silver"
+        "silver",
+        "free"
       ]
     },
     {
@@ -221,7 +261,9 @@
       "ar": "شبه القلم الجاف، بغطا ومشبك فضي وجزء معدني عند السن.",
       "en": "Looks like a ballpoint pen with a cap, silver clip and metallic nose.",
       "source": "https://www.xp-pen.com/Uploads/images/2020/11/16049089132b3f04b37bb7afec.jpg",
-      "traits": []
+      "traits": [
+        "cap"
+      ]
     },
     {
       "brand": "XPPen",
@@ -229,7 +271,9 @@
       "ar": "جسمه فيه أوجه زي القلم الرصاص، وحوالين السن جزء غامق شبه شفاف.",
       "en": "A faceted pencil-like body with a dark translucent nose around the nib.",
       "source": "https://www.xp-pen.com/Uploads/images/2019/01/154864087428376bcb1c35eceb.jpg",
-      "traits": []
+      "traits": [
+        "faceted"
+      ]
     },
     {
       "brand": "XPPen",
@@ -247,7 +291,10 @@
       "ar": "حلقة في النص وحافة في آخر القلم بلون ذهبي وردي. قارن لون الحلقة مع P03.",
       "en": "A rose-gold ring in the middle and matching trim at the tail. Compare the ring with P03.",
       "source": "https://www.xp-pen.com/Uploads/images/2019/01/1548640950f12407b6937ca4c7.jpg",
-      "traits": []
+      "traits": [
+        "rose",
+        "free"
+      ]
     },
     {
       "brand": "XPPen",
@@ -256,7 +303,8 @@
       "en": "A silver band around the middle. For a rose-gold band, check P03S.",
       "source": "https://www.xp-pen.com/Uploads/images/2019/01/154864088896b9708de7ab0f9c.jpg",
       "traits": [
-        "silver"
+        "silver",
+        "free"
       ]
     },
     {
@@ -276,8 +324,10 @@
       "en": "The manufacturer photo shows a silver side-switch surround. At 15.8 cm it is the same length as W10.",
       "source": "https://bostotech.com/products/bosto-battery-free-stylus-pen",
       "traits": [
-        "silver"
-      ]
+        "silver",
+        "free"
+      ],
+      "length": 158
     },
     {
       "brand": "BOSTO",
@@ -286,13 +336,15 @@
       "en": "The manufacturer photo shows a gold side-switch surround. Length is 15.8 cm, like W09. Verify the box and tablet revision.",
       "source": "https://bostotech.com/products/bosto-w10-stylus-pen-for-computer",
       "traits": [
-        "gold"
-      ]
+        "gold",
+        "free"
+      ],
+      "length": 158
     },
     {
       "brand": "BOSTO",
       "pen": "W11",
-      "ar": "صورة المتجر فيها زرين أسود منفصلين. المتجر بيستخدم الصورة نفسها لـ W10، فطابق الكود على العلبة والجهاز الأصلي.",
+      "ar": "صورة الموزّع فيها زرّين أسود منفصلين. الصورة مستخدمة كمان مع W10، فراجع الكود على العلبة وموديل الجهاز.",
       "en": "The shop photo shows two separate black buttons, but is reused for W10. Check the package code and original tablet.",
       "source": "https://dgtizers.eg/bosto-battery-free-stylus-w11",
       "traits": [
@@ -329,7 +381,8 @@
       "en": "Three side buttons with a black logo below the eraser. Check PH26.",
       "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000745464-lost-my-pen-what-pen-do-i-need-to-replace-it-with-",
       "traits": [
-        "three"
+        "three",
+        "eraser"
       ]
     },
     {
@@ -339,7 +392,8 @@
       "en": "Slim body with a black logo below the eraser. Check PH06.",
       "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000745464-lost-my-pen-what-pen-do-i-need-to-replace-it-with-",
       "traits": [
-        "thin"
+        "thin",
+        "eraser"
       ]
     },
     {
@@ -350,7 +404,8 @@
       "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000745464-lost-my-pen-what-pen-do-i-need-to-replace-it-with-",
       "traits": [
         "three",
-        "gold"
+        "gold",
+        "eraser"
       ]
     },
     {
@@ -361,32 +416,735 @@
       "source": "https://solutions.xencelabs.com/en/support/solutions/articles/67000745464-lost-my-pen-what-pen-do-i-need-to-replace-it-with-",
       "traits": [
         "thin",
-        "gold"
+        "gold",
+        "eraser"
       ]
     },
     {
       "brand": "GAOMON",
       "pen": "PW102",
-      "ar": "قلم الرسم الرقمي للوحة M5. راجع الكود لتمييزه عن قلم الحبر.",
-      "en": "Digital drawing pen for the M5. Check the code to distinguish it from the ink pen.",
-      "source": "https://www.gaomon.cn/Pen_Tablet/M5.html",
-      "traits": []
-    },
-    {
-      "brand": "GAOMON",
-      "pen": "PEN42",
-      "ar": "قلم حبر للكتابة على الورق فوق الجهاز. راجع إصدار M5.",
-      "en": "Ink pen for paper over the tablet. Check your M5 revision.",
+      "ar": "القلم اللي فوق في الصورة. سن للرسم على السطح مباشرة، والقلم اللي تحته للحبر على الورق. راجع ضغط M5.",
+      "en": "The upper pen in the photo draws directly on the tablet. The lower one writes in ink on paper. Verify the M5 pressure rating.",
       "source": "https://www.gaomon.cn/news/108.html",
       "traits": []
     },
     {
       "brand": "GAOMON",
+      "pen": "PEN42",
+      "ar": "القلم اللي تحت في الصورة. قلم حبر اختياري لإصدار M5 بمستويات ضغط 8192. استخدمه على الورق.",
+      "en": "Lower pen in the photo. Optional ink pen for the 8,192-level M5. Use on paper.",
+      "source": "https://www.gaomon.cn/news/108.html",
+      "traits": [
+        "ink"
+      ]
+    },
+    {
+      "brand": "GAOMON",
       "pen": "PW310",
-      "ar": "قلم حبر للكتابة على الورق فوق الجهاز. راجع إصدار M5.",
-      "en": "Ink pen for paper over the tablet. Check your M5 revision.",
+      "ar": "القلم بغطاء على الشمال في الصورة. حبر للورق مع إصدار M5 بمستويات ضغط 16384.",
+      "en": "Capped pen at left in the photo. Ink on paper for the 16,384-level M5.",
       "source": "https://www.gaomon.cn/Pen_Tablet/M5.html",
+      "traits": [
+        "ink",
+        "cap",
+        "free"
+      ]
+    },
+    {
+      "brand": "GAOMON",
+      "pen": "AP20",
+      "ar": "قلم شحن خاص بـ M106K. اتأكد من عدم وجود كلمة Pro على الجهاز.",
+      "en": "Rechargeable pen for M106K. Look for the version without Pro.",
+      "source": "https://gaomon.net/products/artpaint-ap20",
+      "traits": [
+        "charge"
+      ]
+    },
+    {
+      "brand": "GAOMON",
+      "pen": "AP31",
+      "ar": "زرّين على الجنب ومن غير شحن. راجع سنة 2018 على موديل M10K.",
+      "en": "Two side switches, no charging. Check for M10K 2018.",
+      "source": "https://gaomon.net/products/artpaint-ap31",
+      "traits": [
+        "two",
+        "free"
+      ]
+    },
+    {
+      "brand": "GAOMON",
+      "pen": "AP32",
+      "ar": "زرّين على الجنب ومن غير شحن. مع M10K راجع كلمة Pro، ومع S620 راجع مستويات الضغط.",
+      "en": "Two side switches and no charging. Check M10K Pro or the exact S620 pressure rating.",
+      "source": "https://gaomon.net/products/artpaint-ap32",
+      "traits": [
+        "two",
+        "free"
+      ]
+    },
+    {
+      "brand": "GAOMON",
+      "pen": "AP40",
+      "ar": "زرّين ولمبة بتنور أحمر أثناء الشحن. راجع كود PD1560.",
+      "en": "Two switches and a red charging indicator. Look for PD1560.",
+      "source": "https://gaomon.net/products/artpaint-ap40",
+      "traits": [
+        "charge",
+        "two"
+      ]
+    },
+    {
+      "brand": "GAOMON",
+      "pen": "AP50",
+      "ar": "وزنه 12 جم وقطره 12 مم. راجع إصدار الشاشة، خصوصًا PD1161 وPD1561.",
+      "en": "12 g and 12 mm wide. Check the revision of PD1161 or PD1561.",
+      "source": "https://gaomon.net/products/pd1161-v2-pen-display",
+      "traits": [
+        "free"
+      ],
+      "length": 160,
+      "width": 12,
+      "weight": 12
+    },
+    {
+      "brand": "GAOMON",
+      "pen": "AP51",
+      "ar": "أتخن من AP50. وزنه 14 جم وقطره 14.5 مم. بييجي مع إصدار V2 من PD1161 وPD1561.",
+      "en": "Thicker than AP50 at 14.5 mm, weighing 14 g. Bundled with PD1161 V2 and PD1561 V2.",
+      "source": "https://gaomon.net/products/pd1161-v2-pen-display",
+      "traits": [
+        "free"
+      ],
+      "length": 163.4,
+      "width": 14.5,
+      "weight": 14
+    },
+    {
+      "brand": "GAOMON",
+      "pen": "AP52",
+      "ar": "فيه إطار ذهبي حول زر الجنب في صورة الشركة. راجع WH851 على ظهر الجهاز.",
+      "en": "Gold trim around the side control in the product photo. Look for WH851 on the tablet.",
+      "source": "https://gaomon.net/products/gaomon-artpaint-ap52-for-wh851",
+      "traits": [
+        "gold",
+        "free"
+      ],
+      "extraSource": "https://gaomon.net/products/wh851-pen-tablet"
+    },
+    {
+      "brand": "Huion",
+      "pen": "PEN68",
+      "ar": "مفتاح تشغيل في آخر القلم وزرّين على الجنب. بطارية AAA. للتابلت من غير شاشة.",
+      "en": "Tail power switch, two side buttons and an AAA cell. Intended for screenless tablets.",
+      "source": "https://www.huion.com/accessories/digital-pen/",
+      "traits": [
+        "cell",
+        "two",
+        "switch"
+      ],
+      "extraSource": "https://support.huion.com/en/support/solutions/articles/44002389269-what-are-the-different-types-of-huion-pens-"
+    },
+    {
+      "brand": "Huion",
+      "pen": "PEN68D",
+      "ar": "بطارية AAA ومفتاح تشغيل. دور على حرف D في الكود لأجهزة العرض من سلسلة GT.",
+      "en": "AAA battery and power switch. Check for the D suffix for GT pen displays.",
+      "source": "https://support.huion.com/en/support/solutions/articles/44002389269-what-are-the-different-types-of-huion-pens-",
+      "traits": [
+        "cell",
+        "switch"
+      ]
+    },
+    {
+      "brand": "Huion",
+      "pen": "PEN80",
+      "ar": "قابل للشحن، معاه غطا للسن وزرّين. ممكن تلاقيه مع نفس أجهزة PEN68.",
+      "en": "Rechargeable, supplied with a nib cap and two side keys. Compare the power source with PEN68.",
+      "source": "https://www.huion.com/accessories/digital-pen/",
+      "traits": [
+        "charge",
+        "two",
+        "cap"
+      ]
+    },
+    {
+      "brand": "Huion",
+      "pen": "PE150",
+      "ar": "قابل للشحن وزرّين جانبيين. راجع كود G10T أو إصدار 8192 من WH1409.",
+      "en": "Rechargeable with two side switches. Check G10T or the 8192-level WH1409.",
+      "source": "https://www.huion.com/accessories/digital-pen/",
+      "traits": [
+        "charge",
+        "two"
+      ],
+      "extraSource": "https://support.huion.com/en/support/solutions/articles/44002389269-what-are-the-different-types-of-huion-pens-"
+    },
+    {
+      "brand": "Huion",
+      "pen": "PF150",
+      "ar": "قابل للشحن. راجع Q11K على ظهر التابلت، خصوصًا لو مكتوب V2.",
+      "en": "Rechargeable. Check Q11K on the label, especially the V2 suffix.",
+      "source": "https://support.huion.com/en/support/solutions/articles/44002389269-what-are-the-different-types-of-huion-pens-",
+      "traits": [
+        "charge"
+      ]
+    },
+    {
+      "brand": "Huion",
+      "pen": "PE330",
+      "ar": "راجع كود PE330 على العلبة. الشركة بتذكر PEN68D كبديل لبعض شاشات GT، وبتطلب مراجعة تاريخ التصنيع.",
+      "en": "Look for PE330 on the box. Huion lists PEN68D as a replacement for selected GT displays depending on manufacturing date.",
+      "source": "https://store.huion.com/eu/products/battery-pen-pen68d",
       "traits": []
+    },
+    {
+      "brand": "Huion",
+      "pen": "PW100",
+      "ar": "قبضة طرية وزرّين على الجنب من غير شحن. راجع رقم الجهاز عشان تفرّقه عن PW110.",
+      "en": "Soft grip, two side buttons and no charging. Check your tablet model to distinguish PW110.",
+      "source": "https://www.huion.com/accessories/digital-pen/",
+      "traits": [
+        "free",
+        "two"
+      ]
+    },
+    {
+      "brand": "Huion",
+      "pen": "PW110",
+      "ar": "من غير شحن، بتقنية PenTech 3.0. راجع Inspiroy 2 وكود القلم قبل الشراء.",
+      "en": "Battery free with PenTech 3.0. Check for Inspiroy 2 and the pen code.",
+      "source": "https://www.huion.com/accessories/digital-pen/",
+      "traits": [
+        "free"
+      ]
+    },
+    {
+      "brand": "Huion",
+      "pen": "PW201",
+      "ar": "من غير شحن. راجع كود H430P على التابلت. تشابه الجسم مع PW100 ممكن يضلّلك.",
+      "en": "No charging. Look for H430P on the tablet. Body shape alone can be confused with PW100.",
+      "source": "https://www.huion.com/accessories/digital-pen/",
+      "traits": [
+        "free"
+      ]
+    },
+    {
+      "brand": "Huion",
+      "pen": "PW400",
+      "ar": "من غير شحن. راجع كود لوحة الرسم من سلسلة Inspiroy RT.",
+      "en": "No charging. Check the Inspiroy RT model on the tablet label.",
+      "source": "https://support.huion.com/en/support/solutions/articles/44002389269-what-are-the-different-types-of-huion-pens-",
+      "traits": [
+        "free"
+      ]
+    },
+    {
+      "brand": "Huion",
+      "pen": "PW500",
+      "ar": "زرّين ومن غير شحن، شبه PW507. راجع الكود، خصوصًا في أجهزة Q11K V2 وHS611.",
+      "en": "Two buttons and no charging, much like PW507. Check the code, especially with Q11K V2 or HS611.",
+      "source": "https://www.huion.com/accessories/digital-pen/",
+      "traits": [
+        "free",
+        "two"
+      ]
+    },
+    {
+      "brand": "Huion",
+      "pen": "PW507",
+      "ar": "زرّين ومن غير شحن. موجود مع شاشات زي Kamvas Pro 12، فراجع جيل الشاشة قبل اختيار القلم.",
+      "en": "Two buttons and no charging. Found on displays including Kamvas Pro 12. Check the display generation.",
+      "source": "https://www.huion.com/accessories/digital-pen/",
+      "traits": [
+        "free",
+        "two"
+      ]
+    },
+    {
+      "brand": "Huion",
+      "pen": "PW517",
+      "ar": "من غير شحن. راجع جيل الشاشة، خصوصًا Kamvas 13 العادية وGen 3.",
+      "en": "No charging. Check the generation, especially Kamvas 13 versus Gen 3.",
+      "source": "https://www.huion.com/accessories/digital-pen/",
+      "traits": [
+        "free"
+      ]
+    },
+    {
+      "brand": "Huion",
+      "pen": "PW310",
+      "ar": "قلم حبر Scribo للكتابة على ورق فوق تابلت متوافق. بيقبل حبر جاف أو جل.",
+      "en": "Scribo pen for paper on a compatible tablet. Supports ballpoint and gel refills.",
+      "source": "https://support.huion.com/en/support/solutions/articles/44002389269-what-are-the-different-types-of-huion-pens-",
+      "traits": [
+        "free",
+        "ink"
+      ]
+    },
+    {
+      "brand": "Huion",
+      "pen": "PW320",
+      "ar": "قلم حبر Scribo لجهاز Huion Note. راجع كود PW320 على العبوة.",
+      "en": "Scribo ink pen for Huion Note. Confirm PW320 on its packaging.",
+      "source": "https://store.huion.com/global/products/huion-scribo-2",
+      "traits": [
+        "free",
+        "ink"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "X3 Pro Slim (PD51A)",
+      "ar": "زرّين على الجنب لجهاز MDP1221. الشكل قريب من PD51B، فراجع كود العلبة.",
+      "en": "Two buttons for MDP1221. Check the box to distinguish this revision from PD51B.",
+      "source": "https://www.xp-pen.com/la-clstore/buy/magic-drawing-pad-stylus.html",
+      "traits": [
+        "two"
+      ],
+      "extraSource": "https://www.storexppen.jp/buy/x3_pro_slim_pen.html"
+    },
+    {
+      "brand": "XPPen",
+      "pen": "X3 Pro Pencil",
+      "ar": "زر واحد على الجنب. راجع PD04 أو PD04A لجهاز 9494G.",
+      "en": "One side button. Check for PD04 or PD04A for the 9494G tablet.",
+      "source": "https://www.xp-pen.com/store/buy/magic-drawing-pad-pencil.html",
+      "traits": [
+        "one",
+        "free"
+      ],
+      "extraSource": "https://www.xp-pen.com/la-clstore/buy/magic-drawing-pad-stylus.html"
+    },
+    {
+      "brand": "XPPen",
+      "pen": "X3 Pro Pencil 2",
+      "ar": "راجع آخر حرف من كود PD04D. بييجي مع Magic Note Pad، وشكله لوحده مش كفاية.",
+      "en": "Check the final D in PD04D for Magic Note Pad. The outline alone is inconclusive.",
+      "source": "https://www.xp-pen.com/store/buy/magic-note-pad",
+      "traits": []
+    },
+    {
+      "brand": "XPPen",
+      "pen": "PN01D",
+      "ar": "طابق PN01D بالكامل على العلبة. اتأكد إن التابلت Deco 640.",
+      "en": "Look for the full PN01D on the package and check for Deco 640.",
+      "source": "https://www.xp-pen.com/store/buy/pn01d-battery-free-stylus.html",
+      "traits": [
+        "free"
+      ]
+    },
+    {
+      "brand": "XPPen",
+      "pen": "P02",
+      "ar": "راجع كود P02 على العبوة. راجع الإصدار خصوصًا Artist 22 وArtist 22 Pro.",
+      "en": "Check P02 on the box. Pay attention to Artist 22 versus Artist 22 Pro.",
+      "source": "https://www.xp-pen.com/product/p02-battery-stylus.html",
+      "traits": []
+    },
+    {
+      "brand": "DigiDraw",
+      "pen": "M3",
+      "ar": "قطر السن 1.65 مم. راجع TW410 أو TW610 أو T410 أو T610. لو الكود آخره 11 راجع M3L.",
+      "en": "1.65 mm nib. Check TW410, TW610, T410 or T610. If the code ends in 11, check M3L.",
+      "source": "https://www.digidraw.com/product/M3",
+      "traits": [
+        "free"
+      ]
+    },
+    {
+      "brand": "DigiDraw",
+      "pen": "M5",
+      "ar": "قلم من غير شحن لشاشات Turing 14 وPro 19. راجع كود الشاشة، لأن القبضة ممكن تتغيّر.",
+      "en": "Battery-free pen for Turing 14 and Pro 19 displays. Match the display code as grips can be replaced.",
+      "source": "https://www.digidraw.com/product/M5",
+      "traits": [
+        "free"
+      ]
+    },
+    {
+      "brand": "DigiDraw",
+      "pen": "M3L",
+      "ar": "راجع حرف L على العلبة ورقم الجهاز T411 أو T611. شكل القبضة لوحده مش كفاية.",
+      "en": "Check the L suffix and look for T411 or T611. A grip alone cannot identify the pen.",
+      "source": "https://www.digidraw.com/product/M3",
+      "traits": []
+    },
+    {
+      "brand": "VEIKK",
+      "pen": "P05",
+      "ar": "قلم من غير شحن ومفتاح جانبي للتبديل بين القلم والأستيكة. لو جهازك A30 أو S640، راجع كود P05 على العلبة لأن P01 مناسب ليهم كمان.",
+      "en": "Battery-free with a side switch for erasing. A30 and S640 also accept P01. Check the box for P05.",
+      "source": "https://veikk.com/products/creator-a50",
+      "traits": [
+        "free"
+      ]
+    },
+    {
+      "brand": "VEIKK",
+      "pen": "P01",
+      "ar": "قلم A30 وS640. نفس وظائف P05 على الجهازين، لكن شكل الجسم مختلف. طابق الكود P01 قبل الشراء.",
+      "en": "For A30 and S640. Same functions as P05 on these tablets, with a different barrel design. Check for P01.",
+      "source": "https://veikk.com/products/p01_battery-free_stylus",
+      "traits": [
+        "free"
+      ]
+    },
+    {
+      "brand": "VEIKK",
+      "pen": "P09",
+      "ar": "في صورة الشركة فيه حلقة عند طرف القبضة. مخصص لشاشة Studio 16. لو معاك Paper A2 راجع P10.",
+      "en": "The product photo shows a ring at the grip end. For Studio 16 only. For Paper A2 check P10.",
+      "source": "https://veikk.com/products/p09-pen",
+      "traits": [
+        "free"
+      ]
+    },
+    {
+      "brand": "VEIKK",
+      "pen": "P10",
+      "ar": "شكله قريب من P09. لو قلمك الأصلي جه مع Paper A2، راجع P10 على العبوة. شاشة Studio 16 بتقبل الاتنين.",
+      "en": "Similar to P09. Look for P10 if your pen came with Paper A2. Studio 16 accepts both.",
+      "source": "https://veikk.com/products/p10-pen",
+      "traits": [
+        "free"
+      ]
+    },
+    {
+      "brand": "UGEE",
+      "pen": "PH23",
+      "ar": "زرّين جانبيين ومن غير شحن. راجع كود PH23 مع أجهزة M808 وM908 وUE12.",
+      "en": "Two side buttons and no charging. Check for PH23 on M808, M908 and UE12 models.",
+      "source": "https://shop.ugee.com/fr/blogs/buying-guides/finding-your-perfect-digital-drawing-stylus",
+      "traits": [
+        "two",
+        "free"
+      ]
+    },
+    {
+      "brand": "UGEE",
+      "pen": "PH24",
+      "ar": "تصميم شبه القلم الرصاص ومخصص لـ Q6. راجع كود PH24، خصوصًا لو القلم بلون مختلف عن الصورة.",
+      "en": "Pencil-like design for Q6. Confirm PH24, especially if the finish differs from the photo.",
+      "source": "https://www.ugee.com/seau/store/accessories/55",
+      "traits": [
+        "free"
+      ]
+    },
+    {
+      "brand": "UGEE",
+      "pen": "PH22B",
+      "ar": "جسم أسود رفيع في صورة الشركة. طابق كود PH22B على العبوة مع U1200 أو U1600 أو UE16.",
+      "en": "Black, slender body in the official photo. Match PH22B on the label with U1200, U1600 or UE16.",
+      "source": "https://shop.ugee.com/products/u1200-u1600-ue16-stylus",
+      "traits": [
+        "free"
+      ]
+    },
+    {
+      "brand": "UGEE",
+      "pen": "P01D",
+      "ar": "زرّين على الجنب. راجع إصدار M708 على ظهر الجهاز، خصوصًا V2 أو V3. نسخة أندرويد ليها قلم P05D.",
+      "en": "Two side buttons. Look for the M708 revision, especially V2 or V3. The Android edition lists P05D.",
+      "source": "https://shop.ugee.com/fr/blogs/buying-guides/finding-your-perfect-digital-drawing-stylus",
+      "traits": [
+        "two",
+        "free"
+      ]
+    },
+    {
+      "brand": "UGEE",
+      "pen": "P05D",
+      "ar": "بيتبدّل بين القلم والأستيكة بضغطة. راجع إصدار أندرويد من M708 قبل ما تختار بينه وبين P01D.",
+      "en": "One-click pen and eraser toggle. Look for the Android M708 revision when comparing with P01D.",
+      "source": "https://shop.ugee.com/fr/blogs/buying-guides/finding-your-perfect-digital-drawing-stylus",
+      "traits": [
+        "free"
+      ]
+    },
+    {
+      "brand": "UGEE",
+      "pen": "PH08",
+      "ar": "سن عريض على شكل مشروم. راجع Q8W على الجهاز لأن السن ممكن يتبدل.",
+      "en": "Mushroom-shaped nib. Confirm Q8W on the original device because nibs can be replaced.",
+      "source": "https://shop.ugee.com/fr/blogs/buying-guides/finding-your-perfect-digital-drawing-stylus",
+      "traits": [
+        "free"
+      ]
+    },
+    {
+      "brand": "UGEE",
+      "pen": "U-Pencil 311A",
+      "ar": "قلم بيتشحن. شوف الحرف الأخير في كود 311A على العلبة، لأن فيه إصدار تاني اسمه 311D.",
+      "en": "Rechargeable. Check the last character of 311A on the box to distinguish it from 311D.",
+      "source": "https://shop.ugee.com/fr/blogs/buying-guides/finding-your-perfect-digital-drawing-stylus",
+      "traits": [
+        "charge"
+      ]
+    },
+    {
+      "brand": "TCL",
+      "pen": "T-Pen",
+      "ar": "نسخة AS9166G بتتشحن بـ USB-C، طولها 159.5 مم ووزنها 14 جم. راجع الكود عشان فيه قلم تاني اسمه T-Pen.",
+      "en": "The AS9166G version charges via USB-C, measures 159.5 mm and weighs 14 g. Verify the code as two pens share this name.",
+      "source": "https://us.tcl.com/products/t-pen-stylus",
+      "traits": [
+        "charge"
+      ]
+    },
+    {
+      "brand": "TCL",
+      "pen": "T-Pen 2",
+      "ar": "زر جانبي للمسح بالضغط المطوّل. طوله 160 مم ووزنه حوالي 12 جم. شحن USB-C. راجع AS9469X.",
+      "en": "Hold the side key to erase. USB-C, 160 mm and about 12 g. Look for AS9469X.",
+      "source": "https://www.tcl.com/global/en/support-mobile/faq/q1779931723979194",
+      "traits": [
+        "charge",
+        "one"
+      ]
+    },
+    {
+      "brand": "TCL",
+      "pen": "T-Pen U0101",
+      "ar": "نفس اسم T-Pen لكن الكود U0101 أو AS9466X. راجع وجود Gen 2 مع TAB 10، وغياب Plus مع NXTPAPER 11.",
+      "en": "Same T-Pen name, code U0101 or AS9466X. Look for TAB 10 Gen 2, or NXTPAPER 11 without Plus.",
+      "source": "https://www.tcl.com/global/en/support-mobile/faq/q1779931723979194",
+      "traits": []
+    },
+    {
+      "brand": "TCL",
+      "pen": "T-Pen Pro",
+      "ar": "زر جانبي واحد وأستيكة في آخر القلم. شحن مغناطيسي مع Note A1 NXTPAPER. طوله 166 مم ووزنه حوالي 15 جم.",
+      "en": "One side key and a tail eraser. Charges magnetically on Note A1 NXTPAPER. 166 mm and about 15 g.",
+      "source": "https://us.tcl.com/products/tcl-t-pen-pro",
+      "traits": [
+        "charge",
+        "one",
+        "eraser"
+      ]
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Pen 4K",
+      "ar": "زرّين على الجنب ومن غير أستيكة خلفية. طابق LP1100K لأن شكل Pen 2K قريب منه.",
+      "en": "Two side buttons and no tail eraser. Look for LP1100K because Pen 2K looks similar.",
+      "source": "https://www.bhphotovideo.com/c/product/1450376-REG/wacom_lp1100k_4k_pen_for_intuos.html/overview",
+      "traits": [
+        "two",
+        "plain"
+      ],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Pen 2K",
+      "ar": "مفتاح جانبي قابل للبرمجة. طابق LP190K على العبوة، خصوصًا لو بتقارنه بقلم 4K اللي كوده LP1100K.",
+      "en": "Programmable side switch. Check for LP190K on the box, especially against the similar LP1100K 4K pen.",
+      "source": "https://dgtizers.eg/wacom-pen-2k-lp190k",
+      "traits": [],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Pro Pen Slim",
+      "ar": "جسم رفيع بقطر 9.5 مم من الخلف ووزن 12 جم. الإطار الفضي واضح حوالين مفتاح الجنب. راجع KP301E.",
+      "en": "Slim 9.5 mm rear barrel and 12 g weight. Look for silver trim around the side switch and code KP301E.",
+      "source": "https://www.multitronic.fi/en/products/2246622",
+      "traits": [
+        "thin"
+      ],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "One Standard Pen",
+      "ar": "مفتاحان جانبيان. في النسخة المعروضة الطرف الأمامي أبيض والخلفي رمادي. طابق CP92303B2Z لأن الألوان ممكن تتغيّر.",
+      "en": "Two side switches. The version pictured has a white front and gray rear. Colors can vary, so verify CP92303B2Z.",
+      "source": "https://www.bhphotovideo.com/c/product/1786638-REG/wacom_cp92303b2z_one_display_standard_pen.html",
+      "traits": [
+        "two"
+      ],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "One Pen",
+      "ar": "مفتاح جانبي واحد وجسم أمامي أسود وخلفية بيضا في صورة الموزع. راجع CP91300B2Z لتمييزه عن One Standard Pen.",
+      "en": "One side switch. The listing shows a black front and white rear. Check CP91300B2Z to distinguish it from One Standard Pen.",
+      "source": "https://dgtizers.eg/pen-for-wacom-one-2019-gen-1",
+      "traits": [
+        "one",
+        "free"
+      ],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Hi-uni Digital",
+      "ar": "شبه قلم رصاص بلون بني محمّر وعليه علامة Hi-uni DIGITAL. طابق CP20206BZ على العلبة.",
+      "en": "Reddish-brown pencil shape with Hi-uni DIGITAL branding. Verify CP20206BZ on the box.",
+      "source": "https://www.pc4u.co.jp/view/item/000000074515",
+      "traits": [],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Pro Pen",
+      "ar": "قلم Pro الأصلي كوده KP503E، قريب من Pro Pen 2 اللي كوده KP504E. راجع الرقم لأن جراب الحمل ممكن يتغيّر.",
+      "en": "Original Pro Pen with code KP503E. Compare against KP504E on Pro Pen 2. Cases can change, so check the number.",
+      "source": "https://dgtizers.eg/wacom-pro-pen-kp503e-cover",
+      "traits": [],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Grip Pen",
+      "ar": "قبضة عريضة قرب السن، زرّين جانبيين وأستيكة خلفية حساسة للضغط. راجع KP501E.",
+      "en": "Flared grip near the tip, two side switches and a pressure-sensitive tail eraser. Look for KP501E.",
+      "source": "https://dgtizers.eg/wacom-grip-pen-kp-501",
+      "traits": [
+        "eraser",
+        "two"
+      ],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Classic Pen",
+      "ar": "جسم رفيع وزرّين جانبيين، بعكس القبضة العريضة في Grip Pen. راجع KP300E.",
+      "en": "Slim contoured barrel with two side switches. The Grip Pen has a wider grip. Confirm KP300E.",
+      "source": "https://www.bhphotovideo.com/c/product/609790-REG/Wacom_KP300E_Intuos4_Classic_Pen.html",
+      "traits": [
+        "thin",
+        "free",
+        "two"
+      ],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Airbrush",
+      "ar": "جزء عريض قرب السن وبكرة للتحكم في تدفق اللون وأستيكة. ابحث عن KP400E.",
+      "en": "Broad housing near the tip, finger wheel for paint flow and an eraser. Look for KP400E.",
+      "source": "https://www.newegg.com/wacom-kp400e/p/N82E16823100063",
+      "traits": [
+        "wheel",
+        "eraser"
+      ],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Art Pen",
+      "ar": "مفتاح جانبي مزدوج وأستيكة. اسأل عن كود KP701E، لأن Art Pen 2 له كود مختلف.",
+      "en": "Double side switch and eraser. Check KP701E because Art Pen 2 has a different part number.",
+      "source": "https://dgtizers.eg/wacom-art-pen",
+      "traits": [
+        "two",
+        "eraser",
+        "free"
+      ],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Accessory Pen Black",
+      "ar": "جسم أسود ومفتاح جانبي طويل في الصورة. راجع كود KP302E قبل ما تختاره بدل Grip Pen.",
+      "en": "Black body and elongated side control in the product photo. Check KP302E before substituting a Grip Pen.",
+      "source": "https://www.bhphotovideo.com/c/product/1509670-REG/wacom_kp302e_dtk2451_grip_pen_with.html",
+      "traits": [],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Finetip Pen",
+      "ar": "قلم حبر جل بغطاء. دور على FT 0.4 mm على الخرطوشة. استخدمه على الورق.",
+      "en": "Capped gel pen. Look for FT 0.4 mm on the refill. Use on paper.",
+      "source": "https://www.bhphotovideo.com/c/product/1320952-REG/wacom_kp_132_intuos_pro_finetip_pen.html/overview",
+      "traits": [
+        "ink",
+        "cap"
+      ],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Ballpoint Pen",
+      "ar": "قلم حبر زيتي بغطاء. دور على BP 1.0 mm على الخرطوشة. الشبه كبير مع Finetip، فاستخدمه على الورق.",
+      "en": "Capped oil-ink pen. Look for BP 1.0 mm on the refill. Looks similar to Finetip. Use on paper.",
+      "source": "https://www.bhphotovideo.com/c/product/1320953-REG/wacom_kp_133_intuos_pro_ballpoint_pen.html",
+      "traits": [
+        "ink",
+        "cap"
+      ],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Dr. Grip Digital",
+      "ar": "قبضة عريضة واسم Dr. Grip على العبوة. الصورة للنسخة الزرقاء CP202A01A. راجع كود العلبة لو اللون مختلف.",
+      "en": "Wide grip and Dr. Grip branding on the box. The example shows blue CP202A01A. Other finishes need a code check.",
+      "source": "https://jp.mercari.com/item/m74804286678",
+      "traits": [],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "UP6710",
+      "ar": "جسم بسيط من غير أزرار جانبية. طابق UP6710 مع كود شاشة التوقيع.",
+      "en": "Plain barrel with no side switches. Match UP6710 to the signature display code.",
+      "source": "https://www.bhphotovideo.com/c/product/1509668-REG/wacom_up6710_digital_pen_for_dtu_1031x.html",
+      "traits": [],
+      "seller": true
+    },
+    {
+      "brand": "Wacom",
+      "pen": "UP-610-74A-1",
+      "ar": "القلم المربوط بحبل في صورة طقم STU-500B. راجع حرف B على الجهاز وكود UP-610-74A-1 على العبوة، لأن الصورة مش للقلم منفصل.",
+      "en": "The tethered pen in the STU-500B kit photo. Confirm the B suffix and pen code UP-610-74A-1. This is a bundled view.",
+      "source": "https://cdn-media.wacom.com/events/-/media/graveyard/wacomdotcom/files/eu-certificates/ce-rohs-stu500b.pdf?hash=EC1BD0DE841AED1A4A8E258854BC40B7&rev=0bba911a1cba4e568227147e67689e1b#page=1",
+      "traits": []
+    },
+    {
+      "brand": "UGEE",
+      "pen": "PH23B",
+      "traits": [
+        "free"
+      ],
+      "source": "https://shop.ugee.com/products/ugee-ue12-stylus",
+      "ar": "في الصورة قريب جدًا من PH23. طابق حرف B على العبوة، ومتجر الشركة بيذكره لـ UE12 وUE12 Plus.",
+      "en": "Looks very similar to PH23. Verify the B suffix. The official store lists UE12 and UE12 Plus."
+    },
+    {
+      "brand": "UGEE",
+      "pen": "U-Pencil 311D",
+      "traits": [
+        "charge"
+      ],
+      "source": "https://shop.ugee.com/products/u-pencil-311d-for-ut2",
+      "ar": "بيتُشحن ومخصص لـ UT2. اتأكد من حرف D بعد 311 على العبوة عشان شكله قريب من 311A.",
+      "en": "Rechargeable and designed for UT2. Check the D after 311 on the box. The 311A looks similar."
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Pro Pen 3",
+      "ar": "٣ أزرار جانبية بدون أستيكة خلفية في نسخة ACP50000DZ. راجع الكود لأن نسخة 3E فيها أستيكة، والقبضة ممكن تتبدّل.",
+      "en": "Three side buttons and no tail eraser on ACP50000DZ. The 3E has an eraser, and grips can change. Check the code.",
+      "traits": [
+        "three",
+        "plain"
+      ],
+      "source": "https://community.wacom.com/en-us/the-differences-between-every-type-of-wacom-pro-pen-3/"
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Art Pen 2",
+      "ar": "٣ أزرار جانبية وميزة تدوير الفرشاة مع لفّ القلم في البرامج الداعمة. قارنه بـ Art Pen الأصلي ذي الزرّين. راجع ACP70000DZ.",
+      "en": "Three side buttons and barrel rotation in supported software. The original Art Pen has two switches. Check for ACP70000DZ.",
+      "traits": [
+        "three",
+        "free"
+      ],
+      "source": "https://estore.wacom.com/en-us/wacom-art-pen-2-acp70000dz.html"
     }
   ],
   "pairs": {
@@ -424,6 +1182,26 @@
       [
         "P03",
         "P03S"
+      ],
+      [
+        "X3 Pro Pencil",
+        "X3 Pro Pencil 2"
+      ],
+      [
+        "X3 Pro Slim (PD51A)",
+        "X3 Pro Pencil"
+      ],
+      [
+        "P02",
+        "P02S"
+      ],
+      [
+        "P01",
+        "PN01D"
+      ],
+      [
+        "X3 Pro Slim (PD51A)",
+        "X3 Pro Slim"
       ]
     ],
     "Huion": [
@@ -438,12 +1216,68 @@
       [
         "PW550",
         "PW550S"
+      ],
+      [
+        "PEN68",
+        "PEN68D"
+      ],
+      [
+        "PEN80",
+        "PEN68"
+      ],
+      [
+        "PE150",
+        "PF150"
+      ],
+      [
+        "PW100",
+        "PW110"
+      ],
+      [
+        "PW201",
+        "PW100"
+      ],
+      [
+        "PW500",
+        "PW507"
+      ],
+      [
+        "PW517",
+        "PW550"
+      ],
+      [
+        "PW310",
+        "PW320"
       ]
     ],
     "Wacom": [
       [
         "Pro Pen 2",
         "Pro Pen 3D"
+      ],
+      [
+        "Pro Pen 3",
+        "Art Pen 2"
+      ],
+      [
+        "Finetip Pen",
+        "Ballpoint Pen"
+      ],
+      [
+        "Pen 4K",
+        "Pen 2K"
+      ],
+      [
+        "One Standard Pen",
+        "One Pen"
+      ],
+      [
+        "Grip Pen",
+        "Classic Pen"
+      ],
+      [
+        "Pro Pen 2",
+        "Pro Pen Slim"
       ]
     ],
     "Xencelabs": [
@@ -455,6 +1289,300 @@
         "Thin Pen",
         "Thin Pen V2"
       ]
+    ],
+    "GAOMON": [
+      [
+        "AP50",
+        "AP51"
+      ],
+      [
+        "AP31",
+        "AP32"
+      ],
+      [
+        "AP20",
+        "AP40"
+      ]
+    ],
+    "DigiDraw": [
+      [
+        "M3",
+        "M3L"
+      ],
+      [
+        "M5",
+        "M3"
+      ]
+    ],
+    "UGEE": [
+      [
+        "U-Pencil 311A",
+        "U-Pencil 311D"
+      ],
+      [
+        "PH23",
+        "PH23B"
+      ],
+      [
+        "P01D",
+        "P05D"
+      ]
+    ],
+    "TCL": [
+      [
+        "T-Pen",
+        "T-Pen 2"
+      ],
+      [
+        "T-Pen U0101",
+        "T-Pen"
+      ],
+      [
+        "T-Pen Pro",
+        "T-Pen 2"
+      ]
+    ],
+    "VEIKK": [
+      [
+        "P05",
+        "P01"
+      ],
+      [
+        "P09",
+        "P10"
+      ]
     ]
-  }
+  },
+  "negative": [
+    {
+      "brand": "XPPen",
+      "device": "Artist 22 Pro",
+      "pen": "X3 Pro Pencil",
+      "source": "https://www.xp-pen.com/store/buy/magic-drawing-pad-pencil.html"
+    },
+    {
+      "brand": "XPPen",
+      "device": "Magic Note Pad",
+      "pen": "X3 Pro Pencil",
+      "source": "https://www.xp-pen.com/store/buy/magic-drawing-pad-pencil.html"
+    },
+    {
+      "brand": "XPPen",
+      "device": "Magic Drawing Pad (9494G)",
+      "pen": "X3 Pro Pencil 2",
+      "source": "https://www.xp-pen.com/store/buy/magic-note-pad-pencil.html"
+    },
+    {
+      "brand": "DigiDraw",
+      "device": "Turing Lite S",
+      "pen": "M3",
+      "source": "https://www.digidraw.com/product/M3"
+    },
+    {
+      "brand": "DigiDraw",
+      "device": "Turing Lite M",
+      "pen": "M3",
+      "source": "https://www.digidraw.com/product/M3"
+    },
+    {
+      "brand": "DigiDraw",
+      "device": "Turing Smart S",
+      "pen": "M5",
+      "source": "https://www.digidraw.com/product/M5"
+    },
+    {
+      "brand": "DigiDraw",
+      "device": "Turing Smart M",
+      "pen": "M5",
+      "source": "https://www.digidraw.com/product/M5"
+    },
+    {
+      "brand": "DigiDraw",
+      "device": "Turing Basic S",
+      "pen": "M5",
+      "source": "https://www.digidraw.com/product/M5"
+    },
+    {
+      "brand": "DigiDraw",
+      "device": "Turing Basic M",
+      "pen": "M5",
+      "source": "https://www.digidraw.com/product/M5"
+    },
+    {
+      "brand": "DigiDraw",
+      "device": "Turing 14 2.5K",
+      "pen": "M3",
+      "source": "https://www.digidraw.com/product/M3"
+    },
+    {
+      "brand": "DigiDraw",
+      "device": "Turing 14 2.5K Touch",
+      "pen": "M3",
+      "source": "https://www.digidraw.com/product/M3"
+    },
+    {
+      "brand": "DigiDraw",
+      "device": "Turing Pro 19 Touch",
+      "pen": "M3",
+      "source": "https://www.digidraw.com/product/M3"
+    },
+    {
+      "brand": "DigiDraw",
+      "device": "Turing Pro 19",
+      "pen": "M3",
+      "source": "https://www.digidraw.com/product/M3"
+    }
+  ],
+  "photos": [
+    {
+      "brand": "Wacom",
+      "pen": "Pro Pen Slim",
+      "id": 1090,
+      "source": "https://cdn.multitronic.fi/images/prod/F/8/KP301E00DZ-5.webp"
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Pro Pen 2",
+      "id": 1090,
+      "source": "https://cdn.multitronic.fi/images/prod/F/8/KP301E00DZ-5.webp"
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Pro Pen 3D",
+      "id": 1090,
+      "source": "https://cdn.multitronic.fi/images/prod/F/8/KP301E00DZ-5.webp"
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Pro Pen 3D",
+      "id": 1091,
+      "source": "https://www.pictureline.com/cdn/shop/products/Wacom_Pro_Pen_3D_2.jpg?v=1569159088"
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Pro Pen 3D",
+      "id": 1092,
+      "source": "https://www.pictureline.com/cdn/shop/products/Pro_Pen_3D_01.jpg?v=1569159088"
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Pro Pen Slim",
+      "id": 1093,
+      "source": "https://cdn.multitronic.fi/images/prod/F/8/KP301E00DZ-1.webp"
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Hi-uni Digital",
+      "id": 1094,
+      "source": "https://makeshop-multi-images.akamaized.net/pc4u/shopimages/15/45/4_000000074515.jpg?1678209904"
+    },
+    {
+      "brand": "TCL",
+      "pen": "T-Pen 2",
+      "id": 1095,
+      "source": "https://us.tcl.com/cdn/shop/files/T_Pen_1_Space_Black_Front.png?v=1787120037"
+    },
+    {
+      "brand": "UGEE",
+      "pen": "PH24",
+      "id": 1096,
+      "source": "https://cdn.shopify.com/s/files/1/0613/5473/7893/files/Q6BKstylus.jpg?v=1761208530"
+    },
+    {
+      "brand": "XPPen",
+      "pen": "X3 Pro Pencil",
+      "id": 1901,
+      "source": "https://resource.xp-pen.com/Uploads/goods/20240424/d9P0fzAXC1JdeFpdZMhk.webp"
+    },
+    {
+      "brand": "XPPen",
+      "pen": "PH2",
+      "id": 1950,
+      "source": "https://resource.xp-pen.com/Uploads/goods/20200804/d42b06202600f887cb215b727ec0eb77.webp"
+    },
+    {
+      "brand": "XPPen",
+      "pen": "PH2",
+      "id": 1952,
+      "source": "https://resource.xp-pen.com/Uploads/goods/20200804/e614d0e28bf298014a122841deb2e70a.webp"
+    },
+    {
+      "brand": "XPPen",
+      "pen": "PH3",
+      "id": 1960,
+      "source": "https://resource.xp-pen.com/Uploads/goods/20200804/0b460561111bd52220486a82da166c4a.webp"
+    },
+    {
+      "brand": "XPPen",
+      "pen": "PH3",
+      "id": 1961,
+      "source": "https://resource.xp-pen.com/Uploads/goods/20200804/43ec1a9d0bc272da1310561d62c33dd7.webp"
+    },
+    {
+      "brand": "XPPen",
+      "pen": "P05D",
+      "id": 1930,
+      "source": "https://resource.xp-pen.com/Uploads/goods/20200812/103c37b4a33f95fc73d7acba87520b4b.webp"
+    },
+    {
+      "brand": "XPPen",
+      "pen": "P05D",
+      "id": 1931,
+      "source": "https://resource.xp-pen.com/Uploads/goods/20200812/d76665ebe1def6cc0ea4ffdef4fb3314.webp"
+    },
+    {
+      "brand": "XPPen",
+      "pen": "X3 Pro Slim",
+      "id": 1985,
+      "source": "https://resource.xp-pen.com/Uploads/goods/20240826/Cy89IWMQE9XJcENOSGdQ.webp"
+    },
+    {
+      "brand": "GAOMON",
+      "pen": "AP20",
+      "id": 1791,
+      "source": "https://cdn.shopify.com/s/files/1/0794/1396/9201/files/gaomon-ap20-2.jpg?v=1693579010"
+    },
+    {
+      "brand": "GAOMON",
+      "pen": "AP32",
+      "id": 1839,
+      "source": "https://cdn.shopify.com/s/files/1/0794/1396/9201/files/2GAOMONAP32DigitalPenexpresskeys.jpg?v=1693578941"
+    },
+    {
+      "brand": "DigiDraw",
+      "pen": "M3",
+      "id": 2031,
+      "source": "https://digidraw.obs.ap-southeast-1.myhuaweicloud.com/uploadfiles/site/2026/12/20261206181623612.jpg"
+    },
+    {
+      "brand": "DigiDraw",
+      "pen": "M3",
+      "id": 2032,
+      "source": "https://digidraw.obs.ap-southeast-1.myhuaweicloud.com/uploadfiles/site/2026/12/20261206181624921.jpg"
+    },
+    {
+      "brand": "DigiDraw",
+      "pen": "M5",
+      "id": 2051,
+      "source": "https://digidraw.obs.ap-southeast-1.myhuaweicloud.com/uploadfiles/site/2026/12/20261206181621225.jpg"
+    },
+    {
+      "brand": "DigiDraw",
+      "pen": "M5",
+      "id": 2052,
+      "source": "https://digidraw.obs.ap-southeast-1.myhuaweicloud.com/uploadfiles/site/2026/12/20261206181622564.jpg"
+    },
+    {
+      "brand": "XPPen",
+      "pen": "PH2",
+      "id": 308,
+      "source": "https://www.xp-pen.com/Uploads/images/product/detail/20170828/PH2/2.jpg"
+    },
+    {
+      "brand": "XPPen",
+      "pen": "PH3",
+      "id": 309,
+      "source": "https://www.xp-pen.com/Uploads/images/product/detail/20170828/PH3/2.jpg"
+    }
+  ]
 }

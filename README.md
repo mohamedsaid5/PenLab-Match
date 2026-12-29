@@ -1,61 +1,74 @@
 # PenLab Match
 
-**Find a pen for your drawing tablet, or check which tablets work with a pen you already have.**
+**Find a replacement pen for your drawing tablet, identify an unfamiliar pen or check whether two models work together.** PenLab Match works offline in English and Arabic. You can use it without an account or a connected tablet.
 
-[**Download the Android APK**](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.1.0/PenLab-Match-1.1.0.apk) · [**دليل الاستخدام بالعربي**](README-AR.md) · [Release notes](https://github.com/mohamedsaid5/PenLab-Match/releases/tag/v1.1.0) · [Build from source](docs/BUILD.md)
+[**Download PenLab Match 1.2.0 for Android (APK)**](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.2.0/PenLab-Match-1.2.0.apk) · [**دليل الاستخدام بالعربي**](README-AR.md) · [Release notes](https://github.com/mohamedsaid5/PenLab-Match/releases/tag/v1.2.0)
 
-PenLab Match works offline in English and Arabic. Search by model number, check the exact revision and check the linked reference before ordering a replacement. No account or tablet connection is required.
+> **Already using 1.1.0?** Version 1.2.0 installs as a separate app under `com.glitch.penlabmatch.mobile`. You can keep both versions. The installer leaves 1.1.0 in place, and your saved items and history stay in the old app. They do not transfer automatically.
 
-<p align="center">
-  <a href="docs/screens/overview.png"><img src="docs/screens/overview.png" width="940" alt="From right to left, start a search, identify a BOSTO pen and compare W09 with W10"></a>
-</p>
+[![PenLab Match on Android, with model search, a compatibility check and synchronized photo zoom](docs/screens/overview.png)](docs/screens/overview.png)
 
 ## Install on Android
 
-1. Download [PenLab-Match-1.1.0.apk](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.1.0/PenLab-Match-1.1.0.apk) on a phone with Android 7.0 or later and an up-to-date Android System WebView.
-2. Open the APK from Downloads and follow Android’s installation prompts. The source archives on the release page are for developers.
-3. Open **PenLab Match**. To use English, tap the gear and choose **اللغة → English**. You can switch between dark and light themes on the same screen.
+1. Download [PenLab-Match-1.2.0.apk](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.2.0/PenLab-Match-1.2.0.apk) on a phone running Android 7.0 or later with an up-to-date Android System WebView.
+2. Open the APK from Downloads and follow Android’s installation prompts. The source archives on GitHub are for developers.
+3. Open **PenLab Match**. Tap the gear and choose **اللغة → English** to change the language. The same screen has the dark mode switch.
 
-## Look up a match
+## Choose where to start
 
-| Start with | What to do |
+| On the home screen | What to do |
 | --- | --- |
-| A drawing tablet or pen display | Tap **I have a tablet**. Type the model number from the back label, such as `MD180UH`. Open the matching revision to see its pen list. |
-| A pen | Tap **I have a pen**. Type its name or code, such as `PW600`. Tap the pen and search within the list of compatible devices. |
-| Two similar names | Check the brand, suffix and generation. Try `G960S` and `G960S+` separately. Read the note about the exact revision before choosing a replacement. |
+| **I have a tablet** | Search for the code on the back of your tablet. Try `MD180UH` to see the pens listed for the XPPen Artist Pro 19 (Gen 2). |
+| **I have a pen** | Enter a name or code such as `PW600`. Tap the name to see the tablets listed for that pen. |
+| **Identify a pen** | Try the illustrated six-question quiz. Choose a brand if you know it, then describe the pen. Skip any detail you can’t verify. |
+| **Check a pair** | Choose the exact tablet revision and pen. Read the verdict and open its reference before ordering a replacement. |
 
-Choose **All brands** to view every manufacturer. Tap a **name** to open compatibility details. Tap a **photo** directly in the list, comparison or detail view to open it full screen. Pinch or double-tap to zoom, drag to inspect buttons and use the rotation control to change orientation. Tap the percentage to reset zoom. Back returns to your search.
+Tap a **photo** in the results or details to see it full screen. Pinch or double-tap to zoom, drag to inspect the nib and buttons, or rotate the photo. Tap the percentage to return to the original view.
+
+<p align="center">
+  <a href="docs/screens/english.png"><img src="docs/screens/english.png" width="30%" alt="Checking a GAOMON pair in English"></a>
+  <a href="docs/screens/questions.png"><img src="docs/screens/questions.png" width="30%" alt="Illustrated question about visible pen features"></a>
+  <a href="docs/screens/found.png"><img src="docs/screens/found.png" width="30%" alt="Suggested pens based on the quiz answers"></a>
+</p>
 
 ## Tell similar pens apart
 
-1. Open **Identify**, select a brand and look for a visible feature such as a rear eraser, roller or button count. The filter covers only pens with documented features.
-2. Tap **Select to compare** on one pen and **Compare with first** on another. Type the tablet code below the photos to check both records. If a tablet lists multiple pens, **Compare listed pens** opens the comparison from the tablet page.
-3. Check the pen code on the box and the exact tablet revision. For example, the BOSTO **W09** and **W10** photos show silver and gold switch surrounds, respectively. Both pens have the same listed length. Colors can vary and some stores reuse a single photo for several models.
+1. In the quiz, count a side switch that clicks at both ends as two controls. Look at the tail, barrel and trim. If you have a ruler or scale, add the length or weight to narrow the results.
+2. Tap **Compare top two** in the results. To pick pens yourself, open **Identify**, choose **Select to compare** and then **Compare with first**. Use **Add pen** to compare up to four pens.
+3. Tap **Zoom together**. Pinch or drag one photo to inspect the same area on all of them. Some images have markers for features such as an eraser or a switch surround. Tinted table rows show documented differences. A dash means the detail is unavailable.
+4. Check the printed pen code and tablet revision. Similar finishes can occur across models, and photos vary in quality and scale.
 
-Search for `BT-16HD` to see why the revision matters. The **8192** entry lists **W09** based on a retailer reference. The **16K** entry lists **W10** based on a manufacturer reference. Check the pressure specification for your exact display before ordering.
+For example, search for `BT-16HD`. A retailer lists **W09** for the **8,192-level** version, while BOSTO lists **W10** for **16K**. The photos show silver and gold switch surrounds respectively. Confirm the pressure specification on your display before buying.
 
 <p align="center">
-  <a href="docs/screens/guide-en.png"><img src="docs/screens/guide-en.png" width="30%" alt="Identify a BOSTO pen in English"></a>
-  <a href="docs/screens/ph.png"><img src="docs/screens/ph.png" width="30%" alt="Compare XPPen PH2 and PH3"></a>
-  <a href="docs/screens/tablet-view.png"><img src="docs/screens/tablet-view.png" width="30%" alt="Full-screen photo of a BOSTO tablet"></a>
+  <a href="docs/screens/syncPh.png"><img src="docs/screens/syncPh.png" width="30%" alt="Synchronized zoom on XPPen pens"></a>
+  <a href="docs/screens/compareHuion.png"><img src="docs/screens/compareHuion.png" width="30%" alt="Side-by-side Huion pen comparison"></a>
+  <a href="docs/screens/wacom.png"><img src="docs/screens/wacom.png" width="30%" alt="Wacom Pro Pen 2 and its listed tablets"></a>
 </p>
 
-*Screenshots show the bundled interface rendered at a phone viewport. Select an image to enlarge it.*
+*Tap any screenshot to enlarge it. Screenshots show the app interface at a phone viewport.*
 
-## What the catalog covers
+## Read a compatibility result
 
-Version 1.1.0 includes **327 tablet models and revisions**, **90 pens** and **546 [pair records](web/catalog.json)** across BOSTO, XPPen, Huion, DigiDraw, Wacom, VEIKK, UGEE, Xencelabs, GAOMON and TCL. This includes **56 BOSTO models and revisions** and [identification notes](web/guide.json) for 39 pens across the catalog.
+| Result | How to use it |
+| --- | --- |
+| **Listed by the manufacturer** | The manufacturer lists the pair. Check any generation or revision notes. |
+| **Retailer listing** | A seller lists the pair. Confirm the exact revision with the seller. |
+| **Incompatible** | A reference specifically rules out this combination. |
+| **Unknown** | The catalog lacks evidence for this exact pair. It may still work. |
 
-- **Official source** opens the manufacturer reference. **Retailer source** and **Check revision** flag seller listings for separate confirmation. Opening a reference requires internet access.
-- **Unlisted** means the catalog has no record of the combination. Photos are illustrative and shown at different scales. Purple symbols stand in for missing photos.
-- **Saved** keeps bookmarks on this device. **History** shows up to 40 recently opened models and can be cleared.
-- The APK declares no Android permissions. Search, filters and photos work without a network connection.
-- PenLab Match looks up model compatibility. For hands-on pressure, button and USB checks on Windows, see [DGtizers PenLab](https://github.com/mohamedsaid5/DGtizers-PenLab).
+## Catalog and privacy
 
-## Release and development
+Version 1.2.0 includes **370 tablet models and revisions** across BOSTO, XPPen, Huion, DigiDraw, Wacom, VEIKK, UGEE, Xencelabs, GAOMON and TCL. All **105 pens** have photos and [identification notes](web/guide.json). **365 device entries** have photos. The other five show a generic purple icon. The [602 recorded pairings](web/catalog.json) include 35 retailer listings.
 
-[APK checksum and test coverage](docs/VERIFICATION.md) · [Build and catalog instructions](docs/BUILD.md) · [Report a missing pairing](https://github.com/mohamedsaid5/PenLab-Match/issues/new)
+- Search, photos, the quiz and comparisons work offline. Opening an external source needs an internet connection.
+- **Saved** stores bookmarks locally. **History** keeps up to 40 recent models and can be cleared.
+- For hands-on pressure, button and USB tests on Windows, see [DGtizers PenLab](https://github.com/mohamedsaid5/DGtizers-PenLab).
 
-For a correction, include the brand, exact model number, pen code and a manufacturer link if available. Leave out full serial numbers and personal details.
+## Development and corrections
+
+[APK verification and tests](docs/VERIFICATION.md) · [Build from source](docs/BUILD.md) · [Report a missing model or correction](https://github.com/mohamedsaid5/PenLab-Match/issues/new)
+
+Include the brand, exact model number, pen code and a manufacturer link if available. Leave out full serial numbers and personal details.
 
 [**Developed by Glitch ↗**](https://github.com/mohamedsaid5)

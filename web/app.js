@@ -147,8 +147,10 @@ function searchBox(placeholder){
  return `<div class="search">${icon('find',21)}<input id="query" type="text" inputmode="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" value="${esc(state.q)}" placeholder="${placeholder}" aria-label="${placeholder}"><button data-act="clear" class="round" aria-label="${t('مسح البحث','Clear search')}" ${state.q?'':'hidden'}>${icon('clear',19)}</button></div>`;
 }
 function home(){
- return topBar()+`<section class="hero"><div><h1>${t('اختار اللي معاك','Find your match')}</h1><p>${state.type==='device'?t('اعرف أنهي قلم يناسب جهازك','See which pens work with your tablet.'):t('شوف الأجهزة اللي بتشتغل مع قلمك','See which tablets work with your pen.')}</p></div>${art}</section>
-  <div class="chooser">${['device','pen'].map(type=>`<button data-act="mode" data-id="${type}" aria-pressed="${state.type===type}">${icon(type,19)}${modeName(type)}</button>`).join('')}</div>
+ return topBar()+`<section class="hero"><div><h1>${t('اختار اللي معاك','Find your match')}</h1><p>${state.type==='device'?t('ابحث بالموديل أو اتأكد من توافق القلم مع جهازك','Find a pen or verify a pair.'):t('شوف الأجهزة اللي بتشتغل مع قلمك','See which tablets work with your pen.')}</p></div>${art}</section>
+  <div class="chooser four">${['device','pen'].map(type=>`<button data-act="mode" data-id="${type}" aria-pressed="${state.type===type}">${icon(type,19)}${modeName(type)}</button>`).join('')}
+    <button data-act="wizard">${icon('find',19)}${t('مش عارف القلم','Identify a pen')}</button>
+    <button data-act="verify">${icon('check',19)}${t('معايا الاتنين','Check a pair')}</button></div>
   <div class="tools">${searchBox(state.type==='device'?t('اسم الجهاز أو كود الموديل','Tablet name or model number'):t('اسم القلم أو الكود','Pen name or code'))}
    <div class="brand-line">${brandSelect(state.brand,'allBrands',brandNames)}<div class="brands">${['',...brandNames].map(b=>`<button data-act="brand" data-id="${b}" aria-pressed="${state.brand===b}">${b||t('الكل','All')}</button>`).join('')}</div>
   </div></div><div id="results"></div>`;
@@ -197,7 +199,7 @@ function details() {
     ${hint(sharedNote(x))}
    </section>
    ${isTablet?'':cueBox(x)}
-   ${compareButton(x)}
+   ${compareButton(x)}${checkLink(x)}
    <div class="heading"><h2>${matchLabel} <em>${x.links.length}</em></h2></div>
    ${x.links.length>5?searchBox(isTablet?t('ابحث في الأقلام المتوافقة','Filter pens'):t('ابحث في الأجهزة المتوافقة','Filter tablets')):''}
    <div id="results"></div>
@@ -221,7 +223,7 @@ function settings(){
    <button data-act="language">${icon('globe')}<b>${t('اللغة','Language')}</b><span>${t('English','العربية')}</span>${icon('next',17)}</button>
    <button data-act="theme" role="switch" aria-checked="${!prefs.light}">${icon('moon')}<b>${t('الوضع الداكن','Dark mode')}</b><i></i></button>
  </section>
- <section class="about">${logo}<h2 dir="ltr">PenLab Match <small>1.1.0</small></h2>
+ <section class="about">${logo}<h2 dir="ltr">PenLab Match <small>1.2.0</small></h2>
  <p>${t('دليل أقلام تابلت الرسم. اختار جهازك أو قلمك وابحث بالاسم أو بالكود المطبوع على الجهاز أو العلبة.','A drawing tablet and pen guide. Search using a product name or the model number on the device or box.')}</p>
  <div class="stats">${[[directory.device.length,t('موديل جهاز','Tablets')],[directory.pen.length,t('قلم','Pens')],[brandNames.length,t('شركات','Brands')]].map(([n,s])=>`<div><strong>${n}</strong> ${s}</div>`).join('')}</div>
  <p>${t('الدليل بيشتغل من غير نت. روابط الشركات والموزّعين بتفتح في المتصفح وبتحتاج اتصال بالإنترنت. المحفوظات والسجل على جهازك بس.','Search works offline. Manufacturer and seller links open in the browser and require internet. Bookmarks and history stay on your device.')}</p>
@@ -232,13 +234,16 @@ function settings(){
 function redrawList(){
   const results=$('#results');
   if(!results)return;
-  results.innerHTML=state.view==='find'?homeResults():state.view==='identify'?identifyResults():state.view==='compare'?compareResults():detailResults();
+  results.innerHTML=state.view==='find'?homeResults():state.view==='identify'?identifyResults():state.view==='compare'?compareResults():state.view==='check'?checkerResults():detailResults();
   const clear=$('.search [data-act=clear]');
   if(clear)clear.hidden=!state.q;
   showPictures();
 }
 function showPictures(){
   for(const img of document.querySelectorAll('img[data-photo]')){
+    if(img.closest('.pen-photo'))img.onload=()=>{
+      if(img.naturalWidth>2*img.naturalHeight)img.parentElement.classList.add('horizontal');
+    };
     img.src=IMAGES[img.dataset.photo];
     img.removeAttribute('data-photo');
   }
@@ -249,10 +254,10 @@ function render(){
   lang.classList.toggle('light',prefs.light);
   $('meta[name=theme-color]').content=prefs.light?'#f6f7fb':'#101119';
   const nav=$('#nav');
-  nav.hidden=['settings','detail','compare'].includes(state.view);
+  nav.hidden=['settings','detail','compare','check','wizard'].includes(state.view);
   nav.innerHTML=[['find',t('البحث','Search')],['identify',t('تمييز القلم','Identify')],['saved',t('المحفوظات','Saved')],['recent',t('السجل','History')]].map(([v,title])=>
     `<button data-act="nav" data-id="${v}" aria-current="${state.view===v?'page':'false'}"><span>${icon(v==='saved'?'save':v==='recent'?'history':v==='identify'?'compare':'find',22)}</span>${title}</button>`).join('');
-  $('#main').innerHTML=state.view==='find'?home():state.view==='settings'?settings():state.view==='detail'?details():state.view==='identify'?identify():state.view==='compare'?comparison():savedView();
+  $('#main').innerHTML=state.view==='find'?home():state.view==='settings'?settings():state.view==='detail'?details():state.view==='identify'?identify():state.view==='compare'?comparison():state.view==='check'?checker():state.view==='wizard'?wizard():savedView();
   if($('#results'))redrawList();else showPictures();
   if($('.brands'))$('.brands').scrollLeft=state.strip||0;
   window.scrollTo(0,state.offset||0);
@@ -338,6 +343,7 @@ document.addEventListener('click',event=>{
   if(!b)return;
   const id=b.dataset.id;
   switch(b.dataset.act) {
+    case 'angle':enlarge(byId.get(id),Number(b.dataset.angle));break;
     case 'zoom':enlarge(byId.get(id));break;
     case 'open':openModel(id);break;
     case 'back':window.matchBack();break;
@@ -360,7 +366,7 @@ document.addEventListener('click',event=>{
     case 'find':
     case 'nav':
       if(id==='identify'){if(state.view!=='identify')push({view:'identify',brand:state.brand||'',traits:[],q:'',offset:0});break}
-      while(state.view==='identify'&&stack.length)state=stack.pop();
+      while(!['find','recent','saved'].includes(state.view)&&stack.length)state=stack.pop();
       if($('.brands'))state.strip=$('.brands').scrollLeft;
       stack.length=0;state.view=id||'find';state.offset=0;render();break;
     case 'erase':
@@ -368,6 +374,6 @@ document.addEventListener('click',event=>{
     case 'confirmErase':
       prefs.recent=[];persist();render();break;
     case 'copy':copyCode();break;
-    default:identifyClick(b.dataset.act,id);
+    default:discover(b.dataset.act,id);
   }
 });

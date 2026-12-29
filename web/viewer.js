@@ -4,7 +4,7 @@ function photoButton(x) {
   if(x.photo==null)return picture(x);
   return `<button class="zoom" data-act="zoom" data-id="${x.id}" aria-label="${t('تكبير صورة','Enlarge photo of')} ${esc(x.name)}">${picture(x)}${icon('find',14)}</button>`;
 }
-function enlarge(x){
+function enlarge(x,photo=x.photo){
   if(!x||x.photo==null||$('#viewer'))return;
   const overlay=document.createElement('div');
   overlay.id='viewer';overlay.setAttribute('role','dialog');
@@ -14,7 +14,7 @@ function enlarge(x){
     ${button('close',t('إغلاق','Close'))}
     <div><small dir="ltr">${esc(x.brand)}${x.code&&x.code!==x.name?' · '+esc(x.code):''}</small>
     <strong dir="ltr">${esc(x.name)}</strong></div></div>
-    <div class="viewport"><img draggable="false" src="${IMAGES[x.photo]}" alt="${esc(x.name)}"></div>
+    <div class="viewport"><img draggable="false" src="${IMAGES[photo]}" alt="${esc(x.name)}"></div>
     <div class="viewer-bar" dir="ltr">${button('minus',t('تصغير','Zoom out'))}${button('reset','100%')}${button('plus',t('تكبير','Zoom in'))}${button('rotate',t('تدوير','Rotate'))}</div>
     <div class="viewer-tip">${t('كبّر بإصبعين أو بدوستين واسحب الصورة للتفاصيل','Pinch or double-tap to zoom. Drag to see details.')}</div>`;
   previousFocus=document.activeElement;
@@ -39,15 +39,17 @@ function enlarge(x){
     if(!img.naturalWidth||!area.clientWidth||!area.clientHeight)return;
     const w=img.naturalWidth,h=img.naturalHeight;
     const portrait=area.clientHeight>area.clientWidth;
-    if(auto&&x.type==='pen'&&(w>h*2||x.photo===308||x.photo===309)&&portrait)turn=1;
+    if(auto&&x.type==='pen'&&(w>h*2||photo===308||photo===309||photo===1931||photo===1901)&&portrait)turn=1;
     // Frame the actual pen, ignoring the known white margins of these source photos.
     // The original image is retained at every zoom level.
     let fw=1,fh=1;
     if(x.type==='pen'){
-      const id=x.photo;
+      const id=photo;
       if(id>=300&&id<=319&&id!==308&&id!==309)fw=id>=317 ? .7 : .54;
       if(id>=400&&id<=413)fw=.42;
       if(id===500||id===501)fw=.67;
+      if(id===1950||id===1556)fw=.38;
+      if(id===1961||id===1951)fw=.6;
       if(id===502)fw=.35;
       if(id>=600&&id<=603){fw=.42;fh=.55}
     }

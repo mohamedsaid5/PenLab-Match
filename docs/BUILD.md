@@ -4,17 +4,19 @@ The native app hosts a local catalog in Android System WebView. It declares no p
 
 - `web/catalog.json` holds one record per listed pen and device pair. Each source URL and any conditional notes belong to that pair. Device and pen names are scoped by brand.
 - `web/images` contains the local product photos used in both lists and the full-screen viewer. The HTML renderer uses generic icons for entries without a verified picture.
-- `web/index.html`, `web/style.css`, `web/app.js`, `web/viewer.js` and `web/identify.js` contain the shared interface. `app/src` contains the Android adapter.
-- `web/guide.json` contains bilingual identification cues, their sources, filter traits and suggested comparison pairs.
+- `web/index.html`, `web/style.css`, `web/app.js`, `web/viewer.js` `web/identify.js`, `web/discover.js` and `web/compare.js` contain the shared interface. `app/src` contains the Android adapter.
+- `web/guide.json` contains bilingual identification cues, their sources, filter traits, suggested comparison pairs, optional measurements, detail images, image markers and explicit incompatibility records.
 - `tools/assemble.py` generates Android assets or a standalone HTML file. The Android project uses generated files under `app/assets`. Rebuild the assets before packaging.
 
 ## Build
+
+The Android application ID for 1.2.0 is `com.glitch.penlabmatch.mobile`. Its launcher still uses the fully qualified Java class `com.glitch.penlabmatch.MainActivity`. This installs alongside 1.1.0 and keeps separate local storage. Use the same application ID and signing certificate for future in-place updates.
 
 Use Linux or WSL, Python 3.10 or newer, a JDK with `javac`, `zip`, Android SDK Platform 35 and Android Build Tools 35.0.0. Set `ANDROID_HOME` to the SDK location. `JAVA_HOME` and `PATH` should point to the same JDK.
 
 ```sh
 python3 tools/assemble.py
-python3 tools/assemble.py PenLab-Match-1.1.0.html
+python3 tools/assemble.py PenLab-Match-1.2.0.html
 ```
 
 Use your own signing key outside the source directory. The signing key for the supplied APK is private and is excluded from this repository. A build signed with another key requires a different package ID or removal of the previously installed build. Removing the app clears its local data.
@@ -24,7 +26,7 @@ export KEYSTORE="$HOME/.android/penlab-match.p12"
 export KEY_ALIAS=penlab
 read -rsp 'Keystore password ' SIGN_PASS
 export SIGN_PASS
-bash build.sh app PenLab-Match-1.1.0.apk
+bash build.sh app PenLab-Match-1.2.0.apk
 unset SIGN_PASS
 ```
 
@@ -36,19 +38,20 @@ Install Python Playwright and its Chromium browser. To use a system Chromium, se
 
 ```sh
 python3 tests/check.py
-python3 tests/check.py PenLab-Match-1.1.0.html
+python3 tests/check.py PenLab-Match-1.2.0.html
 python3 tests/guide.py
-python3 tests/check_apk.py PenLab-Match-1.1.0.apk
+python3 tests/discover.py
+python3 tests/check_apk.py PenLab-Match-1.2.0.apk
 ```
 
 These tests run offline. They check bidirectional indexing, local image decoding, model searches and revisions, languages, persistence, navigation and responsive layouts. The APK test compares packaged assets against the build and loads them in Chromium at the same intercepted origin used by the Android adapter. Physical pen operation and the current availability of external pages are outside these automated checks.
 
 ## Catalog updates
 
-Keep the product names, codes, aliases and photos consistent when adding a second match for an existing device or pen. Include an HTTPS `source` for every pairing. Prefer manufacturer references. For retailer listings set `"seller": true` to show the revision warning and retailer attribution. Use `note` and `noteEn` together for revision, serial range, or other requirements. Device images use `photo` and pen images use `penPhoto`. Both keys are optional integers pointing to matching JPEG filenames. In `web/guide.json`, match the exact brand and pen names in the catalog. Supply both `ar` and `en` descriptions and an HTTPS reference for each cue. Keep observations separate from pairing records. Rebuild both editions after changes and run the tests.
+Keep the product names, codes, aliases and photos consistent when adding a second match for an existing device or pen. Include an HTTPS `source` for every pairing. Prefer manufacturer references. For retailer listings set `"seller": true` to show the revision warning and retailer attribution. Use `note` and `noteEn` together for revision, serial range, or other requirements. Device images use `photo` and pen images use `penPhoto`. Both keys are optional integers pointing to matching JPEG filenames. In `web/guide.json`, match the exact brand and pen names in the catalog. Supply both `ar` and `en` descriptions and an HTTPS reference for each cue. Keep observations separate from pairing records. Use the `negative` list only for a documented exclusion. Unlisted combinations automatically remain unknown. Reference additional image IDs in `photos` and include their source. Rebuild both editions after changes and run the tests.
 
 ## Credits
 
 [Developed by Glitch](https://github.com/mohamedsaid5)
 
-Device images and selected pen thumbnails come from the PenLab catalog. Additional stylus images are linked to their original sources in `penPhotoSource`. Images and trademarks belong to their respective owners. Review rights to third-party assets before public redistribution. Font notices for Inter and Noto Sans Arabic are included under [notices](../notices) and in Settings.
+The catalog includes PenLab photos and additional images from product and support pages. See `penPhotoSource`, device references in the catalog, and the photo references in the guide. Images and trademarks belong to their respective owners. Review rights to third-party assets before public redistribution. Font notices for Inter and Noto Sans Arabic are included under [notices](../notices) and in Settings.
