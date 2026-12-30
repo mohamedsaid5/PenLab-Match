@@ -1,5 +1,9 @@
 # PenLab Match
 
+[**افتح PenLab Match من المتصفح مباشرة**](https://mohamedsaid5.github.io/PenLab-Match/)
+
+بيشتغل على الموبايل والكمبيوتر من غير تثبيت. لو هتستخدمه من غير إنترنت، نزّل ملف HTML من الرابط تحت.
+
 **معاك تابلت وبتدور على قلم بديل؟ أو معاك قلم ومش عارف اسمه أو بيشتغل على أنهي أجهزة؟** تقدر تبحث بالكود، توصف شكل القلم أو تتأكد من توافق قلم وجهاز مع بعض. التطبيق بيشتغل بالعربي والإنجليزي من غير إنترنت أو حساب، ومن غير ما توصل التابلت بالموبايل.
 
 [**تحميل PenLab Match 1.2.1 لأندرويد مباشرة (APK)**](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.2.1/PenLab-Match-1.2.1.apk) · [صفحة الإصدار](https://github.com/mohamedsaid5/PenLab-Match/releases/tag/v1.2.1) · [English](README.md)

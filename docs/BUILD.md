@@ -34,6 +34,12 @@ unset SIGN_PASS
 
 If the key password differs, provide `KEY_PASS` as an environment variable. The script verifies the signature, checks alignment and prints a SHA-256 digest.
 
+## GitHub Pages
+
+[Open the public app](https://mohamedsaid5.github.io/PenLab-Match/). The site uses the same catalog and JavaScript as the Android app. The browser loads fonts and product photos from the same site as needed.
+
+Run `python3 tools/pages.py _site` from the root of a clean checkout. Choose an empty output folder. Run the web tests below with `_site/index.html` as the input. To update the public app, publish the contents of that folder, including `.nojekyll`, to the root of the `gh-pages` branch. Changes on `main` alone do not republish the site.
+
 ## Standalone HTML
 
 The downloadable file is built from the same catalog, UI code and image files as the Android app. Use the checkout root and pass the output path explicitly to embed the photos. No local server is required. Rebuild and verify from the project root with these commands.

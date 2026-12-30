@@ -1,5 +1,9 @@
 # PenLab Match
 
+[**Open PenLab Match in your browser · افتح البرنامج مباشرة**](https://mohamedsaid5.github.io/PenLab-Match/)
+
+Use the web app on a phone or computer without installing anything. For offline use, download the standalone HTML below.
+
 **Find a replacement pen for your drawing tablet, identify an unfamiliar pen or check whether two models work together.** PenLab Match works offline in English and Arabic. You can use it without an account or a connected tablet.
 
 [**Download PenLab Match 1.2.1 for Android (APK)**](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.2.1/PenLab-Match-1.2.1.apk) · [**دليل الاستخدام بالعربي**](README-AR.md) · [Release notes](https://github.com/mohamedsaid5/PenLab-Match/releases/tag/v1.2.1)
