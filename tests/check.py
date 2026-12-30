@@ -14,6 +14,8 @@ with sync_playwright() as w:
     p.on('console',lambda x:errors.append(x.text[:250]) if x.type=='error' else None)
     p.on('request',lambda r:errors.append(r.url) if r.url.startswith('http') else None)
     p.set_default_timeout(8500)
+    # Local navigation reads the entire standalone photo library. Keep UI action timeouts short.
+    p.set_default_navigation_timeout(90000)
     p.goto(file.resolve().as_uri())
     p.evaluate("document.fonts.ready")
     assert not errors,errors

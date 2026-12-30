@@ -4,9 +4,21 @@
 
 [**تحميل PenLab Match 1.2.1 لأندرويد مباشرة (APK)**](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.2.1/PenLab-Match-1.2.1.apk) · [صفحة الإصدار](https://github.com/mohamedsaid5/PenLab-Match/releases/tag/v1.2.1) · [English](README.md)
 
+[**تحميل البرنامج كملف HTML للموبايل والكمبيوتر**](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.2.1/PenLab-Match-1.2.1.html)
+
 > **لو عندك إصدار 1.2.0 أو أقدم**، سيبه على موبايلك لو محتاج المحفوظات والسجل. إصدار 1.2.1 بيتثبّت جنبه باسم **PenLab Match 1.2.1** بسبب تغيير مفتاح التوقيع ومعرّف التطبيق. بياناتك القديمة مش هتتنقل تلقائيًا.
 
 [![البحث عن موديل وفحص التوافق وتكبير صور الأقلام مع بعض في PenLab Match](docs/screens/overview.png)](docs/screens/overview.png)
+
+## نسخة HTML بدون تثبيت
+
+1. نزّل [PenLab-Match-1.2.1.html](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.2.1/PenLab-Match-1.2.1.html) مرة واحدة. حجم الملف حوالي ٦٥ ميجابايت وفيه الواجهة والصور والخطوط وبيانات التوافق.
+2. افتح الملف من التنزيلات في متصفح حديث على الموبايل أو الكمبيوتر. لو مدير الملفات عرض معاينة بس، اختار **فتح باستخدام** واختار المتصفح.
+3. جرّب البحث عن `MD180UH` أو `PW600`، أو افتح تحديد القلم وقارن الصور. البحث والتكبير والمقارنة بيشتغلوا أوفلاين. فتح مواقع الشركات محتاج إنترنت.
+
+المحفوظات والسجل في المتصفح منفصلين عن تطبيق أندرويد. استخدم نفس المتصفح ونفس مسار الملف عشان تحافظ عليهم لو المتصفح بيسمح بحفظ بيانات الملفات المحلية.
+
+[الملف داخل المشروع](offline/PenLab-Match-1.2.1.html) · [طريقة إنشاء الملف من السورس](docs/BUILD.md) · [فحص التابلت على ويندوز](https://github.com/mohamedsaid5/DGtizers-PenLab)
 
 ## التثبيت على أندرويد
 

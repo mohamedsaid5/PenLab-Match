@@ -34,6 +34,19 @@ unset SIGN_PASS
 
 If the key password differs, provide `KEY_PASS` as an environment variable. The script verifies the signature, checks alignment and prints a SHA-256 digest.
 
+## Standalone HTML
+
+The downloadable file is built from the same catalog, UI code and image files as the Android app. Use the checkout root and pass the output path explicitly to embed the photos. No local server is required. Rebuild and verify from the project root with these commands.
+
+```sh
+python3 tools/assemble.py offline/PenLab-Match-1.2.1.html
+python3 tests/check.py offline/PenLab-Match-1.2.1.html
+python3 tests/guide.py offline/PenLab-Match-1.2.1.html
+python3 tests/discover.py offline/PenLab-Match-1.2.1.html
+```
+
+The 1.2.1 HTML SHA-256 is `832010e8f5b483f3ea8e8df6dafa573b1869230a299744f11d55bc5a92baab15`.
+
 ## Tests
 
 Install Python Playwright and its Chromium browser. To use a system Chromium, set `CHROMIUM` to its absolute executable path.

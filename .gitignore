@@ -7,4 +7,5 @@ app/assets/
 *.pass
 *.zip
 PenLab-Match-*.html
+!offline/PenLab-Match-1.2.1.html
 __pycache__/

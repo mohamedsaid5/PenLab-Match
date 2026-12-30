@@ -12,6 +12,8 @@ with sync_playwright() as w:
     p.on('pageerror', lambda e: errors.append(str(e)))
     p.on('request', lambda r: errors.append(r.url) if r.url.startswith('http') else None)
     p.set_default_timeout(6000)
+    # Local navigation reads the entire standalone photo library. Keep UI action timeouts short.
+    p.set_default_navigation_timeout(90000)
     p.goto(file.resolve().as_uri())
     p.evaluate('document.fonts.ready')
     def tap(selector):

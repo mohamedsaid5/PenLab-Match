@@ -4,9 +4,21 @@
 
 [**Download PenLab Match 1.2.1 for Android (APK)**](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.2.1/PenLab-Match-1.2.1.apk) · [**دليل الاستخدام بالعربي**](README-AR.md) · [Release notes](https://github.com/mohamedsaid5/PenLab-Match/releases/tag/v1.2.1)
 
+[**Download standalone HTML · تحميل بدون تثبيت**](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.2.1/PenLab-Match-1.2.1.html)
+
 > **Already using 1.2.0 or earlier?** Keep the old app if you need its bookmarks and history. A new signing certificate and application ID allow **PenLab Match 1.2.1** to install alongside your existing version. Local data stays in the original app.
 
 [![PenLab Match on Android, with model search, a compatibility check and synchronized photo zoom](docs/screens/overview.png)](docs/screens/overview.png)
+
+## Single-file edition for phones and computers
+
+1. Download [PenLab-Match-1.2.1.html](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.2.1/PenLab-Match-1.2.1.html) once. The 65.4 MiB file includes the app, catalog, fonts and all 486 photos at their original quality.
+2. Open it from Downloads in a modern browser. If a file manager only shows a preview, choose **Open with** and select your browser.
+3. Try `MD180UH` or `PW600`, identify a pen, compare models or zoom in on a photo. Only external reference links require internet access.
+
+Bookmarks and history are separate from the Android app. Keep the same browser and file path. Persistence depends on local file storage support and browser privacy settings.
+
+[File in this project](offline/PenLab-Match-1.2.1.html) · [Rebuild from source](docs/BUILD.md) · [Windows diagnostics](https://github.com/mohamedsaid5/DGtizers-PenLab)
 
 ## Install on Android
 
