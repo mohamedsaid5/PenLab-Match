@@ -2,17 +2,17 @@
 
 **Find a replacement pen for your drawing tablet, identify an unfamiliar pen or check whether two models work together.** PenLab Match works offline in English and Arabic. You can use it without an account or a connected tablet.
 
-[**Download PenLab Match 1.2.0 for Android (APK)**](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.2.0/PenLab-Match-1.2.0.apk) · [**دليل الاستخدام بالعربي**](README-AR.md) · [Release notes](https://github.com/mohamedsaid5/PenLab-Match/releases/tag/v1.2.0)
+[**Download PenLab Match 1.2.1 for Android (APK)**](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.2.1/PenLab-Match-1.2.1.apk) · [**دليل الاستخدام بالعربي**](README-AR.md) · [Release notes](https://github.com/mohamedsaid5/PenLab-Match/releases/tag/v1.2.1)
 
-> **Already using 1.1.0?** Version 1.2.0 installs as a separate app under `com.glitch.penlabmatch.mobile`. You can keep both versions. The installer leaves 1.1.0 in place, and your saved items and history stay in the old app. They do not transfer automatically.
+> **Already using 1.2.0 or earlier?** Keep the old app if you need its bookmarks and history. A new signing certificate and application ID allow **PenLab Match 1.2.1** to install alongside your existing version. Local data stays in the original app.
 
 [![PenLab Match on Android, with model search, a compatibility check and synchronized photo zoom](docs/screens/overview.png)](docs/screens/overview.png)
 
 ## Install on Android
 
-1. Download [PenLab-Match-1.2.0.apk](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.2.0/PenLab-Match-1.2.0.apk) on a phone running Android 7.0 or later with an up-to-date Android System WebView.
+1. Download [PenLab-Match-1.2.1.apk](https://github.com/mohamedsaid5/PenLab-Match/releases/download/v1.2.1/PenLab-Match-1.2.1.apk) on a phone running Android 7.0 or later with an up-to-date Android System WebView.
 2. Open the APK from Downloads and follow Android’s installation prompts. The source archives on GitHub are for developers.
-3. Open **PenLab Match**. Tap the gear and choose **اللغة → English** to change the language. The same screen has the dark mode switch.
+3. Open **PenLab Match 1.2.1**. Tap the gear and choose **اللغة → English** to change the language. The same screen has the dark mode switch.
 
 ## Choose where to start
 
@@ -59,17 +59,15 @@ For example, search for `BT-16HD`. A retailer lists **W09** for the **8,192-leve
 
 ## Catalog and privacy
 
-Version 1.2.0 includes **370 tablet models and revisions** across BOSTO, XPPen, Huion, DigiDraw, Wacom, VEIKK, UGEE, Xencelabs, GAOMON and TCL. All **105 pens** have photos and [identification notes](web/guide.json). **365 device entries** have photos. The other five show a generic purple icon. The [602 recorded pairings](web/catalog.json) include 35 retailer listings.
+Version 1.2.1 includes **370 tablet models and revisions** across BOSTO, XPPen, Huion, DigiDraw, Wacom, VEIKK, UGEE, Xencelabs, GAOMON and TCL. All **105 pens** have photos and [identification notes](web/guide.json). **366 device entries** have photos. The other four show a generic purple icon. The [602 recorded pairings](web/catalog.json) include 35 retailer listings.
 
 - Search, photos, the quiz and comparisons work offline. Opening an external source needs an internet connection.
 - **Saved** stores bookmarks locally. **History** keeps up to 40 recent models and can be cleared.
 - For hands-on pressure, button and USB tests on Windows, see [DGtizers PenLab](https://github.com/mohamedsaid5/DGtizers-PenLab).
 
-## Photo updates on the main branch
+## New photos in 1.2.1
 
-The [current source catalog](web/catalog.json) includes images for **366 of 370 tablet models and revisions**, including the [GAOMON PD1620](web/images/1842.jpg). It also includes higher-resolution photos for five pens and three tablets, a [close-up of the Hi-uni Digital nib](web/images/2060.jpg) and the [U-Pencil 311A in use](web/images/2061.jpg). New markers point to buttons, scroll wheels and erasers. Always confirm the model code before ordering a replacement.
-
-These updates are available in `main` only. The [1.2.0 APK](https://github.com/mohamedsaid5/PenLab-Match/releases/tag/v1.2.0) is unchanged. Use the [v1.2.0 tag](https://github.com/mohamedsaid5/PenLab-Match/tree/v1.2.0) for the exact source of that download.
+Version 1.2.1 adds a photo of the [GAOMON PD1620](web/images/1842.jpg). It also includes higher-resolution photos for five pens and three tablets, a [close-up of the Hi-uni Digital nib](web/images/2060.jpg) and the [U-Pencil 311A in use](web/images/2061.jpg). New markers point to buttons, scroll wheels and erasers. Always confirm the model code before ordering a replacement.
 
 <p align="center">
   <a href="docs/screens/source-wacom.png"><img src="docs/screens/source-wacom.png" width="30%" alt="Third button on Pro Pen 3D"></a>

@@ -223,7 +223,7 @@ function settings(){
    <button data-act="language">${icon('globe')}<b>${t('اللغة','Language')}</b><span>${t('English','العربية')}</span>${icon('next',17)}</button>
    <button data-act="theme" role="switch" aria-checked="${!prefs.light}">${icon('moon')}<b>${t('الوضع الداكن','Dark mode')}</b><i></i></button>
  </section>
- <section class="about">${logo}<h2 dir="ltr">PenLab Match <small>1.2.0</small></h2>
+ <section class="about">${logo}<h2 dir="ltr">PenLab Match <small>1.2.1</small></h2>
  <p>${t('دليل أقلام تابلت الرسم. اختار جهازك أو قلمك وابحث بالاسم أو بالكود المطبوع على الجهاز أو العلبة.','A drawing tablet and pen guide. Search using a product name or the model number on the device or box.')}</p>
  <div class="stats">${[[directory.device.length,t('موديل جهاز','Tablets')],[directory.pen.length,t('قلم','Pens')],[brandNames.length,t('شركات','Brands')]].map(([n,s])=>`<div><strong>${n}</strong> ${s}</div>`).join('')}</div>
  <p>${t('الدليل بيشتغل من غير نت. روابط الشركات والموزّعين بتفتح في المتصفح وبتحتاج اتصال بالإنترنت. المحفوظات والسجل على جهازك بس.','Search works offline. Manufacturer and seller links open in the browser and require internet. Bookmarks and history stay on your device.')}</p>

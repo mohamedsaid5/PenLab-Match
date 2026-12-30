@@ -1,4 +1,4 @@
-"""Offline integration tests for the 1.2.0 checker, wizard, comparison and gallery."""
+"""Offline integration tests for the 1.2.1 checker, wizard, comparison and gallery."""
 import json,os,sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright

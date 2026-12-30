@@ -10,15 +10,15 @@ The native app hosts a local catalog in Android System WebView. It declares no p
 
 ## Build
 
-To check the published APK against its original assets, check out [v1.2.0](https://github.com/mohamedsaid5/PenLab-Match/tree/v1.2.0) before running `tools/assemble.py` and `tests/check_apk.py`. The main branch includes additional photos. Use a matching local build for the APK check on this branch.
+To check the published APK against its original assets, check out [v1.2.1](https://github.com/mohamedsaid5/PenLab-Match/tree/v1.2.1) before running `tools/assemble.py` and `tests/check_apk.py`. Use a matching local build for the APK check when testing other revisions.
 
-The Android application ID for 1.2.0 is `com.glitch.penlabmatch.mobile`. Its launcher still uses the fully qualified Java class `com.glitch.penlabmatch.MainActivity`. This installs alongside 1.1.0 and keeps separate local storage. Use the same application ID and signing certificate for future in-place updates.
+The Android application ID for 1.2.1 is `com.glitch.penlabmatch.catalog`. Its launcher still uses the fully qualified Java class `com.glitch.penlabmatch.MainActivity`. This installs alongside 1.2.0 and 1.1.0 and keeps separate local storage. Use the same application ID and signing certificate for future in-place updates.
 
 Use Linux or WSL, Python 3.10 or newer, a JDK with `javac`, `zip`, Android SDK Platform 35 and Android Build Tools 35.0.0. Set `ANDROID_HOME` to the SDK location. `JAVA_HOME` and `PATH` should point to the same JDK.
 
 ```sh
 python3 tools/assemble.py
-python3 tools/assemble.py PenLab-Match-1.2.0.html
+python3 tools/assemble.py PenLab-Match-1.2.1.html
 ```
 
 Use your own signing key outside the source directory. The signing key for the supplied APK is private and is excluded from this repository. A build signed with another key requires a different package ID or removal of the previously installed build. Removing the app clears its local data.
@@ -28,7 +28,7 @@ export KEYSTORE="$HOME/.android/penlab-match.p12"
 export KEY_ALIAS=penlab
 read -rsp 'Keystore password ' SIGN_PASS
 export SIGN_PASS
-bash build.sh app PenLab-Match-1.2.0.apk
+bash build.sh app PenLab-Match-1.2.1.apk
 unset SIGN_PASS
 ```
 
@@ -40,10 +40,10 @@ Install Python Playwright and its Chromium browser. To use a system Chromium, se
 
 ```sh
 python3 tests/check.py
-python3 tests/check.py PenLab-Match-1.2.0.html
+python3 tests/check.py PenLab-Match-1.2.1.html
 python3 tests/guide.py
 python3 tests/discover.py
-python3 tests/check_apk.py PenLab-Match-1.2.0.apk
+python3 tests/check_apk.py PenLab-Match-1.2.1.apk
 ```
 
 These tests run offline. They check bidirectional indexing, local image decoding, model searches and revisions, languages, persistence, navigation and responsive layouts. The APK test compares packaged assets against the build and loads them in Chromium at the same intercepted origin used by the Android adapter. Physical pen operation and the current availability of external pages are outside these automated checks.
