@@ -65,6 +65,18 @@ Version 1.2.0 includes **370 tablet models and revisions** across BOSTO, XPPen, 
 - **Saved** stores bookmarks locally. **History** keeps up to 40 recent models and can be cleared.
 - For hands-on pressure, button and USB tests on Windows, see [DGtizers PenLab](https://github.com/mohamedsaid5/DGtizers-PenLab).
 
+## Photo updates on the main branch
+
+The [current source catalog](web/catalog.json) includes images for **366 of 370 tablet models and revisions**, including the [GAOMON PD1620](web/images/1842.jpg). It also includes higher-resolution photos for five pens and three tablets, a [close-up of the Hi-uni Digital nib](web/images/2060.jpg) and the [U-Pencil 311A in use](web/images/2061.jpg). New markers point to buttons, scroll wheels and erasers. Always confirm the model code before ordering a replacement.
+
+These updates are available in `main` only. The [1.2.0 APK](https://github.com/mohamedsaid5/PenLab-Match/releases/tag/v1.2.0) is unchanged. Use the [v1.2.0 tag](https://github.com/mohamedsaid5/PenLab-Match/tree/v1.2.0) for the exact source of that download.
+
+<p align="center">
+  <a href="docs/screens/source-wacom.png"><img src="docs/screens/source-wacom.png" width="30%" alt="Third button on Pro Pen 3D"></a>
+  <a href="docs/screens/source-huion.png"><img src="docs/screens/source-huion.png" width="30%" alt="PW600 and PW600S button comparison"></a>
+  <a href="docs/screens/source-xppen.png"><img src="docs/screens/source-xppen.png" width="30%" alt="X3 Pro Roller scroll wheel"></a>
+</p>
+
 ## Development and corrections
 
 [APK verification and tests](docs/VERIFICATION.md) · [Build from source](docs/BUILD.md) · [Report a missing model or correction](https://github.com/mohamedsaid5/PenLab-Match/issues/new)

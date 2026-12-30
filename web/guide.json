@@ -1583,6 +1583,18 @@
       "pen": "PH3",
       "id": 309,
       "source": "https://www.xp-pen.com/Uploads/images/product/detail/20170828/PH3/2.jpg"
+    },
+    {
+      "brand": "Wacom",
+      "pen": "Hi-uni Digital",
+      "id": 2060,
+      "source": "https://estore.wacom.com/media/wysiwyg/Hi-uni_DIGITAL_pentip.jpg"
+    },
+    {
+      "brand": "UGEE",
+      "pen": "U-Pencil 311A",
+      "id": 2061,
+      "source": "https://download.ugee.com/static/product/UT3-2026/images/8-bg.webp"
     }
   ]
 }

@@ -37,7 +37,25 @@ function compareBar(pens){
 const callouts={
   308:[.971,.51,'أستيكة','Eraser'],309:[.952,.51,'فتحة','Opening'],
   500:[.426,.65,'إطار فضّي','Silver trim'],501:[.426,.65,'إطار ذهبي','Gold trim'],
-  502:[.493,.572,'الأزرار','Buttons']
+  502:[.493,.572,'الأزرار','Buttons'],
+  // UGEE P01D and P05D. The M708 revision still matters.
+  1007:[.332,.49,'زر أسود بإطار غامق','Dark switch trim'],
+  1008:[.5,.686,'إطار فضّي حول الزر','Silver switch trim'],
+  // Wacom Pro Pen 2, Pro Pen Slim and Pro Pen 3D.
+  1015:[.486,.282,'زرّين على الجنب','Two side buttons'],
+  1017:[.454,.69,'إطار فضّي للزر','Silver switch trim'],
+  1018:[.225,.5,'الزر التالت','Third button'],
+  // These pens are pictured beside other items.
+  1032:[.355,.236,'قلم الحبر بغطاء على الشمال','Capped ink pen on the left'],
+  1040:[.807,.338,'طرف القلم المربوط','Tethered end of the pen'],
+  // Huion PW600 and PW600S.
+  1503:[.48,.586,'الزر التالت','Third button'],
+  1504:[.416,.696,'زرّين على الجنب','Two side buttons'],
+  // XPPen X3 Elite, Elite Plus, Pro Roller and Pro Slim.
+  1571:[.862,.177,'طرف من غير أستيكة','No tail eraser'],
+  1550:[.257,.899,'أستيكة في الطرف','Tail eraser'],
+  1554:[.48,.522,'بكرة تمرير','Scroll wheel'],
+  1556:[.5,.684,'زرّين تحت غطاء قابل للتغيير','Two buttons with a replaceable cover']
 };
 function compareZoom(){
   const group=state.pens.map(id=>byId.get(id)).filter(x=>x.photo!=null).map(x=>{

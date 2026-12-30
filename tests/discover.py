@@ -89,6 +89,25 @@ with sync_playwright() as w:
     assert p.locator('.marker').count()==2
     back()
     assert p.locator('.side').count()==2
+    home()
+    q('PD1620');a('open')
+    p.locator('.profile .zoom').tap()
+    assert p.locator('#viewer img').evaluate('async i=>{await i.decode();return i.naturalWidth}')>=1400
+    back(2)
+    a('mode','pen')
+    for model in ('Pro Pen 3D','PW600S','X3 Pro Roller','X3 Elite Plus','P01D'):
+        q(model);a('open');a('compare');a('syncZoom')
+        assert p.locator('.marker:visible').count()==2,model
+        assert p.locator('.syncFrame img').evaluate_all("""async imgs=>{
+            await Promise.all(imgs.map(i=>i.decode()));
+            return imgs.every(i=>Math.max(i.naturalWidth,i.naturalHeight)>=1000);
+        }"""),model
+        back(3)
+    for model in ('Hi-uni Digital','U-Pencil 311A'):
+        q(model);a('open')
+        p.locator('[data-act=angle]').last.tap()
+        assert p.locator('#viewer img').evaluate('async i=>{await i.decode();return i.naturalWidth}')>=1500
+        back(2)
     for lang in ('ar','en'):
         home()
         if lang=='en':a('settings');a('language');a('theme');back()

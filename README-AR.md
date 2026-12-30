@@ -65,6 +65,18 @@
 - **المحفوظات** بتخزّن الموديلات اللي اخترتها على موبايلك. **السجل** بيعرض آخر 40 موديل فتحتهم وتقدر تمسحه من نفس الصفحة.
 - لو محتاج تجرّب الضغط والأزرار واتصال USB على ويندوز، استخدم [برنامج الفحص DGtizers PenLab](https://github.com/mohamedsaid5/DGtizers-PenLab).
 
+## صور أحدث في السورس
+
+نسخة [السورس الحالية](web/catalog.json) فيها صور لـ **366 من 370 جهاز وإصدار**، منها [GAOMON PD1620](web/images/1842.jpg). حسّنّا كمان صور ٥ أقلام و٣ أجهزة، وضفنا [صورة قريبة لسنّ Hi-uni Digital](web/images/2060.jpg) و[صورة U-Pencil 311A أثناء الاستخدام](web/images/2061.jpg). صور الأقلام بتساعدك تحدّد أماكن الأزرار والبكرة والأستيكة. راجع كود الموديل قبل اختيار البديل.
+
+التعديلات دي موجودة في فرع `main` بس. [ملف APK لإصدار 1.2.0](https://github.com/mohamedsaid5/PenLab-Match/releases/tag/v1.2.0) وصوره زي ما هما. لو عايز السورس المطابق للتحميل، افتح [علامة v1.2.0](https://github.com/mohamedsaid5/PenLab-Match/tree/v1.2.0).
+
+<p align="center">
+  <a href="docs/screens/source-wacom.png"><img src="docs/screens/source-wacom.png" width="30%" alt="مكان الزر الثالث في Pro Pen 3D"></a>
+  <a href="docs/screens/source-huion.png"><img src="docs/screens/source-huion.png" width="30%" alt="مقارنة أزرار PW600 وPW600S"></a>
+  <a href="docs/screens/source-xppen.png"><img src="docs/screens/source-xppen.png" width="30%" alt="مكان البكرة في X3 Pro Roller"></a>
+</p>
+
 ## التطوير وتصحيح البيانات
 
 [التحقق من ملف التثبيت والاختبارات](docs/VERIFICATION.md) · [بناء التطبيق من السورس](docs/BUILD.md) · [الإبلاغ عن موديل ناقص أو معلومة محتاجة تصحيح](https://github.com/mohamedsaid5/PenLab-Match/issues/new)
